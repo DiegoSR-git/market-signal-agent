@@ -9,27 +9,41 @@
     "btc::SCORE_WATCH::\ud83d\udfe1 BTC WATCH": "2026-06-19T11:18:57.373865+00:00",
     "btc::none::\u26aa SIN SE\u00d1AL": "2026-06-19T10:54:58.472290+00:00",
     "btc::none::\ud83d\udfe1 BTC WATCH": "2026-06-19T10:51:22.737931+00:00",
-    "stocks::opportunities": "2026-11-27T16:30:29.877150+00:00"
+    "stocks::opportunities": "2026-11-28T15:23:51.477800+00:00"
   },
-  "last_run_utc": "2026-11-28T03:07:12.069060+00:00",
+  "last_run_utc": "2026-11-28T15:23:51.477847+00:00",
   "last_snapshot": {
     "btc": {
       "etf_total": null,
       "fear": 10,
       "ibit": null,
       "oi_24h": null,
-      "price": 54884.0,
+      "price": 54191.0,
       "regime": "RISK_OFF",
-      "rsi": 29.258284273107137,
-      "score": 58,
-      "sma200": 62938.95177190928,
+      "rsi": 27.973693769335057,
+      "score": 68,
+      "sma200": 62935.580143737534,
       "status": "\ud83d\udfe1 BTC EN VIGILANCIA",
-      "time_utc": "2026-11-28T02:32:43.404087+00:00"
+      "time_utc": "2026-11-28T15:23:48.370505+00:00"
     },
     "stocks": {
-      "opportunities": 0,
-      "time_utc": "2026-11-28T02:32:45.789802+00:00",
-      "top": []
+      "opportunities": 1,
+      "time_utc": "2026-11-28T15:23:50.833067+00:00",
+      "top": [
+        {
+          "dist200": 0.2593797021328559,
+          "drawdown": -19.114186107024032,
+          "price": 628.9600219726562,
+          "reasons": [
+            "Drawdown 52s -19.1%",
+            "Precio sobre SMA200",
+            "Recupera SMA20"
+          ],
+          "rsi": 50.33813973322987,
+          "score": 50,
+          "symbol": "META"
+        }
+      ]
     }
   },
   "orders": {
