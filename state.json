@@ -9,37 +9,50 @@
     "btc::SCORE_WATCH::\ud83d\udfe1 BTC WATCH": "2026-06-19T11:18:57.373865+00:00",
     "btc::none::\u26aa SIN SE\u00d1AL": "2026-06-19T10:54:58.472290+00:00",
     "btc::none::\ud83d\udfe1 BTC WATCH": "2026-06-19T10:51:22.737931+00:00",
-    "stocks::opportunities": "2026-11-30T01:51:53.370330+00:00"
+    "stocks::opportunities": "2026-11-30T18:58:14.648018+00:00"
   },
-  "last_run_utc": "2026-11-30T02:28:53.266622+00:00",
+  "last_run_utc": "2026-11-30T18:58:14.648031+00:00",
   "last_snapshot": {
     "btc": {
       "etf_total": null,
       "fear": 19,
       "ibit": null,
       "oi_24h": null,
-      "price": 55030.0,
+      "price": 53595.0,
       "regime": "RISK_OFF",
-      "rsi": 31.718443011386654,
-      "score": 58,
-      "sma200": 62802.529232051995,
+      "rsi": 26.252923612677606,
+      "score": 68,
+      "sma200": 62794.643153826364,
       "status": "\ud83d\udfe1 BTC EN VIGILANCIA",
-      "time_utc": "2026-11-30T01:51:50.581227+00:00"
+      "time_utc": "2026-11-30T18:58:10.619055+00:00"
     },
     "stocks": {
-      "opportunities": 1,
-      "time_utc": "2026-11-30T01:51:53.088228+00:00",
+      "opportunities": 2,
+      "time_utc": "2026-11-30T18:58:14.034933+00:00",
       "top": [
         {
-          "dist200": 0.2593797021328559,
-          "drawdown": -19.114186107024032,
-          "price": 628.9600219726562,
+          "dist200": -2.1004498478460087,
+          "drawdown": -10.246160195630994,
+          "price": 273.8299865722656,
           "reasons": [
-            "Drawdown 52s -19.1%",
+            "Drawdown 52s -10.2%",
+            "Cerca de SMA200 desde abajo",
+            "Recupera SMA20"
+          ],
+          "rsi": 50.18209840451159,
+          "score": 50,
+          "symbol": "IWM"
+        },
+        {
+          "dist200": 0.7741286469266306,
+          "drawdown": -18.710380309002296,
+          "price": 632.0999755859375,
+          "reasons": [
+            "Drawdown 52s -18.7%",
             "Precio sobre SMA200",
             "Recupera SMA20"
           ],
-          "rsi": 50.33813973322987,
+          "rsi": 51.079573824063644,
           "score": 50,
           "symbol": "META"
         }
