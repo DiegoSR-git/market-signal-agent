@@ -9,50 +9,63 @@
     "btc::SCORE_WATCH::\ud83d\udfe1 BTC WATCH": "2026-06-19T11:18:57.373865+00:00",
     "btc::none::\u26aa SIN SE\u00d1AL": "2026-06-19T10:54:58.472290+00:00",
     "btc::none::\ud83d\udfe1 BTC WATCH": "2026-06-19T10:51:22.737931+00:00",
-    "stocks::opportunities": "2026-12-02T02:01:11.305189+00:00"
+    "stocks::opportunities": "2026-12-02T15:59:27.234294+00:00"
   },
-  "last_run_utc": "2026-12-02T02:07:57.120731+00:00",
+  "last_run_utc": "2026-12-02T15:59:27.234317+00:00",
   "last_snapshot": {
     "btc": {
       "etf_total": null,
       "fear": 12,
       "ibit": null,
       "oi_24h": null,
-      "price": 54955.0,
-      "regime": "RISK_OFF",
-      "rsi": 32.08988847171155,
-      "score": 58,
-      "sma200": 62662.583693539316,
+      "price": 54897.0,
+      "regime": "NEUTRAL",
+      "rsi": 31.691602661086165,
+      "score": 66,
+      "sma200": 62662.224411297655,
       "status": "\ud83d\udfe1 BTC EN VIGILANCIA",
-      "time_utc": "2026-12-02T02:01:08.434799+00:00"
+      "time_utc": "2026-12-02T15:59:24.018996+00:00"
     },
     "stocks": {
-      "opportunities": 2,
-      "time_utc": "2026-12-02T02:01:10.958987+00:00",
+      "opportunities": 3,
+      "time_utc": "2026-12-02T15:59:26.784391+00:00",
       "top": [
         {
-          "dist200": -2.182270200984371,
-          "drawdown": -10.321541385283407,
-          "price": 273.6000061035156,
+          "dist200": 6.011646876761367,
+          "drawdown": -14.834469863314414,
+          "price": 473.3500061035156,
           "reasons": [
-            "Drawdown 52s -10.3%",
+            "Drawdown 52s -14.8%",
+            "RSI diario 33.5",
+            "Precio sobre SMA200"
+          ],
+          "rsi": 33.502024515574874,
+          "score": 60,
+          "symbol": "MSFT"
+        },
+        {
+          "dist200": -2.744383785512483,
+          "drawdown": -12.34894569609576,
+          "price": 665.8499755859375,
+          "reasons": [
+            "Drawdown 52s -12.3%",
             "Cerca de SMA200 desde abajo",
             "Recupera SMA20"
           ],
-          "rsi": 49.946976682434986,
+          "rsi": 48.4448059053185,
           "score": 50,
-          "symbol": "IWM"
+          "symbol": "QQQ"
         },
         {
-          "dist200": 0.9914406628285022,
-          "drawdown": -18.53419554969825,
-          "price": 633.469970703125,
+          "dist200": 1.7841695033852467,
+          "drawdown": -17.88989590687937,
+          "price": 638.47998046875,
           "reasons": [
-            "Drawdown 52s -18.5%",
+            "Drawdown 52s -17.9%",
             "Precio sobre SMA200",
             "Recupera SMA20"
           ],
-          "rsi": 51.396177375033226,
+          "rsi": 52.207285635912456,
           "score": 50,
           "symbol": "META"
         }
