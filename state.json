@@ -1,6 +1,6 @@
 {
   "last_alerts": {
-    "btc::CAPITULATION_RSI::\ud83d\udfe0 BTC COMPRA PARCIAL": "2026-11-22T14:27:32.425689+00:00",
+    "btc::CAPITULATION_RSI::\ud83d\udfe0 BTC COMPRA PARCIAL": "2026-12-03T06:56:47.438795+00:00",
     "btc::CAPITULATION_RSI::\ud83d\udfe2 BTC COMPRA FUERTE": "2026-11-20T01:43:23.332740+00:00",
     "btc::LUMP_SUM_RECLAIM::\ud83d\udfe0 BTC COMPRA PARCIAL": "2026-11-23T17:55:29.029648+00:00",
     "btc::NO_SIGNAL::\u26aa SIN SE\u00d1AL": "2026-07-08T07:19:02.940458+00:00",
@@ -9,63 +9,63 @@
     "btc::SCORE_WATCH::\ud83d\udfe1 BTC WATCH": "2026-06-19T11:18:57.373865+00:00",
     "btc::none::\u26aa SIN SE\u00d1AL": "2026-06-19T10:54:58.472290+00:00",
     "btc::none::\ud83d\udfe1 BTC WATCH": "2026-06-19T10:51:22.737931+00:00",
-    "stocks::opportunities": "2026-12-02T15:59:27.234294+00:00"
+    "stocks::opportunities": "2026-12-03T06:56:51.477162+00:00"
   },
-  "last_run_utc": "2026-12-02T16:36:11.248624+00:00",
+  "last_run_utc": "2026-12-03T06:56:51.477188+00:00",
   "last_snapshot": {
     "btc": {
       "etf_total": null,
-      "fear": 12,
+      "fear": 13,
       "ibit": null,
       "oi_24h": null,
-      "price": 54897.0,
+      "price": 52565.0,
       "regime": "NEUTRAL",
-      "rsi": 31.691602661086165,
-      "score": 66,
-      "sma200": 62662.224411297655,
-      "status": "\ud83d\udfe1 BTC EN VIGILANCIA",
-      "time_utc": "2026-12-02T15:59:24.018996+00:00"
+      "rsi": 26.491264386371512,
+      "score": 76,
+      "sma200": 62589.12751489425,
+      "status": "\ud83d\udfe0 BTC COMPRA PARCIAL",
+      "time_utc": "2026-12-03T06:56:46.984878+00:00"
     },
     "stocks": {
       "opportunities": 3,
-      "time_utc": "2026-12-02T15:59:26.784391+00:00",
+      "time_utc": "2026-12-03T06:56:51.084895+00:00",
       "top": [
         {
-          "dist200": 6.011646876761367,
-          "drawdown": -14.834469863314414,
-          "price": 473.3500061035156,
+          "dist200": 6.722268731589831,
+          "drawdown": -14.260521948332716,
+          "price": 476.5400085449219,
           "reasons": [
-            "Drawdown 52s -14.8%",
-            "RSI diario 33.5",
+            "Drawdown 52s -14.3%",
+            "RSI diario 34.9",
             "Precio sobre SMA200"
           ],
-          "rsi": 33.502024515574874,
+          "rsi": 34.87541163620196,
           "score": 60,
           "symbol": "MSFT"
         },
         {
-          "dist200": -2.744383785512483,
-          "drawdown": -12.34894569609576,
-          "price": 665.8499755859375,
+          "dist200": -2.68478464029267,
+          "drawdown": -12.29496968127557,
+          "price": 666.260009765625,
           "reasons": [
             "Drawdown 52s -12.3%",
             "Cerca de SMA200 desde abajo",
             "Recupera SMA20"
           ],
-          "rsi": 48.4448059053185,
+          "rsi": 48.55806364633367,
           "score": 50,
           "symbol": "QQQ"
         },
         {
-          "dist200": 1.7841695033852467,
-          "drawdown": -17.88989590687937,
-          "price": 638.47998046875,
+          "dist200": 3.024385088935455,
+          "drawdown": -16.88422363046883,
+          "price": 646.2999877929688,
           "reasons": [
-            "Drawdown 52s -17.9%",
+            "Drawdown 52s -16.9%",
             "Precio sobre SMA200",
             "Recupera SMA20"
           ],
-          "rsi": 52.207285635912456,
+          "rsi": 54.27275842398108,
           "score": 50,
           "symbol": "META"
         }
