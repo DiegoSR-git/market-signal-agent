@@ -4,68 +4,69 @@
     "btc::CAPITULATION_RSI::\ud83d\udfe2 BTC COMPRA FUERTE": "2026-11-20T01:43:23.332740+00:00",
     "btc::LUMP_SUM_RECLAIM::\ud83d\udfe0 BTC COMPRA PARCIAL": "2026-11-23T17:55:29.029648+00:00",
     "btc::NO_SIGNAL::\u26aa SIN SE\u00d1AL": "2026-07-08T07:19:02.940458+00:00",
+    "btc::ORDER_48500::\ud83d\udfe2 BTC COMPRA FUERTE": "2026-12-03T20:28:42.437708+00:00",
     "btc::ORDER_52000::\ud83d\udfe2 BTC STRONG BUY": "2026-07-01T07:50:20.253369+00:00",
     "btc::SCORE_WATCH::\ud83d\udfe0 BTC PARTIAL BUY": "2026-06-26T09:59:56.642152+00:00",
     "btc::SCORE_WATCH::\ud83d\udfe1 BTC WATCH": "2026-06-19T11:18:57.373865+00:00",
     "btc::none::\u26aa SIN SE\u00d1AL": "2026-06-19T10:54:58.472290+00:00",
     "btc::none::\ud83d\udfe1 BTC WATCH": "2026-06-19T10:51:22.737931+00:00",
-    "stocks::opportunities": "2026-12-03T06:56:51.477162+00:00"
+    "stocks::opportunities": "2026-12-03T20:28:45.655679+00:00"
   },
-  "last_run_utc": "2026-12-03T07:01:23.483947+00:00",
+  "last_run_utc": "2026-12-03T20:28:45.655702+00:00",
   "last_snapshot": {
     "btc": {
       "etf_total": null,
       "fear": 13,
       "ibit": null,
       "oi_24h": null,
-      "price": 52565.0,
+      "price": 48402.0,
       "regime": "NEUTRAL",
-      "rsi": 26.491264386371512,
-      "score": 76,
-      "sma200": 62589.12751489425,
-      "status": "\ud83d\udfe0 BTC COMPRA PARCIAL",
-      "time_utc": "2026-12-03T06:56:46.984878+00:00"
+      "rsi": 20.31736527164,
+      "score": 100,
+      "sma200": 62568.08026614219,
+      "status": "\ud83d\udfe2 BTC COMPRA FUERTE",
+      "time_utc": "2026-12-03T20:28:41.782495+00:00"
     },
     "stocks": {
       "opportunities": 3,
-      "time_utc": "2026-12-03T06:56:51.084895+00:00",
+      "time_utc": "2026-12-03T20:28:45.009649+00:00",
       "top": [
         {
-          "dist200": 6.722268731589831,
-          "drawdown": -14.260521948332716,
-          "price": 476.5400085449219,
+          "dist200": 4.50465942325855,
+          "drawdown": -15.978769253171487,
+          "price": 466.989990234375,
           "reasons": [
-            "Drawdown 52s -14.3%",
-            "RSI diario 34.9",
+            "Drawdown 52s -16.0%",
+            "RSI diario 31.7",
             "Precio sobre SMA200"
           ],
-          "rsi": 34.87541163620196,
+          "rsi": 31.730421589754144,
           "score": 60,
           "symbol": "MSFT"
         },
         {
-          "dist200": -2.68478464029267,
-          "drawdown": -12.29496968127557,
-          "price": 666.260009765625,
+          "dist200": -1.9071202125189979,
+          "drawdown": -11.551413519987397,
+          "price": 671.9085083007812,
           "reasons": [
-            "Drawdown 52s -12.3%",
+            "Drawdown 52s -11.6%",
             "Cerca de SMA200 desde abajo",
             "Recupera SMA20"
           ],
-          "rsi": 48.55806364633367,
+          "rsi": 50.28242490478899,
           "score": 50,
           "symbol": "QQQ"
         },
         {
-          "dist200": 3.024385088935455,
-          "drawdown": -16.88422363046883,
-          "price": 646.2999877929688,
+          "dist200": 0.425539937735131,
+          "drawdown": -18.989445476405674,
+          "price": 629.9299926757812,
           "reasons": [
-            "Drawdown 52s -16.9%",
+            "Drawdown 52s -19.0%",
             "Precio sobre SMA200",
             "Recupera SMA20"
           ],
-          "rsi": 54.27275842398108,
+          "rsi": 49.828566268815166,
           "score": 50,
           "symbol": "META"
         }
@@ -91,27 +92,27 @@
     },
     "btc_48500": {
       "amount_eur": 2000,
-      "first_triggered_utc": null,
-      "last_triggered_utc": null,
+      "first_triggered_utc": "2026-12-03T20:28:41.782052+00:00",
+      "last_triggered_utc": "2026-12-03T20:28:41.782055+00:00",
       "name": "Orden 3 - barrido 48.5k",
       "price_eur": 48500,
-      "times_seen": 0
+      "times_seen": 1
     },
     "btc_50000": {
       "amount_eur": 2000,
-      "first_triggered_utc": null,
-      "last_triggered_utc": null,
+      "first_triggered_utc": "2026-12-03T20:28:41.782041+00:00",
+      "last_triggered_utc": "2026-12-03T20:28:41.782046+00:00",
       "name": "Orden 2 - soporte 50k",
       "price_eur": 50000,
-      "times_seen": 0
+      "times_seen": 1
     },
     "btc_52000": {
       "amount_eur": 1500,
       "first_triggered_utc": "2026-06-25T14:00:33.510806+00:00",
-      "last_triggered_utc": "2026-07-01T10:55:35.485538+00:00",
+      "last_triggered_utc": "2026-12-03T20:28:41.782005+00:00",
       "name": "Orden 1 - soporte 52k",
       "price_eur": 52000,
-      "times_seen": 30
+      "times_seen": 31
     }
   }
 }
