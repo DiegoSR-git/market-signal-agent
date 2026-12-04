@@ -4,69 +4,81 @@
     "btc::CAPITULATION_RSI::\ud83d\udfe2 BTC COMPRA FUERTE": "2026-11-20T01:43:23.332740+00:00",
     "btc::LUMP_SUM_RECLAIM::\ud83d\udfe0 BTC COMPRA PARCIAL": "2026-11-23T17:55:29.029648+00:00",
     "btc::NO_SIGNAL::\u26aa SIN SE\u00d1AL": "2026-07-08T07:19:02.940458+00:00",
-    "btc::ORDER_48500::\ud83d\udfe2 BTC COMPRA FUERTE": "2026-12-03T20:28:42.437708+00:00",
+    "btc::ORDER_48500::\ud83d\udfe2 BTC COMPRA FUERTE": "2026-12-04T14:39:46.699455+00:00",
     "btc::ORDER_52000::\ud83d\udfe2 BTC STRONG BUY": "2026-07-01T07:50:20.253369+00:00",
     "btc::SCORE_WATCH::\ud83d\udfe0 BTC PARTIAL BUY": "2026-06-26T09:59:56.642152+00:00",
     "btc::SCORE_WATCH::\ud83d\udfe1 BTC WATCH": "2026-06-19T11:18:57.373865+00:00",
     "btc::none::\u26aa SIN SE\u00d1AL": "2026-06-19T10:54:58.472290+00:00",
     "btc::none::\ud83d\udfe1 BTC WATCH": "2026-06-19T10:51:22.737931+00:00",
-    "stocks::opportunities": "2026-12-03T20:28:45.655679+00:00"
+    "stocks::opportunities": "2026-12-04T14:39:49.745119+00:00"
   },
-  "last_run_utc": "2026-12-04T10:31:26.949653+00:00",
+  "last_run_utc": "2026-12-04T14:39:49.745141+00:00",
   "last_snapshot": {
     "btc": {
       "etf_total": null,
-      "fear": 13,
+      "fear": 6,
       "ibit": null,
       "oi_24h": null,
-      "price": 48402.0,
-      "regime": "NEUTRAL",
-      "rsi": 20.31736527164,
+      "price": 47531.0,
+      "regime": "RISK_OFF",
+      "rsi": 19.05562347590994,
       "score": 100,
-      "sma200": 62568.08026614219,
+      "sma200": 62502.881945749476,
       "status": "\ud83d\udfe2 BTC COMPRA FUERTE",
-      "time_utc": "2026-12-03T20:28:41.782495+00:00"
+      "time_utc": "2026-12-04T14:39:46.145471+00:00"
     },
     "stocks": {
-      "opportunities": 3,
-      "time_utc": "2026-12-03T20:28:45.009649+00:00",
+      "opportunities": 4,
+      "time_utc": "2026-12-04T14:39:49.201862+00:00",
       "top": [
         {
-          "dist200": 4.50465942325855,
-          "drawdown": -15.978769253171487,
-          "price": 466.989990234375,
+          "dist200": 1.4287855714745445,
+          "drawdown": -18.401402688511936,
+          "price": 453.5249938964844,
           "reasons": [
-            "Drawdown 52s -16.0%",
-            "RSI diario 31.7",
+            "Drawdown 52s -18.4%",
+            "RSI diario 27.9",
             "Precio sobre SMA200"
           ],
-          "rsi": 31.730421589754144,
+          "rsi": 27.906814351053995,
           "score": 60,
           "symbol": "MSFT"
         },
         {
-          "dist200": -1.9071202125189979,
-          "drawdown": -11.551413519987397,
-          "price": 671.9085083007812,
+          "dist200": -3.5999103219766515,
+          "drawdown": -13.041370068411663,
+          "price": 660.5899047851562,
           "reasons": [
-            "Drawdown 52s -11.6%",
+            "Drawdown 52s -13.0%",
             "Cerca de SMA200 desde abajo",
             "Recupera SMA20"
           ],
-          "rsi": 50.28242490478899,
+          "rsi": 46.89416740863376,
           "score": 50,
           "symbol": "QQQ"
         },
         {
-          "dist200": 0.425539937735131,
-          "drawdown": -18.989445476405674,
-          "price": 629.9299926757812,
+          "dist200": -31.07710074708092,
+          "drawdown": -41.87008688720647,
+          "price": 139.07000732421875,
           "reasons": [
-            "Drawdown 52s -19.0%",
+            "Drawdown 52s -41.9%",
+            "RSI diario 34.6"
+          ],
+          "rsi": 34.64844838652763,
+          "score": 50,
+          "symbol": "NVDA"
+        },
+        {
+          "dist200": 2.898053423643532,
+          "drawdown": -16.996107153551776,
+          "price": 645.4299926757812,
+          "reasons": [
+            "Drawdown 52s -17.0%",
             "Precio sobre SMA200",
             "Recupera SMA20"
           ],
-          "rsi": 49.828566268815166,
+          "rsi": 53.65316965523328,
           "score": 50,
           "symbol": "META"
         }
@@ -93,26 +105,26 @@
     "btc_48500": {
       "amount_eur": 2000,
       "first_triggered_utc": "2026-12-03T20:28:41.782052+00:00",
-      "last_triggered_utc": "2026-12-04T10:31:25.731630+00:00",
+      "last_triggered_utc": "2026-12-04T14:39:46.145111+00:00",
       "name": "Orden 3 - barrido 48.5k",
       "price_eur": 48500,
-      "times_seen": 7
+      "times_seen": 8
     },
     "btc_50000": {
       "amount_eur": 2000,
       "first_triggered_utc": "2026-12-03T20:28:41.782041+00:00",
-      "last_triggered_utc": "2026-12-04T10:31:25.731625+00:00",
+      "last_triggered_utc": "2026-12-04T14:39:46.145108+00:00",
       "name": "Orden 2 - soporte 50k",
       "price_eur": 50000,
-      "times_seen": 7
+      "times_seen": 8
     },
     "btc_52000": {
       "amount_eur": 1500,
       "first_triggered_utc": "2026-06-25T14:00:33.510806+00:00",
-      "last_triggered_utc": "2026-12-04T10:31:25.731584+00:00",
+      "last_triggered_utc": "2026-12-04T14:39:46.145072+00:00",
       "name": "Orden 1 - soporte 52k",
       "price_eur": 52000,
-      "times_seen": 37
+      "times_seen": 38
     }
   }
 }
