@@ -1,170 +1,8 @@
 [
   {
-    "ticker": "AAPL",
-    "company": "Apple",
-    "score": 56,
-    "event_name": "WWDC / Apple product events",
-    "event_date": null,
-    "date_confidence": "unknown",
-    "days_until_event": null,
-    "trading_window_start": null,
-    "trading_window_end": null,
-    "window_status": "unknown",
-    "opportunity_type": "none",
-    "rumors": [],
-    "market_sentiment": "unknown",
-    "summary": "Sin resumen IA concluyente.",
-    "ai_confidence": "low",
-    "score_reasons": [
-      "14 artículos recientes",
-      "Rumores/productos: iPhone, Siri, foldable",
-      "Evento mencionado: WWDC, Apple event, iPhone event",
-      "RSI razonable: 51.3",
-      "No descontado 20D: +1.8%"
-    ],
-    "market": {
-      "ticker": "AAPL",
-      "price": 350.20050048828125,
-      "rsi": 51.31214051765774,
-      "sma20": 351.3860260009766,
-      "sma50": 344.7838116455078,
-      "perf_20d": 1.7521825915298939,
-      "perf_60d": 7.2359655308462445,
-      "status": "ok"
-    },
-    "articles": [
-      {
-        "title": "Next Apple event: Expected dates and what Apple could launch next - Macworld",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYQmVCTEk2RG15YllmbEQ3RktxLWp1QUxGUEloNE1Gb3pwMldjU2V3eGhGOFBKWnBhUFVma2YtNm95c0h0cDdZaFFkblVrX2J5WmlOanU0b2pUQVJ3VEYzNG81RVJKUktydGM3ajRaVGotWjFxUDNGLW9n?oc=5",
-        "published": "2026-11-24T08:00:00+00:00",
-        "source": "Macworld",
-        "domain": "Macworld",
-        "origin": "google_news_rss",
-        "snippet": "Next Apple event: Expected dates and what Apple could launch next - Macworld"
-      },
-      {
-        "title": "WWDC 2026: Everything Apple Is Expected to Announce on June 8 - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFMtTjhBb0dCWTlpMGhUOE00NnNfOWo5U2JpcEZxTU9QbHZWcHgzN0tjY1dWcFByQjd5QjgyNnplZjBHZU5yajA2ZHFWWjlPQzVYTGdPUnpUVGFKcDZTbThLeU5EQmh0Q21tMW5FakRKQ0w5N0ZwblRLU01VNUdRbGRDdUtEVlhJSTV1bmFXcWR2bi1kOEhxV2N3?oc=5",
-        "published": "2026-06-01T07:00:00+00:00",
-        "source": "Newsweek",
-        "domain": "Newsweek",
-        "origin": "google_news_rss",
-        "snippet": "WWDC 2026: Everything Apple Is Expected to Announce on June 8 - Newsweek"
-      },
-      {
-        "title": "How to Watch Apple's WWDC 2026 Keynote: Siri's Biggest Test Yet May Finally Be Here - PCMag",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzhrcVVjQndFSXMyblc4czBYcVJjcUl6SkVVc0J4T0QwZlI4SWNvRjlTS2lLSXBfT2RMZWd5aUUxUVdNUV9RUzk2MTNsd2pWWGVUS2Rzd1NyZE15ZDZ4UkhNSmJrRkVQd2FqcFNNdURTc0Uzd3RYMGxiWGpwNTJDMld4QWQ4RDJ5eGwyUlZhTGs?oc=5",
-        "published": "2026-06-08T07:00:00+00:00",
-        "source": "PCMag",
-        "domain": "PCMag",
-        "origin": "google_news_rss",
-        "snippet": "How to Watch Apple's WWDC 2026 Keynote: Siri's Biggest Test Yet May Finally Be Here - PCMag"
-      },
-      {
-        "title": "Apple WWDC 2026: AAPL Stock Slips As Lack Of Launch Deadline For Siri AI Spooks Retail Investors - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeWp6RzN0bUVFZjFfYzlfdGMxQjlLRGNwQUhSX3BUUDR3cXVGSHhwWnRPWGJBLXZnYWdBSF9naG9QWUxVR3FfWVdpczNKVnVHSEhqS3JYcGZKVmF4T1dmOWpaLUtIdWh1akU0YjVFcVVoazVuenN2V18za1pFN0RvVXh6c1czUml5RGZ1Sk1NUmMxejJCcjAyN3FuQUh5S25SUTZ6dzhjOWRyRkVrRXh4ZXN3U3VObFBTdm02b0FkMmlCeXAtR0NZczBMY1g3dHJrcXBoaDhfbWZ3eVBmZmdfajM2T0IwaG5zWGJJbA?oc=5",
-        "published": "2026-06-08T07:00:00+00:00",
-        "source": "TradingView",
-        "domain": "TradingView",
-        "origin": "google_news_rss",
-        "snippet": "Apple WWDC 2026: AAPL Stock Slips As Lack Of Launch Deadline For Siri AI Spooks Retail Investors - TradingView"
-      },
-      {
-        "title": "Apple has six new products that could launch soon, per rumors - 9to5Mac",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdV9tZWlxYVJNQ3drd0JxOEw2SDhmc3dLTkQzUFc5dlhsZFNRdW1QOXFfc1Z1NmVCd1M2UjRlc1JtcGRpS0xuSGM4N2JfS2FzN2Y0M3d3SDgzeXZodG54bERzQmw4dUp3aFduaE10QWx3ajJRRkNyR3JMbkJWY2FFMXNzNUNfTFpRX1JVZUFFcWdfMFVITFpn?oc=5",
-        "published": "2026-03-23T07:00:00+00:00",
-        "source": "9to5Mac",
-        "domain": "9to5Mac",
-        "origin": "google_news_rss",
-        "snippet": "Apple has six new products that could launch soon, per rumors - 9to5Mac"
-      },
-      {
-        "title": "Apple WWDC preview: Apple gets a second shot at its AI rollout - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLU5FYlpFRnNTekt5cU0yX281Sk1VY0N4WUxUb0xCaTBzS3RhVjVfSkc5cGZOY2h3cnlwUEpsNmJsUG1VUW5xSWNYZWRSb1FqWUhvX3hzaU9xVXAzVlhONVRlVDdqcEhOVy1tRVU0bTVWTU1PMXVja0JqbHNzVTczQ0x5V3VhOHB6alBFX0cyN2NiV09SYjZQeWRYMFd0dWY5cG5OUVRzUGUzSnc?oc=5",
-        "published": "2026-06-08T07:00:00+00:00",
-        "source": "Yahoo Finance",
-        "domain": "Yahoo Finance",
-        "origin": "google_news_rss",
-        "snippet": "Apple WWDC preview: Apple gets a second shot at its AI rollout - Yahoo Finance"
-      },
-      {
-        "title": "Apple Event Plans: New Products Coming in 2026 - MacRumors",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1M0VzS2gzNDN3dndISkNSTTRKTktzOXRsT0FtSWxtRzlvTThUWmhjY0I1eWZPNGFKc0F4bEVVR2RYSGFOS2tKNVo2LVlqTVRkTkhsVUxzOA?oc=5",
-        "published": "2026-09-30T07:00:00+00:00",
-        "source": "MacRumors",
-        "domain": "MacRumors",
-        "origin": "google_news_rss",
-        "snippet": "Apple Event Plans: New Products Coming in 2026 - MacRumors"
-      },
-      {
-        "title": "Apple (AAPL) Sets iPhone Launch Event. The First Under New CEO John Ternus - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcW9BT3d1eWhRSUU4Z2xzQlBHQmF2MHRSNVdSc1Q5aHNqM182OXg5R1d6LTl5QjZ5Mng3ck4tQzlOcnFZMVVLLXpHQlRmSFpPcTlhbzZUQThDZE9ocWZyc08xZU9wdjdreFRrWFY3RklyTzZwTXBfTTNKdDhjZFVncndINThFeUNJeEh0VW1ITHhmSzhy?oc=5",
-        "published": "2026-09-06T07:00:00+00:00",
-        "source": "Yahoo Finance",
-        "domain": "Yahoo Finance",
-        "origin": "google_news_rss",
-        "snippet": "Apple (AAPL) Sets iPhone Launch Event. The First Under New CEO John Ternus - Yahoo Finance"
-      },
-      {
-        "title": "Apple will launch 10+ new products soon, with September event coming - 9to5Mac",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2tZa0xCdTNpQVNSLXZ1WlN6MUMxSHNxUnBKQzVHM2lQMHFENDF3T1RYd19PaWJWN2F4R0RTeDRIclZrRmZJYjVqT1ZBUVN6U1NpZXR1TENKS1lNVlBDakg5Q3NWTXBYN2RxY29Bb1I0RnNmTklFazJQZ0ZsVHRnLUM1Qks5eV9ob0hYaUlfTVhxRm5teVE3clZJTDRsbGM?oc=5",
-        "published": "2026-08-19T07:00:00+00:00",
-        "source": "9to5Mac",
-        "domain": "9to5Mac",
-        "origin": "google_news_rss",
-        "snippet": "Apple will launch 10+ new products soon, with September event coming - 9to5Mac"
-      },
-      {
-        "title": "Inside John Ternus' first Apple launch event as CEO: Foldable iPhone Duo, AI and more - Fox Business",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmN1RTVrU0dvZGJ1Zk80WEJjS3JaU3pWMXF5U29XZDZXdWYta2RsSTBxWTlremp2bkJWcEdDN285eF9xQU13a29MeVV1UEFIVHhmb0lqUTZpaU1iR0Npbnp3QWtyVVRGV29ubkZ5UEw0cHZtclE3ZWRZTTdjT1hLcGlvZUxSanpDZ0RsdFY3aFdkZ2hUS1ozVkxjbFA1RjBtMGkxZjZCTHBweDRTbFVqOXI3c2HSAboBQVVfeXFMTlViN3BoandDWmlWU3V0dWpfY1MzYXNLTldObEhLREZiQVQ2Vmw2Q0VnMFdPZmxRZ25wV25pN1MxV0FHVkg4WVNRdVA5M08tNFdkRmVMUEI4a21kS1AxbVBQNGVjRlZzclNuTWtxYjlyUkdRMDgzcDA5R2JZdDJuWmdrN2xZVHU5R3ZrTTZfVkVuTVd5SFNfQXJ2Q0xUUHpNbjFQSmswR2U5cEVreWk3YTZYUUJGSDM0dkR3?oc=5",
-        "published": "2026-09-10T07:00:00+00:00",
-        "source": "Fox Business",
-        "domain": "Fox Business",
-        "origin": "google_news_rss",
-        "snippet": "Inside John Ternus' first Apple launch event as CEO: Foldable iPhone Duo, AI and more - Fox Business"
-      },
-      {
-        "title": "Apple just revealed a clue about its September iPhone event date - 9to5Mac",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV190VWRoWktyUXVTeFk5M2FkbEpvNzItVjRyWVNMZ2Rrb0pmNlNaTnd3RWNVeU4tY3YwUVlqMEtQcUVObWtnR2MzV1ZCQVR6UmIwTWxlcHBQQjRjZzljWHdBdjJUSFhpTGpmSE1fcWs2bWFLeXRBN01QV05wdG91NFlGRWRrRVkyM2tQS21jR3pFNUJBeHVVb0lScEI?oc=5",
-        "published": "2026-08-04T07:00:00+00:00",
-        "source": "9to5Mac",
-        "domain": "9to5Mac",
-        "origin": "google_news_rss",
-        "snippet": "Apple just revealed a clue about its September iPhone event date - 9to5Mac"
-      },
-      {
-        "title": "Apple will launch five new products next month, here’s what’s coming - 9to5Mac",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQczdUb1dmVWtlUW1nQjU5MXpaOWxPQk93a2xuMzVmVERzN0VmRXQwaVFQQlE2MUhjU2ZiQjVKaUU4VVZsZkZoWk5tV0VRa293LWNOakVuYjhyVWlOZVd3TDUtSnhEWTJnNFhJMWR5VnIwa3NDcFVRLUdtUy0zSXFZclgtOGowSTBrbk1kX0FPX0Z6QVJlODlzMEJDS210dw?oc=5",
-        "published": "2026-08-03T07:00:00+00:00",
-        "source": "9to5Mac",
-        "domain": "9to5Mac",
-        "origin": "google_news_rss",
-        "snippet": "Apple will launch five new products next month, here’s what’s coming - 9to5Mac"
-      },
-      {
-        "title": "How Apple stock usually reacts to big iPhone reveal events - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXhuTmJUZ2JRZlpfVVVBWWMzM1o3OXpDdHN6dEp3Y2Nhb2pPZ21VS1VFeEpNT1dwdHVXM05MVUM3dFZLSUJxdWstcGt0TWV1LVdIQkFCOURneVFyRUI3c2MyMVFaZ3JCMXVWQUJwV212VFNPQU1sLXFISU1Bd0xlakVKaEgxWHJyZW9KNWhrWGI5TW1iTXU2bjN6VDh0TmgwVVNEenRCd2FhdjNHX01IdUhKVzdaMVhzb3c?oc=5",
-        "published": "2026-09-09T07:00:00+00:00",
-        "source": "Yahoo Finance",
-        "domain": "Yahoo Finance",
-        "origin": "google_news_rss",
-        "snippet": "How Apple stock usually reacts to big iPhone reveal events - Yahoo Finance"
-      },
-      {
-        "title": "Apple has 10+ new products rumored to launch first with John Ternus as CEO - 9to5Mac",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLS1QNDlMWWt0NnBMQzdEaEsxSUNjMERuNzJxSVA3bHhCSHI1b21oV2ZsejhLRmJEa0tPSnlTcFBwOWIzZzlUd182WVIzSlpRVGxsOVc1Qm15RVB3S2RKWXJqUlVlVHpXVWs3QVZ0Sk4wdWN2aFVQdmRvaGhnbzU2bVhTNGw4Mm01YXEtb2FHWm1fTWVHUVk0RUVQY0hxWUJNdWMtcnpDMU8?oc=5",
-        "published": "2026-04-21T07:00:00+00:00",
-        "source": "9to5Mac",
-        "domain": "9to5Mac",
-        "origin": "google_news_rss",
-        "snippet": "Apple has 10+ new products rumored to launch first with John Ternus as CEO - 9to5Mac"
-      }
-    ]
-  },
-  {
     "ticker": "GOOGL",
     "company": "Alphabet",
-    "score": 53,
+    "score": 60,
     "event_name": "Google Cloud Next / Made by Google",
     "event_date": null,
     "date_confidence": "unknown",
@@ -178,19 +16,20 @@
     "summary": "Sin resumen IA concluyente.",
     "ai_confidence": "low",
     "score_reasons": [
-      "18 artículos recientes",
+      "17 artículos recientes",
       "Rumores/productos: Gemini, TPU, Pixel, Google Cloud",
       "Evento mencionado: Google Cloud Next, Made by Google, Google I/O",
-      "RSI razonable: 49.3"
+      "RSI razonable: 49.0",
+      "No descontado 20D: +1.0%"
     ],
     "market": {
       "ticker": "GOOGL",
-      "price": 292.26129150390625,
-      "rsi": 49.33354378305406,
-      "sma20": 285.62456665039065,
-      "sma50": 311.49102661132815,
-      "perf_20d": 3.4296931480657156,
-      "perf_60d": -12.128296409908867,
+      "price": 291.7099914550781,
+      "rsi": 48.99864707572506,
+      "sma20": 285.14000244140624,
+      "sma50": 312.49300048828127,
+      "perf_20d": 0.9621703699056239,
+      "perf_60d": -11.776804222049098,
       "status": "ok"
     },
     "articles": [
@@ -276,6 +115,15 @@
         "snippet": "Google I/O 2026: Here’s What We Expect From This Year’s Keynote and How to Watch - CNET"
       },
       {
+        "title": "Google's 'Pixel 11' Series Pre-Orders Begin August 12; Rear LED 'Pixel Glow' Shown for First Time - finance.biggo.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kcUgtQnZWcm1mbmpsR1loWUtIQjlxTjFQY2VfWlNTYjdBTlFsYmNaaXRqZ0hkNVhfcU1QTjZGRW5YX09Uc1hkME94ZjU1aHNkdFZfQURVWkIzenpjWTVqclg3WXQyOVBGX3dVVzU3ZHFnWTBqOUE?oc=5",
+        "published": "2026-07-15T07:00:00+00:00",
+        "source": "finance.biggo.com",
+        "domain": "finance.biggo.com",
+        "origin": "google_news_rss",
+        "snippet": "Google's 'Pixel 11' Series Pre-Orders Begin August 12; Rear LED 'Pixel Glow' Shown for First Time - finance.biggo.com"
+      },
+      {
         "title": "Alphabet Is Getting Ready For War (NASDAQ:GOOG) - Seeking Alpha",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BdUlRX2tfMWkzZER3WnpLaGp6MUtVU05ySzBNLTgwdE50RzRCeS1mZDQ3cldiQXQtY3JyNGVJTXdCNVJwSzluQ29tZ3NLV3RGVGtqTU01UVRuX1dTRDdmMHQzQUdER0lsV2dmLWdsdVNzUXAwNUJWQV9nU0ZJUjQ?oc=5",
         "published": "2026-04-25T07:00:00+00:00",
@@ -294,15 +142,6 @@
         "snippet": "Made By Google Event Leads Jefferies To Call Alphabet 'Top Pick' for Consumer AI - Investopedia"
       },
       {
-        "title": "Google Pixel 11 Launch: August 12 Event Reveals Pixel Glow, Higher Prices, and a Focus on Experience Over Specs - finance.biggo.com",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ2xMdHlhWk1nN2xXa1JaWUE3OUgzS0tCZ0tSanpzTkdUT0J1TWgyTGltLUhUbWozcDVKNzhoalA0REdwZF92Y1NSRDIwdkN1YnZCaGMxeXpHWFNoOUdkVWJ6NFpTMFRWdWtPcDNwYkVoNTdWM2NZOHJPZ19kRENJT1M3VWJaMVc5YjRROW1fNmxnMzU5SGc?oc=5",
-        "published": "2026-07-19T07:00:00+00:00",
-        "source": "finance.biggo.com",
-        "domain": "finance.biggo.com",
-        "origin": "google_news_rss",
-        "snippet": "Google Pixel 11 Launch: August 12 Event Reveals Pixel Glow, Higher Prices, and a Focus on Experience Over Specs - finance.biggo.com"
-      },
-      {
         "title": "What To Expect From Google I/O 2026 - Engadget",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNzNPQXpTLTg4VURvVFdDbjBXSkdNOHJGTVZGU0VSVzRaLWY0cGZRUjZfaEhTemhJc3NzczhaNkc0MG9zQXFNcWVXandqRENLSUJGNE5KeWswc1NnOFMyRUkwcVdKdHVPeTEyOS11Rk5yMW9iaFF6X21tWHh5ZTRrRFN4cw?oc=5",
         "published": "2026-04-14T07:00:00+00:00",
@@ -312,22 +151,13 @@
         "snippet": "What To Expect From Google I/O 2026 - Engadget"
       },
       {
-        "title": "How To Watch The Google I/O 2026 Keynote - Engadget",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnc2pldFo4REF4TmdyY28ta1NsM0swWmo3QjlveDg0dHFPdzZmMjhBT1FXekZWTDZ3OE41b0JuZzNtTEI5eVJiUHZFY3BJZEcwNjNGU29ubWtUd3pDclU1VmlHNzY0TGstclhZWjlvMGJtOVQyQkNobA?oc=5",
+        "title": "How to Watch Google I/O 2026 - WIRED",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15dExLRlExQ2tvM3FvN05hR3JQdEl0bUJsMVpUYWd6RTlLbEdjSk1XdFVKWU53SW9EYmRtcVY2VXFqN3JrZzFLdllLekd6ZnN3UXhXdjdsT1p4N0UyazdOQg?oc=5",
         "published": "2026-05-18T07:00:00+00:00",
-        "source": "Engadget",
-        "domain": "Engadget",
+        "source": "WIRED",
+        "domain": "WIRED",
         "origin": "google_news_rss",
-        "snippet": "How To Watch The Google I/O 2026 Keynote - Engadget"
-      },
-      {
-        "title": "Google's I/O developer conference to be held May 19 and 20, says Alphabet - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMkkybGlpbnVWRldGSFYwMkdyaDQwQVZQNE9FTWNrWmN0aXNiQ2VheXBWNWh5bzZabnpmVlViS1JPY0tBRXE4UV9qdWNITkx6UHNhQnZJaFZZdldJTTRMZVlObkc1ajJaLUJqRjRuTHVHOEdxZV9uQmhiNDBMQnhrQnF3UVbSAYoBQVVfeXFMTU9KY3YzVnkzWlZld1pNQnVSendRWjRPUFEzbnRJZ19SNXM0Q1dsN3JLMnFEdy1fbzkxYmx3T3BRLVlqTkhLeTh0anlxZlpqZHlWdHZnRzExaWNHbXVObmI5ZWxzQTVWRTR6dmkxQUIzVTJFYUNKNVN0WllHOGgycnpZcmZ2LTQxVnZ3?oc=5",
-        "published": "2026-02-17T08:00:00+00:00",
-        "source": "CNBC",
-        "domain": "CNBC",
-        "origin": "google_news_rss",
-        "snippet": "Google's I/O developer conference to be held May 19 and 20, says Alphabet - CNBC"
+        "snippet": "How to Watch Google I/O 2026 - WIRED"
       },
       {
         "title": "Google’s I/O conference showed how the company is being completely rebuilt for AI—for better or for worse - Yahoo Finance",
@@ -348,21 +178,21 @@
         "snippet": "Google (GOOGL.US) delays launch of Gemini 3.5 Pro large language model due to code generation capabilities falling short of targets - Moomoo"
       },
       {
-        "title": "Google unveils new $100 per month AI Ultra plan; cuts price of top-tier plan (GOOG:NASDAQ) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWJ3LVl6NlUtQWkyaDF4M25DV2xDWmpTN3RqQjNsWFMwUmNQRkVqUGsxOGtteXI3aktkdzI2SlREZG9NbUdhblFPdGRzN1E1Wkt5cTg2MnlIM0ZQS1VXTF9ONmpoaFlPc3doMDdkdlpEeWx4dUNaMHkyRnNRbDBwTjRuRUI5eFNqcEpjQWdqeWFpdVg4MXZobXJfZ3hmX2RIem1rWFVuajN1c0dINnctN3lR?oc=5",
-        "published": "2026-05-19T07:00:00+00:00",
-        "source": "Seeking Alpha",
-        "domain": "Seeking Alpha",
+        "title": "Gemini Tops 1 Billion Monthly Users But Loses Momentum? Flagship Model Stumbles and Talent Exodus Raise Alarm at Google - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BX1FYQXhGc2ctRnZ1WE9OVjBQd2plVHZtMjNkY0lkNFpob0ZQSWlWS2VmYzA4eE8zdlc3YWRMTEpzcTZLQTFteEhGY1lwdU1wWmdjOHZuSDY2ZkNHQ0I3OEVGYkoxcnZ1YVJvNVpPbE5mNkl0Z2c?oc=5",
+        "published": "2026-08-11T07:00:00+00:00",
+        "source": "BigGo Finance",
+        "domain": "BigGo Finance",
         "origin": "google_news_rss",
-        "snippet": "Google unveils new $100 per month AI Ultra plan; cuts price of top-tier plan (GOOG:NASDAQ) - Seeking Alpha"
+        "snippet": "Gemini Tops 1 Billion Monthly Users But Loses Momentum? Flagship Model Stumbles and Talent Exodus Raise Alarm at Google - BigGo Finance"
       }
     ]
   },
   {
-    "ticker": "AMZN",
-    "company": "Amazon",
-    "score": 49,
-    "event_name": "AWS re:Invent",
+    "ticker": "AAPL",
+    "company": "Apple",
+    "score": 56,
+    "event_name": "WWDC / Apple product events",
     "event_date": null,
     "date_confidence": "unknown",
     "days_until_event": null,
@@ -375,137 +205,155 @@
     "summary": "Sin resumen IA concluyente.",
     "ai_confidence": "low",
     "score_reasons": [
-      "12 artículos recientes",
-      "Rumores/productos: Trainium, AWS",
-      "Evento mencionado: AWS re:Invent, Amazon devices event",
-      "RSI razonable: 49.7",
-      "No descontado 20D: -1.3%"
+      "14 artículos recientes",
+      "Rumores/productos: iPhone, Siri, foldable",
+      "Evento mencionado: WWDC, Apple event, iPhone event",
+      "RSI razonable: 47.8",
+      "No descontado 20D: -0.8%"
     ],
     "market": {
-      "ticker": "AMZN",
-      "price": 256.92498779296875,
-      "rsi": 49.676203649376546,
-      "sma20": 259.5282485961914,
-      "sma50": 255.84649932861328,
-      "perf_20d": -1.2624433226948173,
-      "perf_60d": 1.9988838046451018,
+      "ticker": "AAPL",
+      "price": 346.8500061035156,
+      "rsi": 47.83583790174439,
+      "sma20": 351.0845016479492,
+      "sma50": 344.4982019042969,
+      "perf_20d": -0.7610665182073428,
+      "perf_60d": 9.992392380147574,
       "status": "ok"
     },
     "articles": [
       {
-        "title": "AWS re:Invent 2026 | Livestream - Amazon Web Services (AWS)",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JS00xcFZFRC1oSGRMNmRWT2MweVczclVzX2s3TzFyX09JZk0wa0E4MkU4cFk3Z21ieGFHSFVnRTdFbXRVbWNlc2FURnNKY2ZoQVA3bTh6ckx5V2hGa3VV?oc=5",
-        "published": "2026-12-02T08:00:00+00:00",
-        "source": "Amazon Web Services (AWS)",
-        "domain": "Amazon Web Services (AWS)",
+        "title": "Next Apple event: Expected dates and what Apple could launch next - Macworld",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYQmVCTEk2RG15YllmbEQ3RktxLWp1QUxGUEloNE1Gb3pwMldjU2V3eGhGOFBKWnBhUFVma2YtNm95c0h0cDdZaFFkblVrX2J5WmlOanU0b2pUQVJ3VEYzNG81RVJKUktydGM3ajRaVGotWjFxUDNGLW9n?oc=5",
+        "published": "2026-11-24T08:00:00+00:00",
+        "source": "Macworld",
+        "domain": "Macworld",
         "origin": "google_news_rss",
-        "snippet": "AWS re:Invent 2026 | Livestream - Amazon Web Services (AWS)"
+        "snippet": "Next Apple event: Expected dates and what Apple could launch next - Macworld"
       },
       {
-        "title": "AWS re:Invent 2026 Starts Monday: Sam Altman Joins CEO Keynote as OpenAI Holds 2 GW AWS Chip Deal - Tech Times",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdk9WSk5QQmdQV2ZIeTA2cWRWemJEbXNEQTQ4MUVLdUNkQ3laMGNUWEJFRjN3YVRMNTVlMGtlRUVTbWVRQ2RFVTkwdzZCeUJndGk3WGl5MzQyMW12dDZVMUNNSmo3SHRSMW1EbkNHczZoUnVpVnl6Y1BKTjRWVVYxZmRQdlR4Z3pCUjJXOXZ3QUprNjh0UmtCdVMzc3Q0OHNsaHQzaDFDRlBncVIwR19IWEVUa1RkWmVaRTIxeTU2eW82WlJpMDFDcm1TalphU2lSNDh6NTMtSTkzSTVZaE1Teg?oc=5",
-        "published": "2026-11-30T07:37:05+00:00",
-        "source": "Tech Times",
-        "domain": "Tech Times",
+        "title": "WWDC 2026: Everything Apple Is Expected to Announce on June 8 - Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFMtTjhBb0dCWTlpMGhUOE00NnNfOWo5U2JpcEZxTU9QbHZWcHgzN0tjY1dWcFByQjd5QjgyNnplZjBHZU5yajA2ZHFWWjlPQzVYTGdPUnpUVGFKcDZTbThLeU5EQmh0Q21tMW5FakRKQ0w5N0ZwblRLU01VNUdRbGRDdUtEVlhJSTV1bmFXcWR2bi1kOEhxV2N3?oc=5",
+        "published": "2026-06-01T07:00:00+00:00",
+        "source": "Newsweek",
+        "domain": "Newsweek",
         "origin": "google_news_rss",
-        "snippet": "AWS re:Invent 2026 Starts Monday: Sam Altman Joins CEO Keynote as OpenAI Holds 2 GW AWS Chip Deal - Tech Times"
+        "snippet": "WWDC 2026: Everything Apple Is Expected to Announce on June 8 - Newsweek"
       },
       {
-        "title": "5 things you need to know about re:Invent, AWS’s biggest annualcloud event of the year - About Amazon",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Uc1JyeTJ6TTJwcWhKbmQ2NGlseW5zMUk4b28yZDVqZnpDQU04Mk1kTVlCczRweG9xYWZ1X2g3ZExWQ2lua2M2WDEzXzdSTk5fMC1McHpiN2lLazVvcVdvU0hNVmJzamd3?oc=5",
-        "published": "2026-11-13T08:00:00+00:00",
-        "source": "About Amazon",
-        "domain": "About Amazon",
+        "title": "How to Watch Apple's WWDC 2026 Keynote: Siri's Biggest Test Yet May Finally Be Here - PCMag",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzhrcVVjQndFSXMyblc4czBYcVJjcUl6SkVVc0J4T0QwZlI4SWNvRjlTS2lLSXBfT2RMZWd5aUUxUVdNUV9RUzk2MTNsd2pWWGVUS2Rzd1NyZE15ZDZ4UkhNSmJrRkVQd2FqcFNNdURTc0Uzd3RYMGxiWGpwNTJDMld4QWQ4RDJ5eGwyUlZhTGs?oc=5",
+        "published": "2026-06-08T07:00:00+00:00",
+        "source": "PCMag",
+        "domain": "PCMag",
         "origin": "google_news_rss",
-        "snippet": "5 things you need to know about re:Invent, AWS’s biggest annualcloud event of the year - About Amazon"
+        "snippet": "How to Watch Apple's WWDC 2026 Keynote: Siri's Biggest Test Yet May Finally Be Here - PCMag"
       },
       {
-        "title": "Amazon releases open-weight AI model as potential China crackdown looms - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5",
-        "published": "2026-12-01T17:45:01+00:00",
-        "source": "CNBC",
-        "domain": "CNBC",
+        "title": "Apple WWDC 2026: AAPL Stock Slips As Lack Of Launch Deadline For Siri AI Spooks Retail Investors - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeWp6RzN0bUVFZjFfYzlfdGMxQjlLRGNwQUhSX3BUUDR3cXVGSHhwWnRPWGJBLXZnYWdBSF9naG9QWUxVR3FfWVdpczNKVnVHSEhqS3JYcGZKVmF4T1dmOWpaLUtIdWh1akU0YjVFcVVoazVuenN2V18za1pFN0RvVXh6c1czUml5RGZ1Sk1NUmMxejJCcjAyN3FuQUh5S25SUTZ6dzhjOWRyRkVrRXh4ZXN3U3VObFBTdm02b0FkMmlCeXAtR0NZczBMY1g3dHJrcXBoaDhfbWZ3eVBmZmdfajM2T0IwaG5zWGJJbA?oc=5",
+        "published": "2026-06-08T07:00:00+00:00",
+        "source": "TradingView",
+        "domain": "TradingView",
         "origin": "google_news_rss",
-        "snippet": "Amazon releases open-weight AI model as potential China crackdown looms - CNBC"
+        "snippet": "Apple WWDC 2026: AAPL Stock Slips As Lack Of Launch Deadline For Siri AI Spooks Retail Investors - TradingView"
       },
       {
-        "title": "OpenAI and AWS expand partnership at re:Invent - OpenAI",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
-        "published": "2026-12-02T02:52:05+00:00",
-        "source": "OpenAI",
-        "domain": "OpenAI",
-        "origin": "google_news_rss",
-        "snippet": "OpenAI and AWS expand partnership at re:Invent - OpenAI"
-      },
-      {
-        "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements - About Amazon",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKSUZ5cDZpRVNkLWRVUGd4NjY3bGdtYndfMVh6RE9sOU1BT21jb1RLQ2cwQzl3QXJaRTFfUmlVWjMxQTBBTTlPUWRsRnN6Rk9ibjJRYndtOEFSeERtellIYUhfdHV3bk5pM3JPLVZNeGpWdE10Y0F3eXlR?oc=5",
-        "published": "2026-12-01T17:45:06+00:00",
-        "source": "About Amazon",
-        "domain": "About Amazon",
-        "origin": "google_news_rss",
-        "snippet": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements - About Amazon"
-      },
-      {
-        "title": "Amazon Device & Services Event 2025: Date, time, and what we expect to see - Tom's Guide",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVNRRi0zTVQwbjY3VDJObXI3VjMwcHpnWjNyWFNINVhIcmRqWk56RWxXTGRLRzJNMWJzRG8xQ19ORndpY0l4OWZZa3R1NTlxQV9sX0dyX09aYUc5dS01ZWJLVlVWRzFKNEcwWC1FTzMtMVZxb0dTOVBDODJHV2FOZnpFWHVZMTZqR3ZRWXZwempxU2I1elZJTkRJQ0pHQXZkLWo5SW1ZNTdpNWF5Q3dKYTdXMHNzQQ?oc=5",
-        "published": "2025-09-29T07:00:00+00:00",
-        "source": "Tom's Guide",
-        "domain": "Tom's Guide",
-        "origin": "google_news_rss",
-        "snippet": "Amazon Device & Services Event 2025: Date, time, and what we expect to see - Tom's Guide"
-      },
-      {
-        "title": "Amazon Devices Event – September 2019 - About Amazon",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTmRHRVJfMGNwSmw5RlhmTDE5MXhScktmTXA1dWtxMlBZcTNIaElyYmtTZTNqTldadTluOXJuUEktaFVmNXo0bEFWS2hMWUpKMEljOEo1cW1VWnZ4Yk1nOUpEYXM5NDRvdVJNMk9nUmp0WG5na2VBV0ppSnZkRDYwN05B?oc=5",
-        "published": "2019-09-24T07:00:00+00:00",
-        "source": "About Amazon",
-        "domain": "About Amazon",
-        "origin": "google_news_rss",
-        "snippet": "Amazon Devices Event – September 2019 - About Amazon"
-      },
-      {
-        "title": "Leadership rejigs at Microsoft as Panos Panay exits to head Amazon Devices - People Matters - HR News",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOVRPenk2ZFljV05maE5xTEFoSzlTajE1aTF3UEdhRklXZWx2V2NLVWNLdEM4T2FJSkJWMEVsM0RVMlpPZ2IzN3ZqeEpZN2VvRVp2ajh4aER4U25RWGRxQnN5dXMyNnZubzJ3N3ZNM3MxRGdwUTg0VEtuOWU3VV9pVHZaNVFmd0lrVmlkWDRnazdocjJNb2RrdzNtZGV4YmlsMXNfeGthcmhlV1JBVEZVR3RyUi1GSlV2UzJHSDh3bllCbzQ?oc=5",
-        "published": "2023-09-21T07:00:00+00:00",
-        "source": "People Matters - HR News",
-        "domain": "People Matters - HR News",
-        "origin": "google_news_rss",
-        "snippet": "Leadership rejigs at Microsoft as Panos Panay exits to head Amazon Devices - People Matters - HR News"
-      },
-      {
-        "title": "Amazon unveils new open-weight AI model, faster chip at annual conference - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
-        "published": "2026-12-01T21:01:31+00:00",
-        "source": "Reuters",
-        "domain": "Reuters",
-        "origin": "google_news_rss",
-        "snippet": "Amazon unveils new open-weight AI model, faster chip at annual conference - Reuters"
-      },
-      {
-        "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2VPSmFYNWlnWnhKemNiN19EcWlzalQ0d21qRk1kS2VORDhuQkxmOG5IdDVRaXNqQzlYbUd5QWRxVGdrc0JJU0dWZDUzTEVPQk05NjVlLXVUY2JTRzFVMzZfc1RjN0hsVW9ORE1lS1pLdzg4d1NxazkzaDFTSk81Zlk2Q3BERmRSUlZlV2xLV3BuZWJfNGhwaWU0bHBPbTJ3?oc=5",
-        "published": "2026-12-04T07:31:00+00:00",
+        "title": "Apple WWDC preview: Apple gets a second shot at its AI rollout - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLU5FYlpFRnNTekt5cU0yX281Sk1VY0N4WUxUb0xCaTBzS3RhVjVfSkc5cGZOY2h3cnlwUEpsNmJsUG1VUW5xSWNYZWRSb1FqWUhvX3hzaU9xVXAzVlhONVRlVDdqcEhOVy1tRVU0bTVWTU1PMXVja0JqbHNzVTczQ0x5V3VhOHB6alBFX0cyN2NiV09SYjZQeWRYMFd0dWY5cG5OUVRzUGUzSnc?oc=5",
+        "published": "2026-06-08T07:00:00+00:00",
         "source": "Yahoo Finance",
         "domain": "Yahoo Finance",
         "origin": "google_news_rss",
-        "snippet": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn - Yahoo Finance"
+        "snippet": "Apple WWDC preview: Apple gets a second shot at its AI rollout - Yahoo Finance"
       },
       {
-        "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbUJwenQzYnVLaE4xQ1lMRDBxOGtvSmF1Ml9yanlkVngyTHhCS1Flb1BxamF6eFVxNFYtOTdZMUpxYWk5YjA3aFFBSDQxMl9sX0NaZmtuSmZfVWJaY1RnNXlYcTAzNkxzMl9OVnhpQ3ZZdjE0b29CNU9uQzBrYldrU1Itb1d1NzI3dWVwRm1WcEpxeldKLW9HT2ZGejA4MlAxelBORFdCOA?oc=5",
-        "published": "2026-12-01T17:45:00+00:00",
-        "source": "WSJ",
-        "domain": "WSJ",
+        "title": "Apple's WWDC: Tim Cook's AI legacy at stake in his final developer conference as CEO - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QMTlnV2JMXzZ0bnQ2eGZJUWlGb2g0MU5ZRmhYNFQ2T281Wms1LWlTU3VraXBJVnItVGk1RWlVRjc1WmJIZTE0Y3FLRUJUTkwzSmVrLUtoYk05dkpvcjZ2QXNfQTJIMVR6SkJkVmQ2MUIwODJKQk9FWEJ2Y9IBgAFBVV95cUxPZHJJckZLLXN5VEc5NHh1YlZFWmYxbmdwNWVRR21Yb0Myb01hRjJJWGVoUWVaak02TnRnMnU5a05ONW9pRC0ybnR0VjRzd1dpN1FmcVlHQ1hmOGE1aWRHOGE5Mm9QRlRsbmNKSFZLeWIxaTJzU1BLYl9oRlZIb2tRRQ?oc=5",
+        "published": "2026-06-05T07:00:00+00:00",
+        "source": "CNBC",
+        "domain": "CNBC",
         "origin": "google_news_rss",
-        "snippet": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them - WSJ"
+        "snippet": "Apple's WWDC: Tim Cook's AI legacy at stake in his final developer conference as CEO - CNBC"
+      },
+      {
+        "title": "Apple Event Plans: New Products Coming in 2026 - MacRumors",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1M0VzS2gzNDN3dndISkNSTTRKTktzOXRsT0FtSWxtRzlvTThUWmhjY0I1eWZPNGFKc0F4bEVVR2RYSGFOS2tKNVo2LVlqTVRkTkhsVUxzOA?oc=5",
+        "published": "2026-09-30T07:00:00+00:00",
+        "source": "MacRumors",
+        "domain": "MacRumors",
+        "origin": "google_news_rss",
+        "snippet": "Apple Event Plans: New Products Coming in 2026 - MacRumors"
+      },
+      {
+        "title": "Apple (AAPL) Sets iPhone Launch Event. The First Under New CEO John Ternus - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcW9BT3d1eWhRSUU4Z2xzQlBHQmF2MHRSNVdSc1Q5aHNqM182OXg5R1d6LTl5QjZ5Mng3ck4tQzlOcnFZMVVLLXpHQlRmSFpPcTlhbzZUQThDZE9ocWZyc08xZU9wdjdreFRrWFY3RklyTzZwTXBfTTNKdDhjZFVncndINThFeUNJeEh0VW1ITHhmSzhy?oc=5",
+        "published": "2026-09-06T07:00:00+00:00",
+        "source": "Yahoo Finance",
+        "domain": "Yahoo Finance",
+        "origin": "google_news_rss",
+        "snippet": "Apple (AAPL) Sets iPhone Launch Event. The First Under New CEO John Ternus - Yahoo Finance"
+      },
+      {
+        "title": "Apple will launch 10+ new products soon, with September event coming - 9to5Mac",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2tZa0xCdTNpQVNSLXZ1WlN6MUMxSHNxUnBKQzVHM2lQMHFENDF3T1RYd19PaWJWN2F4R0RTeDRIclZrRmZJYjVqT1ZBUVN6U1NpZXR1TENKS1lNVlBDakg5Q3NWTXBYN2RxY29Bb1I0RnNmTklFazJQZ0ZsVHRnLUM1Qks5eV9ob0hYaUlfTVhxRm5teVE3clZJTDRsbGM?oc=5",
+        "published": "2026-08-19T07:00:00+00:00",
+        "source": "9to5Mac",
+        "domain": "9to5Mac",
+        "origin": "google_news_rss",
+        "snippet": "Apple will launch 10+ new products soon, with September event coming - 9to5Mac"
+      },
+      {
+        "title": "Inside John Ternus' first Apple launch event as CEO: Foldable iPhone Duo, AI and more - Fox Business",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmN1RTVrU0dvZGJ1Zk80WEJjS3JaU3pWMXF5U29XZDZXdWYta2RsSTBxWTlremp2bkJWcEdDN285eF9xQU13a29MeVV1UEFIVHhmb0lqUTZpaU1iR0Npbnp3QWtyVVRGV29ubkZ5UEw0cHZtclE3ZWRZTTdjT1hLcGlvZUxSanpDZ0RsdFY3aFdkZ2hUS1ozVkxjbFA1RjBtMGkxZjZCTHBweDRTbFVqOXI3c2HSAboBQVVfeXFMTlViN3BoandDWmlWU3V0dWpfY1MzYXNLTldObEhLREZiQVQ2Vmw2Q0VnMFdPZmxRZ25wV25pN1MxV0FHVkg4WVNRdVA5M08tNFdkRmVMUEI4a21kS1AxbVBQNGVjRlZzclNuTWtxYjlyUkdRMDgzcDA5R2JZdDJuWmdrN2xZVHU5R3ZrTTZfVkVuTVd5SFNfQXJ2Q0xUUHpNbjFQSmswR2U5cEVreWk3YTZYUUJGSDM0dkR3?oc=5",
+        "published": "2026-09-10T07:00:00+00:00",
+        "source": "Fox Business",
+        "domain": "Fox Business",
+        "origin": "google_news_rss",
+        "snippet": "Inside John Ternus' first Apple launch event as CEO: Foldable iPhone Duo, AI and more - Fox Business"
+      },
+      {
+        "title": "Apple just revealed a clue about its September iPhone event date - 9to5Mac",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV190VWRoWktyUXVTeFk5M2FkbEpvNzItVjRyWVNMZ2Rrb0pmNlNaTnd3RWNVeU4tY3YwUVlqMEtQcUVObWtnR2MzV1ZCQVR6UmIwTWxlcHBQQjRjZzljWHdBdjJUSFhpTGpmSE1fcWs2bWFLeXRBN01QV05wdG91NFlGRWRrRVkyM2tQS21jR3pFNUJBeHVVb0lScEI?oc=5",
+        "published": "2026-08-04T07:00:00+00:00",
+        "source": "9to5Mac",
+        "domain": "9to5Mac",
+        "origin": "google_news_rss",
+        "snippet": "Apple just revealed a clue about its September iPhone event date - 9to5Mac"
+      },
+      {
+        "title": "How Apple stock usually reacts to big iPhone reveal events - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXhuTmJUZ2JRZlpfVVVBWWMzM1o3OXpDdHN6dEp3Y2Nhb2pPZ21VS1VFeEpNT1dwdHVXM05MVUM3dFZLSUJxdWstcGt0TWV1LVdIQkFCOURneVFyRUI3c2MyMVFaZ3JCMXVWQUJwV212VFNPQU1sLXFISU1Bd0xlakVKaEgxWHJyZW9KNWhrWGI5TW1iTXU2bjN6VDh0TmgwVVNEenRCd2FhdjNHX01IdUhKVzdaMVhzb3c?oc=5",
+        "published": "2026-09-09T07:00:00+00:00",
+        "source": "Yahoo Finance",
+        "domain": "Yahoo Finance",
+        "origin": "google_news_rss",
+        "snippet": "How Apple stock usually reacts to big iPhone reveal events - Yahoo Finance"
+      },
+      {
+        "title": "Apple will launch five new products next month, here’s what’s coming - 9to5Mac",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQczdUb1dmVWtlUW1nQjU5MXpaOWxPQk93a2xuMzVmVERzN0VmRXQwaVFQQlE2MUhjU2ZiQjVKaUU4VVZsZkZoWk5tV0VRa293LWNOakVuYjhyVWlOZVd3TDUtSnhEWTJnNFhJMWR5VnIwa3NDcFVRLUdtUy0zSXFZclgtOGowSTBrbk1kX0FPX0Z6QVJlODlzMEJDS210dw?oc=5",
+        "published": "2026-08-03T07:00:00+00:00",
+        "source": "9to5Mac",
+        "domain": "9to5Mac",
+        "origin": "google_news_rss",
+        "snippet": "Apple will launch five new products next month, here’s what’s coming - 9to5Mac"
+      },
+      {
+        "title": "Apple: Ignore The Usual Naysayers (NASDAQ:AAPL) - Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QdDk0eXFsOEY0cnBzbW9DR21lQ0NDOGFTdnp2b1UzN2NsZXVITlg2eHcxSThJZ1BuUDNsS1NvTUg4bEwxWkMxU21SSThYT2dPRElkRWZGZlNfbGZmTTVsOHZQYVJPcl9GaGxUQVFzMXU4a2ZFM3I2d0lKdnVKUQ?oc=5",
+        "published": "2026-09-14T07:00:00+00:00",
+        "source": "Seeking Alpha",
+        "domain": "Seeking Alpha",
+        "origin": "google_news_rss",
+        "snippet": "Apple: Ignore The Usual Naysayers (NASDAQ:AAPL) - Seeking Alpha"
       }
     ]
   },
   {
     "ticker": "META",
     "company": "Meta Platforms",
-    "score": 43,
+    "score": 50,
     "event_name": "Meta Connect",
     "event_date": null,
     "date_confidence": "unknown",
@@ -519,20 +367,21 @@
     "summary": "Sin resumen IA concluyente.",
     "ai_confidence": "low",
     "score_reasons": [
-      "11 artículos recientes",
+      "10 artículos recientes",
       "Fuentes confiables: bloomberg.com",
-      "Rumores/productos: smart glasses",
+      "Rumores/productos: Ray-Ban",
       "Evento mencionado: Meta Connect",
-      "RSI razonable: 53.7"
+      "RSI razonable: 49.2",
+      "No descontado 20D: -0.4%"
     ],
     "market": {
       "ticker": "META",
-      "price": 645.8099975585938,
-      "rsi": 53.72831128975972,
-      "sma20": 621.651498413086,
-      "sma50": 662.0651989746094,
-      "perf_20d": 6.731337892241496,
-      "perf_60d": 0.2219176052865368,
+      "price": 627.510009765625,
+      "rsi": 49.23070514898691,
+      "sma20": 619.6149993896485,
+      "sma50": 664.7007995605469,
+      "perf_20d": -0.3952365451388884,
+      "perf_60d": -4.004955342441219,
       "status": "ok"
     },
     "articles": [
@@ -564,13 +413,13 @@
         "snippet": "Meta is putting its muscle behind Muse as the AI app takes off - TechCrunch"
       },
       {
-        "title": "Meta considers smartphone and 'constellation' of other AI devices - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1ctSUhBLWJXWlN3STd3RWNPSGd0a1F1bkg5aEpFVGJaVTE5UzR2M2licmNsdTFMMGRmU0dqY1VfSVNDaFpETmpKVVZCWEh6SThyZ2IxeFlNaFZ1UmpESEh5cDMyRHBXSFMwZFBaYlFzUDBGSlpXbzZWSmJqQlRfY01aZ3p0azRSSUVmNnlEZF9MaGZEWlFLVzBEbkd5djdqX1Z0TFoxRzlWUFktdy1nNGtqdEpVLThuaWZVT3pkemI?oc=5",
-        "published": "2026-12-03T18:57:35+00:00",
-        "source": "Yahoo Finance",
-        "domain": "Yahoo Finance",
+        "title": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHN2XzVXa21HakxBTjFHd0R2MVJMWWgzYWVjcS1SNjNVNkRGd0ZQYkxBSlhTY1ZFRWVwSGtUMWNNSmpEYW84WDAwU3NFWE1sOV96UU5zRTN6VXBJbHZpbjduUFRibHV5ZnlaV0J0TkdsZHlMbGFhcGhwbDllWUNPal9xcjk2WkRKaHUtTHQ4a1lEeWJMTVZkNWZvZHA2MlU3SHQ0NkVWZEhEMU1BWkRYakNjc3NzNW9waGFtaldEbWQzc3N6UXc?oc=5",
+        "published": "2026-12-03T15:33:31+00:00",
+        "source": "Bloomberg.com",
+        "domain": "Bloomberg.com",
         "origin": "google_news_rss",
-        "snippet": "Meta considers smartphone and 'constellation' of other AI devices - Yahoo Finance"
+        "snippet": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse - Bloomberg.com"
       },
       {
         "title": "Meta starts selling $299 Muse Charm AI device - Reuters",
@@ -582,13 +431,13 @@
         "snippet": "Meta starts selling $299 Muse Charm AI device - Reuters"
       },
       {
-        "title": "Meta announces 12th new app of 2026 - Social Media Today",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSExRTzdFZkRMNlJUME14T0FJZnVCNEpFUy1STHcxQWhjOE9hN0JTVUtYdjNSX2NwRnRKdENaVWJpOUVRTmlMWWJRWWRISXdxMmFacXNvdTRRX3lQcE0wMFlkenppS1FGclAyMUJobzkzZ1lkeFpUUFJURTRYN0NwRXhWQV83aGhE?oc=5",
-        "published": "2026-12-02T04:30:33+00:00",
-        "source": "Social Media Today",
-        "domain": "Social Media Today",
+        "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTNUJRbTBSeW5rRWxrZkZLZzJFMWc5aDViWmp2dlZuOUt3SnN2RjNWSHB4OUczNmZvMkdDT0JraF9tWUxWWkg5QU9GeFNyOUhzNlEzNVBsNERTOVUydUNoWFJjU2pHLUNUVzdLOWY0dDc4dmtBUUp2OWJR0gF_QVVfeXFMTURFUEFtZ1hfQ2NoallFZHdHbGxYTFJjR0wyX0pXODJjUkcydTd0b3RpRkpBRi0weGlDbVJUUTRRZjAxcndmTXdTMm55OEE5bDhFcDZPS01wRHo2WHplZE5kbVJtenNWQ2VWY3hHSW4yM3NfWnMzdTV5SUstdzYtTQ?oc=5",
+        "published": "2026-12-01T17:42:22+00:00",
+        "source": "CNBC",
+        "domain": "CNBC",
         "origin": "google_news_rss",
-        "snippet": "Meta announces 12th new app of 2026 - Social Media Today"
+        "snippet": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware - CNBC"
       },
       {
         "title": "Meta Stock Climbs On Muse AI Excitement. Here's The Next Potential Catalyst. - Investor's Business Daily",
@@ -618,22 +467,300 @@
         "snippet": "Meta Doesn’t Want to Be a Social Media Company Anymore - Mother Jones"
       },
       {
-        "title": "Meta unveils AI-powered smart glasses with display and neural wristband at Connect event - AP News",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWVZCaWROU1VNcEhydEV3aVpYRHdVYW1hMlNXbTgwaWtYVElPMFliaHBQd2tLXy15b2FIZWhpTENqWUwxSlAxYVJoMW5qY0dCM1gzbDFDRHNqSDN0WTlabEhEcVpzWVNHRmVSelBMLXk1MkJmS1BkRk15VlNYdXJnOTZyS0FkRnpTMG85MXVnT1RzTllrcWhLckN5OEhlR1BxNFE?oc=5",
-        "published": "2025-09-17T07:00:00+00:00",
-        "source": "AP News",
-        "domain": "AP News",
+        "title": "Meta Unveils Camera-Free Ray-Ban Audio Glasses to Defuse Privacy Backlash - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qX2l1czN5b1Y3d3VkclFobU5NZ0ZUQUI5QVppNWRqRVlrMER6RzBIdndNckxzNlk1RDdUcmJvYWxRaTMteGxsN1hzUjVNcldaQXAzLUVrdWlULXFEOEJiUHpBYnNnSVc0cWhGWTFkQlFmTjVIWGc?oc=5",
+        "published": "2026-09-28T07:00:00+00:00",
+        "source": "BigGo Finance",
+        "domain": "BigGo Finance",
         "origin": "google_news_rss",
-        "snippet": "Meta unveils AI-powered smart glasses with display and neural wristband at Connect event - AP News"
+        "snippet": "Meta Unveils Camera-Free Ray-Ban Audio Glasses to Defuse Privacy Backlash - BigGo Finance"
+      }
+    ]
+  },
+  {
+    "ticker": "AMZN",
+    "company": "Amazon",
+    "score": 49,
+    "event_name": "AWS re:Invent",
+    "event_date": null,
+    "date_confidence": "unknown",
+    "days_until_event": null,
+    "trading_window_start": null,
+    "trading_window_end": null,
+    "window_status": "unknown",
+    "opportunity_type": "none",
+    "rumors": [],
+    "market_sentiment": "unknown",
+    "summary": "Sin resumen IA concluyente.",
+    "ai_confidence": "low",
+    "score_reasons": [
+      "12 artículos recientes",
+      "Rumores/productos: Trainium, AWS",
+      "Evento mencionado: AWS re:Invent, Amazon devices event",
+      "RSI razonable: 51.0",
+      "No descontado 20D: -2.7%"
+    ],
+    "market": {
+      "ticker": "AMZN",
+      "price": 258.7799987792969,
+      "rsi": 51.03830985290589,
+      "sma20": 259.6924987792969,
+      "sma50": 255.69559967041016,
+      "perf_20d": -2.7252565625182523,
+      "perf_60d": 2.527735751621729,
+      "status": "ok"
+    },
+    "articles": [
+      {
+        "title": "AWS re:Invent 2026 | Livestream - Amazon Web Services (AWS)",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JS00xcFZFRC1oSGRMNmRWT2MweVczclVzX2s3TzFyX09JZk0wa0E4MkU4cFk3Z21ieGFHSFVnRTdFbXRVbWNlc2FURnNKY2ZoQVA3bTh6ckx5V2hGa3VV?oc=5",
+        "published": "2026-12-02T08:00:00+00:00",
+        "source": "Amazon Web Services (AWS)",
+        "domain": "Amazon Web Services (AWS)",
+        "origin": "google_news_rss",
+        "snippet": "AWS re:Invent 2026 | Livestream - Amazon Web Services (AWS)"
       },
       {
-        "title": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHN2XzVXa21HakxBTjFHd0R2MVJMWWgzYWVjcS1SNjNVNkRGd0ZQYkxBSlhTY1ZFRWVwSGtUMWNNSmpEYW84WDAwU3NFWE1sOV96UU5zRTN6VXBJbHZpbjduUFRibHV5ZnlaV0J0TkdsZHlMbGFhcGhwbDllWUNPal9xcjk2WkRKaHUtTHQ4a1lEeWJMTVZkNWZvZHA2MlU3SHQ0NkVWZEhEMU1BWkRYakNjc3NzNW9waGFtaldEbWQzc3N6UXc?oc=5",
-        "published": "2026-12-03T15:33:31+00:00",
-        "source": "Bloomberg.com",
-        "domain": "Bloomberg.com",
+        "title": "AWS re:Invent 2026 Starts Monday: Sam Altman Joins CEO Keynote as OpenAI Holds 2 GW AWS Chip Deal - Tech Times",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdk9WSk5QQmdQV2ZIeTA2cWRWemJEbXNEQTQ4MUVLdUNkQ3laMGNUWEJFRjN3YVRMNTVlMGtlRUVTbWVRQ2RFVTkwdzZCeUJndGk3WGl5MzQyMW12dDZVMUNNSmo3SHRSMW1EbkNHczZoUnVpVnl6Y1BKTjRWVVYxZmRQdlR4Z3pCUjJXOXZ3QUprNjh0UmtCdVMzc3Q0OHNsaHQzaDFDRlBncVIwR19IWEVUa1RkWmVaRTIxeTU2eW82WlJpMDFDcm1TalphU2lSNDh6NTMtSTkzSTVZaE1Teg?oc=5",
+        "published": "2026-11-30T07:37:05+00:00",
+        "source": "Tech Times",
+        "domain": "Tech Times",
         "origin": "google_news_rss",
-        "snippet": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse - Bloomberg.com"
+        "snippet": "AWS re:Invent 2026 Starts Monday: Sam Altman Joins CEO Keynote as OpenAI Holds 2 GW AWS Chip Deal - Tech Times"
+      },
+      {
+        "title": "5 things you need to know about re:Invent, AWS’s biggest annualcloud event of the year - About Amazon",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Uc1JyeTJ6TTJwcWhKbmQ2NGlseW5zMUk4b28yZDVqZnpDQU04Mk1kTVlCczRweG9xYWZ1X2g3ZExWQ2lua2M2WDEzXzdSTk5fMC1McHpiN2lLazVvcVdvU0hNVmJzamd3?oc=5",
+        "published": "2026-11-13T08:00:00+00:00",
+        "source": "About Amazon",
+        "domain": "About Amazon",
+        "origin": "google_news_rss",
+        "snippet": "5 things you need to know about re:Invent, AWS’s biggest annualcloud event of the year - About Amazon"
+      },
+      {
+        "title": "OpenAI and AWS expand partnership at re:Invent - OpenAI",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
+        "published": "2026-12-02T02:52:05+00:00",
+        "source": "OpenAI",
+        "domain": "OpenAI",
+        "origin": "google_news_rss",
+        "snippet": "OpenAI and AWS expand partnership at re:Invent - OpenAI"
+      },
+      {
+        "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVEVTLWpaVWVLYWlxRWYwX3Z3U1FFYWU0WHlrMTdCMFFuN0dGd0Y0aGFZWUd2X1E1djQxanF2RHY1Q0Mza2tDcXJFRGhXMDRvZ0JhNFZGQVZMeUt1dS1BeDE1ZDJoakdjTTZoMy00aWFVU3RsN0NKUlBmeUJzTVhfaW50a0wwZ2hwN2JkX0g2N1NOVU1FOXVuVG1FLXZtNU8zS2N4RUd3?oc=5",
+        "published": "2026-12-04T12:50:02+00:00",
+        "source": "Yahoo Finance",
+        "domain": "Yahoo Finance",
+        "origin": "google_news_rss",
+        "snippet": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space? - Yahoo Finance"
+      },
+      {
+        "title": "Amazon unveils new open-weight AI model, faster chip at annual conference - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
+        "published": "2026-12-01T21:01:31+00:00",
+        "source": "Reuters",
+        "domain": "Reuters",
+        "origin": "google_news_rss",
+        "snippet": "Amazon unveils new open-weight AI model, faster chip at annual conference - Reuters"
+      },
+      {
+        "title": "Amazon Device & Services Event 2025: Date, time, and what we expect to see - Tom's Guide",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVNRRi0zTVQwbjY3VDJObXI3VjMwcHpnWjNyWFNINVhIcmRqWk56RWxXTGRLRzJNMWJzRG8xQ19ORndpY0l4OWZZa3R1NTlxQV9sX0dyX09aYUc5dS01ZWJLVlVWRzFKNEcwWC1FTzMtMVZxb0dTOVBDODJHV2FOZnpFWHVZMTZqR3ZRWXZwempxU2I1elZJTkRJQ0pHQXZkLWo5SW1ZNTdpNWF5Q3dKYTdXMHNzQQ?oc=5",
+        "published": "2025-09-29T07:00:00+00:00",
+        "source": "Tom's Guide",
+        "domain": "Tom's Guide",
+        "origin": "google_news_rss",
+        "snippet": "Amazon Device & Services Event 2025: Date, time, and what we expect to see - Tom's Guide"
+      },
+      {
+        "title": "Amazon Devices Event – September 2019 - About Amazon",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTmRHRVJfMGNwSmw5RlhmTDE5MXhScktmTXA1dWtxMlBZcTNIaElyYmtTZTNqTldadTluOXJuUEktaFVmNXo0bEFWS2hMWUpKMEljOEo1cW1VWnZ4Yk1nOUpEYXM5NDRvdVJNMk9nUmp0WG5na2VBV0ppSnZkRDYwN05B?oc=5",
+        "published": "2019-09-24T07:00:00+00:00",
+        "source": "About Amazon",
+        "domain": "About Amazon",
+        "origin": "google_news_rss",
+        "snippet": "Amazon Devices Event – September 2019 - About Amazon"
+      },
+      {
+        "title": "Leadership rejigs at Microsoft as Panos Panay exits to head Amazon Devices - People Matters - HR News",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOVRPenk2ZFljV05maE5xTEFoSzlTajE1aTF3UEdhRklXZWx2V2NLVWNLdEM4T2FJSkJWMEVsM0RVMlpPZ2IzN3ZqeEpZN2VvRVp2ajh4aER4U25RWGRxQnN5dXMyNnZubzJ3N3ZNM3MxRGdwUTg0VEtuOWU3VV9pVHZaNVFmd0lrVmlkWDRnazdocjJNb2RrdzNtZGV4YmlsMXNfeGthcmhlV1JBVEZVR3RyUi1GSlV2UzJHSDh3bllCbzQ?oc=5",
+        "published": "2023-09-21T07:00:00+00:00",
+        "source": "People Matters - HR News",
+        "domain": "People Matters - HR News",
+        "origin": "google_news_rss",
+        "snippet": "Leadership rejigs at Microsoft as Panos Panay exits to head Amazon Devices - People Matters - HR News"
+      },
+      {
+        "title": "Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium Chips - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb19VRlZ3LTJ4MGhBTkk0MzB4b3FIMVF5VW1jUmJTZ0hPeWNkVy15bVc2NF9TZ3R2dXpVa3Z5Ti1EcmNOeHlwMXlqbk84RjN3NVptbHJPMHFpdFl3c01ITG1acE81cHJfQm1yTllwbzFlSU55NWRDcnZGYWRnV3ZQMktjdHdNa0Z4UmV6dVV5WXR6YkIyc3Z6QUFGM3dlbTZhMUlIZFBTZzBRQ3VzNXYxamZXRWNmOFEyb1gtVnd3?oc=5",
+        "published": "2026-12-03T16:37:09+00:00",
+        "source": "Forbes",
+        "domain": "Forbes",
+        "origin": "google_news_rss",
+        "snippet": "Amazon Launches Ergo, A Free AI Model Tuned For Its Own Trainium Chips - Forbes"
+      },
+      {
+        "title": "Amazon releases open-weight AI model as potential China crackdown looms - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84V0RSemFkNk5DLWszNEo5eDN5Y19SV1dxdExhUG9pcXhNUFFhZ0NzWHhiNE5COHpSaG1TbGFHZlRFal9wWldqcXZjaVNRbE9KT3N6TlAtSC1obGVnVjBDaG5XckRKRHBmNmNhUy1PdThzQjkt0gF6QVVfeXFMTnR5SEZQRTJCdXFLMXN0Qm5zSWJ1dENOajczbGZaRkZqaEJKeURvb0xuTm9SNktrcnNxWmhLaTdNYTRmT2w2UF92eXo2NzlpZXduLWJBdjI5TnVhODVNZ1pHMC1GVEVnRno2RUtKQ1RJaFVtZ1ZFY3prcVE?oc=5",
+        "published": "2026-12-01T17:45:01+00:00",
+        "source": "CNBC",
+        "domain": "CNBC",
+        "origin": "google_news_rss",
+        "snippet": "Amazon releases open-weight AI model as potential China crackdown looms - CNBC"
+      },
+      {
+        "title": "Amazon Enters the Open Model Race With Ergo - PYMNTS.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTNnYU9fb2hzOUQwV2xPcHlDTWwyNlNEQmlXQ1g0RExKZnVGeWZVMHNDX2xlQmwyZzhCNmdCM0JQSjNCTmVrS29adzhUWFJKNnpLdy1qTGxsemd3THdhTjREVm9uN3AyQW5sOWZVWWxmNG9tYmFyMHEwLXNxaVBRN0M5M2VGekV4X3VRTGctaU9LY1Z0X1JOVUZiX3dpTU4tOS1J?oc=5",
+        "published": "2026-12-04T00:20:57+00:00",
+        "source": "PYMNTS.com",
+        "domain": "PYMNTS.com",
+        "origin": "google_news_rss",
+        "snippet": "Amazon Enters the Open Model Race With Ergo - PYMNTS.com"
+      }
+    ]
+  },
+  {
+    "ticker": "AMD",
+    "company": "Advanced Micro Devices",
+    "score": 42,
+    "event_name": "AMD AI / Computex / Advancing AI",
+    "event_date": null,
+    "date_confidence": "unknown",
+    "days_until_event": null,
+    "trading_window_start": null,
+    "trading_window_end": null,
+    "window_status": "unknown",
+    "opportunity_type": "none",
+    "rumors": [],
+    "market_sentiment": "unknown",
+    "summary": "Sin resumen IA concluyente.",
+    "ai_confidence": "low",
+    "score_reasons": [
+      "12 artículos recientes",
+      "Rumores/productos: Ryzen AI, GPU",
+      "Evento mencionado: AMD Advancing AI, AMD Computex",
+      "RSI razonable: 45.6"
+    ],
+    "market": {
+      "ticker": "AMD",
+      "price": 451.1400146484375,
+      "rsi": 45.56923882931438,
+      "sma20": 479.2300033569336,
+      "sma50": 530.8959979248046,
+      "perf_20d": 11.557868807465255,
+      "perf_60d": -10.41699579413724,
+      "status": "ok"
+    },
+    "articles": [
+      {
+        "title": "AMD Advancing AI 2026 Opens With Zen 6 Venice, Helios, and Open AI Rack Bet - Tech Times",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUhzNFNuYTFIbXllZmwtMWtoQ1JZeHdGUXZkdDU4ck1nM2UxZEcyajJuSy1CZy1vVHcxZGRKWHdXam9XaUpTN1BCdTBicFVzUFRDRUNqUzhYV2JNZjVpdDdvY0E3eTdUNzJYTU9VNXl3cVplRDQ4N1NEXzJVa0t3bHhwOW1kdjFwRW5iMTMwZFpNWnJRTF94MlJoR01TWWRCQWJkQnhYNW8zbUMtTDZIaTk4S3dHQjRsRmZj?oc=5",
+        "published": "2026-07-22T07:00:00+00:00",
+        "source": "Tech Times",
+        "domain": "Tech Times",
+        "origin": "google_news_rss",
+        "snippet": "AMD Advancing AI 2026 Opens With Zen 6 Venice, Helios, and Open AI Rack Bet - Tech Times"
+      },
+      {
+        "title": "Can AMD Narrow Hardware Gap With NVDA? This Analyst Sees Advancing AI 2026 Event As Key Catalyst - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdHl5UXVTYjl6WnRkeUt1cUNRbEduZ1RydzRzMDlib2dNdjExSEVXaU51THRBQUZ0dTBQX3dPZkhMcUNMYUxQUkcwTDF4X3RXOXFQcGxZeFAwT2dTVDVYTFR4MUc2aTdpRWdfbnVvWEptVm1yTUtGR0dtT1lFNjhBLXY0eEhiSUloMnhHanNwODhqQTA5bW80?oc=5",
+        "published": "2026-07-21T07:00:00+00:00",
+        "source": "Yahoo Finance",
+        "domain": "Yahoo Finance",
+        "origin": "google_news_rss",
+        "snippet": "Can AMD Narrow Hardware Gap With NVDA? This Analyst Sees Advancing AI 2026 Event As Key Catalyst - Yahoo Finance"
+      },
+      {
+        "title": "Can AMD Narrow Hardware Gap With NVDA? This Analyst Sees Advancing AI 2026 Event As Key Catalyst - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUThOUlhQd0k2V0Z6dm1hQTJ2bHNzWUV2YTNjdVRWYUpfOXFCTHdQV3FxeFcxVVg4V0h3LXRqalpHXzBMbi00Y1B4cnBKRURzem02ZmVQbG9jTi1OcE94UUtjM2gwbXhGSlQ2R3BBRUU5eTI1MDNtTk5WOS1LZHg2ZnoweXEwT1RZNi1mcFRWbWh3UGdweVQ2bHVWVmtvOFdFSjhBcTJZVHUyZ2IzbGJuUlFHRG5jeVFOZDctX2lqdVZnN0xlMzdjUXFqWjFGOHJRMUtDV1dvMUdHR3lhZmVlZkNyc282TkJDSTBDag?oc=5",
+        "published": "2026-07-21T07:00:00+00:00",
+        "source": "TradingView",
+        "domain": "TradingView",
+        "origin": "google_news_rss",
+        "snippet": "Can AMD Narrow Hardware Gap With NVDA? This Analyst Sees Advancing AI 2026 Event As Key Catalyst - TradingView"
+      },
+      {
+        "title": "What to expect at AMD Advancing AI 2026 - IT Pro",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdm1UZXVqTW5Wd1p3d1V2bzZEOU9CNURDYlg2WHExbl9JZFVOOE80ZTFlQTFmUGFGdXY0QW95SWVycUJuc1ZFV0cwUk4xcFoyZGd4N0MxTUhFLXVqQ3piTzNSVFdpOEdEb2Z4czgxZWJveXhibXVLX2VxbGtPV2Vfa1ZB?oc=5",
+        "published": "2026-07-21T07:00:00+00:00",
+        "source": "IT Pro",
+        "domain": "IT Pro",
+        "origin": "google_news_rss",
+        "snippet": "What to expect at AMD Advancing AI 2026 - IT Pro"
+      },
+      {
+        "title": "AMD Advancing AI 2026 Keynote Live Coverage - ServeTheHome",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84ZkZfSkZKZ0Z3dHhzekYzcTk5Q19yV0dTWm1uR1JjcGFyZ1BQWWdrdWl6amFHMnk0U3hhNTY1WmFxRU9mUnhwb0FzSXJuMjJjektObmR4LUxDM0tkUjBTUUZBSy01VXI2VTE0ZFN2a1V1d2RYa1VQSlgzVmpQQQ?oc=5",
+        "published": "2026-07-23T07:00:00+00:00",
+        "source": "ServeTheHome",
+        "domain": "ServeTheHome",
+        "origin": "google_news_rss",
+        "snippet": "AMD Advancing AI 2026 Keynote Live Coverage - ServeTheHome"
+      },
+      {
+        "title": "AMD Expands AI Leadership Across Client, Graphics, and… - AMD",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWtjeVZtdjZHTUx2YVlJb0JDQW1SbVFjenFaOVYtUUFNaG5hZEQwNGdKb1R6aF9ITEYwczhQQWF2T2RrR2ZfN1otcjBpY1lkUlYyUGVQM2lybHd0SC1BYjJGOERsRG16azhub2x1dTNIaDVOOEJBOVMzYmc4d3FRYnZWWnY0QQ?oc=5",
+        "published": "2026-01-05T08:00:00+00:00",
+        "source": "AMD",
+        "domain": "AMD",
+        "origin": "google_news_rss",
+        "snippet": "AMD Expands AI Leadership Across Client, Graphics, and… - AMD"
+      },
+      {
+        "title": "AMD Courts Gamers At Computex With New X3D CPUs, GPUs, And EXPO ULL RAM - HotHardware",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCX05HM084ZzVuRFhJdXRpVXF0a1oyUkVfQ00tcEwxbDV2Rm82NGlhVjI3S1VGTEVQTHQ0UGo1SjE4U0R3SzNldDFzQTBkYmNWZ2lIVHlOaWgxU0FYWVFocU1EcDloZw?oc=5",
+        "published": "2026-05-31T07:00:00+00:00",
+        "source": "HotHardware",
+        "domain": "HotHardware",
+        "origin": "google_news_rss",
+        "snippet": "AMD Courts Gamers At Computex With New X3D CPUs, GPUs, And EXPO ULL RAM - HotHardware"
+      },
+      {
+        "title": "AMD Gives Consumers and Businesses More AI PC Options with Expanded Ryzen AI 400 Series Portfolio - AMD",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjI4ZWxhSnNBZWhYelFvQjBLQkI1X29IV2twWjdKX3FyZHJpX1lwZGZVWGQ0b3dUV3hraHp1bjJMNGkteDRzQ3JoRVZFdmR1N3dMVjQ0ZS12WUt5b09OdW5hZV9xcUVSbTZvNi1PNFpzN3FBTUVMcF9na3FXVWg0OTQ4S1MzWXJW?oc=5",
+        "published": "2026-03-02T08:00:00+00:00",
+        "source": "AMD",
+        "domain": "AMD",
+        "origin": "google_news_rss",
+        "snippet": "AMD Gives Consumers and Businesses More AI PC Options with Expanded Ryzen AI 400 Series Portfolio - AMD"
+      },
+      {
+        "title": "AMD Computex 2026 Announcements: 9070 GRE/7700X3D/5800X3D/EXPO/Longevity & More - The FPS Review",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUjVrdi05dGhOQzR1bl9QeG8xWGJhZWtkVlF5N0hFcW9uZjBRUzliRmFJT0tOc19NOC1rTFBCZ21IRThQTzBJelVyQnFhRVVWd2g1MzJ1WjRRMUo2aFhSdW9ZaGRsZGFVcXE5cG55RnJFNjRKRTF4c2hOS3ZHOGJwZ1dXaE5sRGItb2ZNaE9zYTZyemg0cTBtd3RoNFoxalN5YzVRSy1zekstWjhCSklCYzFpa2Y1a29Z?oc=5",
+        "published": "2026-05-31T07:00:00+00:00",
+        "source": "The FPS Review",
+        "domain": "The FPS Review",
+        "origin": "google_news_rss",
+        "snippet": "AMD Computex 2026 Announcements: 9070 GRE/7700X3D/5800X3D/EXPO/Longevity & More - The FPS Review"
+      },
+      {
+        "title": "AMD Ryzen 9 5900X3D Leak Reveals 128MB Cache Chip [2026] - shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sWjRRbjAyNjVyRUFRU2FTVHdCbXZ5ZFU3WEkzSFBMT1kxNUZQdHZ4aU9UdGJiM1lrbkxYbmd6elJ1UGdpdHlTbkRoTjFIWExSX1RyRTdVaXVhYTRwa1NFMEVQOUR2X0Q1UW1vcm10cmw?oc=5",
+        "published": "2026-10-03T11:38:54+00:00",
+        "source": "shattered.io",
+        "domain": "shattered.io",
+        "origin": "google_news_rss",
+        "snippet": "AMD Ryzen 9 5900X3D Leak Reveals 128MB Cache Chip [2026] - shattered.io"
+      },
+      {
+        "title": "Intel reportedly set to hike CPU prices by 10% ahead of 'major annual product' launch in March 2027 — report says AMD will follow up between June and July - Tom's Hardware",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNb0xQajFkVDlROXlzVFI2ZDdzazloYXdIZW5hSmVVeU9yd1ZQbGdnYkpIUjZPNmxJVDYxcWJqQzVXZDl2LTFfdDdKNUgwUjhhTGF1OUYxX25Ja1hiNkFUWGhNN0ZjUzNpbEN6MGJtcGltNHFRUE1NNkMzalJMX25XdzNjdG5MRk1EOVRKTlhiX0lvNU5LMkxNQWtoMTRHQ28tVktsa2d0Sy1lMm54VlJMOHVsaFJKX1l1NjJQY2pzV2FfbjhSU0pDNl9zdWstQjVhN3J2NUE0eDBDZllBYV9ieFpUczZSQk1xOXh2QUpsdXA2bk9ySk1WbF90eWZmc2ZVVklCaV9BNHFFREVHeVllc0YyRkJkdUdPZzlkU2M2LU5HN3g2QjMyMXlVU1MyQQ?oc=5",
+        "published": "2026-09-08T07:00:00+00:00",
+        "source": "Tom's Hardware",
+        "domain": "Tom's Hardware",
+        "origin": "google_news_rss",
+        "snippet": "Intel reportedly set to hike CPU prices by 10% ahead of 'major annual product' launch in March 2027 — report says AMD will follow up between June and July - Tom's Hardware"
+      },
+      {
+        "title": "AMD Merges New RDNA 3.5 iGPU Firmware Files Ahead Of Next Product Launch - Phoronix",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GN1VEZkVXQlk0Rk51SzE3eGJMdG5tMTVxYzc2T3ozay14LTY5RTRqWXo2WVotTFVLWWVQVTRrbG1KdHlWbDA5Y0xKSVByRkVoUnVuaVhRbVZwd2Y5aWhZRTN0TjBHREU?oc=5",
+        "published": "2025-07-08T07:00:00+00:00",
+        "source": "Phoronix",
+        "domain": "Phoronix",
+        "origin": "google_news_rss",
+        "snippet": "AMD Merges New RDNA 3.5 iGPU Firmware Files Ahead Of Next Product Launch - Phoronix"
       }
     ]
   },
@@ -654,19 +781,19 @@
     "summary": "Sin resumen IA concluyente.",
     "ai_confidence": "low",
     "score_reasons": [
-      "14 artículos recientes",
+      "13 artículos recientes",
       "Rumores/productos: Copilot, Surface",
       "Evento mencionado: Microsoft Ignite, Microsoft Build",
-      "No descontado 20D: -15.3%"
+      "No descontado 20D: -16.0%"
     ],
     "market": {
       "ticker": "MSFT",
-      "price": 454.1499938964844,
-      "rsi": 28.058442173105746,
-      "sma20": 501.20849609375,
-      "sma50": 516.82419921875,
-      "perf_20d": -15.259455506676767,
-      "perf_60d": -7.7755682631566625,
+      "price": 467.1099853515625,
+      "rsi": 31.76289123299756,
+      "sma20": 505.29749603271483,
+      "sma50": 517.6997991943359,
+      "perf_20d": -15.95717963103709,
+      "perf_60d": -4.991357439147803,
       "status": "ok"
     },
     "articles": [
@@ -680,22 +807,22 @@
         "snippet": "Microsoft Ignite 2026 | Live News - Microsoft Source"
       },
       {
-        "title": "Microsoft Ignite 2024: Elevate your security strategy with AI | Microsoft Security Blog - Microsoft",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMzQtQTM2X1l5TDFSVkhlMDRHcFN3WW5xczk4aDAtZm1HNzJadndDSEpjTHMzOVluQXc5LUNVZVRqMmpmM2Q4OURFR254OFB3a0I0bThTaDZjS3o5ZW96ZERaWXd4WlJNUW1FODNuZXRLRnptOHFBazBkVU5yYXNfaTFfUXVXUWljcFNONEdyVEZlbEI0Mzg1aWdLOE1jVmlMVWo4OEl1RERfQzFYWFViTmNkdWlfVDBIUEVrdzhHZUhfOU1TSFE1a2pNdkcwXzVFVi1kSmI4SndGQQ?oc=5",
-        "published": "2024-09-19T07:00:00+00:00",
-        "source": "Microsoft",
-        "domain": "Microsoft",
+        "title": "Microsoft Ignite 2026 | Explore More - Microsoft Source",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSWtxNmQxNDB1V1lMSUdubGdyM1ZyTjlVYzMzRFNTeEs3RVM0WkZlT1luUVNSSFlQeE0yc3pGNUhCT3l3eXFjc2Zfbk9uNzlYbGpjOFlBTldSUQ?oc=5",
+        "published": "2026-11-16T23:19:03+00:00",
+        "source": "Microsoft Source",
+        "domain": "Microsoft Source",
         "origin": "google_news_rss",
-        "snippet": "Microsoft Ignite 2024: Elevate your security strategy with AI | Microsoft Security Blog - Microsoft"
+        "snippet": "Microsoft Ignite 2026 | Explore More - Microsoft Source"
       },
       {
-        "title": "Connect with Microsoft at these cybersecurity events in 2024 - Microsoft",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFNUemh2ZVN5YTdkT0JXcWszM1JJeHdpRWkzZFp6azhuc2hFUWNSODY0VlV1LWdDejFhbmtic0IyS0tGRlBUZEdYR040WVFHaEdyZC1rZnpkZGllaFM3aU9xSm1BMDhxeFZhY0hYWGpzVW43WTRGOHpWQjVVMUlBbTZqWEd2V2phdnd3RmJQcld4Q3hJV3dlU2xLbEJRVTZCajVDSWlRSHhtN0EtX0lobnhlY3M1RmJJQ2c?oc=5",
-        "published": "2024-02-01T08:00:00+00:00",
-        "source": "Microsoft",
-        "domain": "Microsoft",
+        "title": "Microsoft Build is Going Back to San Francisco on June 9-10, 2027 - Thurrott.com",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2kzU01rM0pYMzRsaXF1NU9fZVdXS2VvRnVKN000QVZFeFFZdTJLZzJSSllfZTd2SEM3WU9UekhmQ1RVWkNpSGJEVUp6YnA2NC1Mc3o4QjRNNFlWUlE1Z3NnSk1nU2F0M3dXXzFoU3RKQ1NObW5pd2dkT3ZCR3ZGeGRyNDU5S3NaNnI0S3lJbzhDOThOelpCZ3A2cC1qUElUWWRucDVhdkI2QQ?oc=5",
+        "published": "2026-12-02T08:00:00+00:00",
+        "source": "Thurrott.com",
+        "domain": "Thurrott.com",
         "origin": "google_news_rss",
-        "snippet": "Connect with Microsoft at these cybersecurity events in 2024 - Microsoft"
+        "snippet": "Microsoft Build is Going Back to San Francisco on June 9-10, 2027 - Thurrott.com"
       },
       {
         "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences - Microsoft Source",
@@ -725,13 +852,13 @@
         "snippet": "Microsoft's Ignite Conference Shows AI Product Innovations, Oppenheimer Says - Moomoo"
       },
       {
-        "title": "Microsoft Build 2026 Confirmed for June, Moves Back to San Francisco - PCMag",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2tCWllyS2JaSlAzbk1kZ0t6ckV4bVFMVHM2bGJmWTBnN0x2aTlxWUp1LWxHOTVsVXh3TG9pYUpwYm9CZnBfN3RQazRaNHN5bG9XRFNfZ2MwNW9PdnBGdDhGNnpIal8xODNTX1h2NnZhQ19YcW43c1RXNDc2bHM2d2dqTjR0cTRaNk9PZGY5MUNqRlkzMzJvcXZ3?oc=5",
-        "published": "2026-03-04T08:00:00+00:00",
-        "source": "PCMag",
-        "domain": "PCMag",
+        "title": "Microsoft Build 2026 sessions every startup should attend - Microsoft",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXZROWNQOE5UZ0pydm5KOWpUMzZUczg1Nm9RaDdmM0t1UUh1c1BTQmp3aHd2cFZlWjY2UEoyZGhtUTlmNEV1eWpRbUJtOXgzTmswWEJvcXBVTDN1S1pISTZGaDB5Qmd3ODVUdFh2Q2loYW8yVzByNDdYejdfTkRPUHp4UkdhdmVjRHlaU29XZGQ1amxIbXdxN3ZJMWIxSXA5Sk1ZTXQ0cw?oc=5",
+        "published": "2026-05-05T07:00:00+00:00",
+        "source": "Microsoft",
+        "domain": "Microsoft",
         "origin": "google_news_rss",
-        "snippet": "Microsoft Build 2026 Confirmed for June, Moves Back to San Francisco - PCMag"
+        "snippet": "Microsoft Build 2026 sessions every startup should attend - Microsoft"
       },
       {
         "title": "Microsoft Build 2026: How to Watch, What to Expect - CNET",
@@ -741,15 +868,6 @@
         "domain": "CNET",
         "origin": "google_news_rss",
         "snippet": "Microsoft Build 2026: How to Watch, What to Expect - CNET"
-      },
-      {
-        "title": "Hear from Microsoft Security experts at these top cybersecurity events in 2025 - Microsoft",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRkZ3aDZpNkVQNFl3WGhibkdVa0QtS2ZzVG15dFRpbktzMXpvV3MzcEJ0ZTJOWVZJTXNqUTBlQkxqd2RvUnhvbGdNMVlpaHJvOGM3VVVkd29wd1AtWFlidGJYWFJoTERaZjJwM3Nad3JkUHVHUlJxRklVcFRyRGdxVFQxX2oxS3YtX1JXdS1NQ254d05HVW91NnlReVFPeV9kTFIwNVlVOFg2ZmxHdGVGc3AzOGo2QU54R2ZEcFVWTnJPUnJfMi10dy1ub1J5b0NLOWc?oc=5",
-        "published": "2025-02-03T08:00:00+00:00",
-        "source": "Microsoft",
-        "domain": "Microsoft",
-        "origin": "google_news_rss",
-        "snippet": "Hear from Microsoft Security experts at these top cybersecurity events in 2025 - Microsoft"
       },
       {
         "title": "MSFT Stock Records Best Month In A Year: AI PC Tease With NVDA And A Super App For Copilot Are Aiding The Stock - TradingView",
@@ -770,13 +888,13 @@
         "snippet": "Microsoft: Reversing My Sell As Operating Margins Beat Capex Splurge, Revenue Could Surge On AI, Azure - Seeking Alpha"
       },
       {
-        "title": "Microsoft teases new era of AI-driven devices at annual developer conference - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2hudE1XOEVGajhxeFBhMXZBbDRYTHJieG1waXZLRG85S3lNSGFKWnVCQnNLWnd0RmNsZjBGcFoxQlhqR3l5T1A5Ni02UU42SnRZUEJ5WWJMMUJPTWdBVjV2SW5NQ0NUQ25JWURYSEVJdmFTMGlGX2M3VHpWLUs2MG5MeFh4aUJrcjk4OG16OHk3S0tUSW9JUW5jR0JrWU9HRUNJcFpqcVdxVXFmR0wwOEIyODNESk5HWUE?oc=5",
-        "published": "2026-06-03T07:00:00+00:00",
-        "source": "Reuters",
-        "domain": "Reuters",
+        "title": "Microsoft Build: MSFT Partners With NVDA On AI Hardware Push, Launches New Models And Quantum Chip - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORlFWUjZzQ1NNQ29vakpGV2tvYWpDWVotSGh1VTVCUThkdHo3RkRLLTlZdmdMczQ2VTdmY1JVNDJfOHA0bmxnNHl6MGhRcDlUTkFrd3Rqc2c1UFRrUnJvM1JCaFhFY1Y0X3BKX1BVRXFqdkotVFl5eVVkWEp5NEVrREhZUzRTWll4Q2NSeDNiSkFReWlBSVJ3WU9NM3VGQlM5blBhbnJxYnB2VVFrZko4QjV1Z3dSMVF5THBSQmxTLXRlS0FBS0REUUxDV3k5Y1ZHd2NTZGNiVzRHMHkzMllNeEE0b2drMlc2TVVhMjhn?oc=5",
+        "published": "2026-06-02T07:00:00+00:00",
+        "source": "TradingView",
+        "domain": "TradingView",
         "origin": "google_news_rss",
-        "snippet": "Microsoft teases new era of AI-driven devices at annual developer conference - Reuters"
+        "snippet": "Microsoft Build: MSFT Partners With NVDA On AI Hardware Push, Launches New Models And Quantum Chip - TradingView"
       },
       {
         "title": "Microsoft's First AI Surface PC: What Does It Offer? - Investopedia",
@@ -801,7 +919,7 @@
   {
     "ticker": "NVDA",
     "company": "Nvidia",
-    "score": 39,
+    "score": 37,
     "event_name": "Nvidia GTC / SIGGRAPH",
     "event_date": null,
     "date_confidence": "unknown",
@@ -815,19 +933,19 @@
     "summary": "Sin resumen IA concluyente.",
     "ai_confidence": "low",
     "score_reasons": [
-      "9 artículos recientes",
-      "Rumores/productos: Rubin, data center",
+      "10 artículos recientes",
+      "Rumores/productos: Rubin",
       "Evento mencionado: Nvidia SIGGRAPH, Nvidia AI event",
-      "No descontado 20D: -23.3%"
+      "No descontado 20D: -23.6%"
     ],
     "market": {
       "ticker": "NVDA",
-      "price": 139.29490661621094,
-      "rsi": 34.72101219114474,
-      "sma20": 157.1032470703125,
-      "sma50": 194.7213000488281,
-      "perf_20d": -23.295758846610358,
-      "perf_60d": -36.208597624629455,
+      "price": 138.80999755859375,
+      "rsi": 34.55983307941578,
+      "sma20": 157.07900161743163,
+      "sma50": 194.71160186767577,
+      "perf_20d": -23.56277924381276,
+      "perf_60d": -36.43066625270318,
       "status": "ok"
     },
     "articles": [
@@ -859,22 +977,31 @@
         "snippet": "Jensen Huang's Congressional Grilling Collides With GTC as Nvidia Moves Flagship Event to Washington in Policy Push - BigGo Finance"
       },
       {
-        "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’ - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZRVJUakJKQ1JMTFVIbUx4dkpJcndqaEtRdHVwTnBxbjduNGxsa0hScjdpcG41N3k1MGFyWGUtQnA1OFJreG9Jb09Od0pMaGgteml0MVVXQmVGa0RqYXRHNXZIcUlNLVpVVXlzd9IBckFVX3lxTE9xbUZ5dG85RTRRSl9JaHRyVGk1Q05DV0ZCNDFvTEYtNVRDQWFKbG5YZG9ha3BUSldSRHNTYVY0MTJ1eWtBMmc2OHdfM3l0R01iSjdNZ2syUDNhc0VjZ1pzSkhyc0VvV3A5UE1ZYXhjU3MxUQ?oc=5",
-        "published": "2026-12-02T15:26:26+00:00",
-        "source": "CNBC",
-        "domain": "CNBC",
+        "title": "Nvidia CEO Jensen Huang's brief appearance was the biggest news from GTC DC - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaEdQT1lRbTdWNnlGLTZDMEs0LUlpTHZqWTZIalc2UEtGZGxWNmtJSzkzUEprQllHc3RaYmdDN2Z6bU9jbmJYd2JXakpKR3B2Y1dSeWU0emJUblo5ZUNzdWY4czlSSHRPemRqWFNUR0xvbnlobzh1M2dkYmgzQ2R6WVpWQ1I0TV9xTG5xZ01RTkNybVNtc1RkblZFRHRNcFFXT2ZGOUZzdHJnMWdqeXRqOUIxSHJjSlFISlM1b2I1Vzc2TEJxNWY1MHpCYkNlUmc?oc=5",
+        "published": "2026-12-02T17:53:28+00:00",
+        "source": "Yahoo Finance",
+        "domain": "Yahoo Finance",
         "origin": "google_news_rss",
-        "snippet": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’ - CNBC"
+        "snippet": "Nvidia CEO Jensen Huang's brief appearance was the biggest news from GTC DC - Yahoo Finance"
       },
       {
-        "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
-        "published": "2026-12-01T21:02:11+00:00",
-        "source": "Reuters",
-        "domain": "Reuters",
+        "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model — ‘own your own intelligence,’ company says in the wake of heightened export controls - Tom's Hardware",
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQdHJzME1IX053aGRzaTZ3WEFjay1kVE9WOVZySzU3eFFIZWY1dDNSMHB3eWdwX3NydjRiR2RPTUlTdUdWcnpRbUNCd09OQ2pGN3VTd01TaVRWYmNYb0F0c05fVFhMaDF3MUZjS0dYZnZsQVpPdVFBa1ZrN3kySDVOTGhnN0MtZzNROEIyb09EbVhXSkE1MDlsMWlxUDBZUEVSdDlMbnpCY2txX2ZyOHE5dUdsODY1eDAteFBZVnBoN3NLRTdjTFdQc1g4bkFsZ3RxY2FIMXhDa0dMUHVoOVJBbmlkVFRWMEtzSG5EemZLSTJOeDREemNab2JHdnlzMTNTZVhBTFBnZ3BFdjhHRTJ3VW9mOFFIdWZvZ1RhaEJfNlh4WTByLWw0eVpxY1FjTDZVLV9PdmFNZm44Tzlha3pQMkY2dkFsNHYtTWpfNk9VNUdSYjhNQWMtWGUwcFliY0hRZHktRzRSRQ?oc=5",
+        "published": "2026-12-03T12:30:00+00:00",
+        "source": "Tom's Hardware",
+        "domain": "Tom's Hardware",
         "origin": "google_news_rss",
-        "snippet": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO - Reuters"
+        "snippet": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model — ‘own your own intelligence,’ company says in the wake of heightened export controls - Tom's Hardware"
+      },
+      {
+        "title": "SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost? - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSVJGVmJabklsby0td3VFcnRtbUZ2dnRJZWF3Z1RSTlBJOHpsa2czd2RUellVWGVyLUZqVHVLbjNma2hOX1VmSjlYTVpsSUFWRGpHa3dTM2tIcXJhUlJOTzNaOUtEaXRxbnpGZzY0c1o4Zmd1TzVqZHpyRjFMUnd0bUdNRmd5YjFMenZIVHU2eUhkWV9wOHozelc1VFU1Z3hYTmc1ajlHdmFtRElCVDV0cjlVaWFUZ2U2dDZzc2JpcnBIRFVw?oc=5",
+        "published": "2026-12-02T21:31:00+00:00",
+        "source": "Investor's Business Daily",
+        "domain": "Investor's Business Daily",
+        "origin": "google_news_rss",
+        "snippet": "SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost? - Investor's Business Daily"
       },
       {
         "title": "SIGGRAPH 2026: The Evolution of AI Technology and the Future of the Conference - Architosh",
@@ -934,16 +1061,16 @@
       "12 artículos recientes",
       "Rumores/productos: cloud",
       "Evento mencionado: Oracle earnings, Oracle AI event",
-      "No descontado 20D: -13.7%"
+      "No descontado 20D: -15.3%"
     ],
     "market": {
       "ticker": "ORCL",
-      "price": 99.43000030517578,
-      "rsi": 36.24802281612918,
-      "sma20": 113.13100051879883,
-      "sma50": 125.33480041503907,
-      "perf_20d": -13.65925916699946,
-      "perf_60d": -34.987577665778446,
+      "price": 97.5199966430664,
+      "rsi": 35.19443159429311,
+      "sma20": 113.03550033569336,
+      "sma50": 125.29660034179688,
+      "perf_20d": -15.317824294970029,
+      "perf_60d": -36.2364358007462,
       "status": "ok"
     },
     "articles": [
@@ -1020,31 +1147,31 @@
         "snippet": "Oracle Will Downsize Its Product Teams Because Of AI - Gizmodo"
       },
       {
-        "title": "Oracle earnings will show whether its expensive AI bet is starting to pay off - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenc2ZXg3dkFWYTRsQzN5Zlp4bk1SSHFDLU85enVOTTB2ZzRpY3hRT1BCVmVLWEU0S19MUUxyMDc4eVk0NkVxX3FHcU1MYmY5SjdVU0tCRHhLaFVjOTBjbWlnMzVhTDdWYjA2UXlYSjIwMnBFSVlBdC1rNXNSeXE5VHJ2Z0vSAYoBQVVfeXFMTWpiUV9zT2FhRXQ4am84Z2hxaXB4UkxMNW1KZmhNdzZnelctMlN3Zm1sMkE4UFlDOEpOcno5dU1UbUFfZGFCYW1RcXhJZEFZYWF5OEVOcTFtaTY1aUtpYTc0SkM2OU1aYTV2dWtmaGdnc2FLUXJ3cUt3dl8xaHg3b2QtVEUzTkRqSVV3?oc=5",
-        "published": "2026-03-10T07:00:00+00:00",
-        "source": "CNBC",
-        "domain": "CNBC",
+        "title": "‘Priced for Trouble,’ Says Investor About Oracle Stock - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOakN2WEdkMkRNS2JfOGNWUTVxYkNFSXJMR2JaUHRPN3NIdzhjbVBxRjN6U2tYcDgxT3NGOVpHR2Z2Q3RLWE1tYXdZZ0Q2OFBUaUQ1YVYxbnpNTmlLVHdnbjU2MTRGWFk5OU9wNFozejFwanhWaWlYOEdQVWZ6YmREejZCXzFLWnVBaUV5a1hpNzZReWMxQnhvWDVEZ0pfY3JIR2c?oc=5",
+        "published": "2026-12-04T22:40:20+00:00",
+        "source": "Yahoo Finance",
+        "domain": "Yahoo Finance",
         "origin": "google_news_rss",
-        "snippet": "Oracle earnings will show whether its expensive AI bet is starting to pay off - CNBC"
+        "snippet": "‘Priced for Trouble,’ Says Investor About Oracle Stock - Yahoo Finance"
       },
       {
-        "title": "Oracle Earnings On Deck As Rally For AI Stocks Wobbles. Here's What To Watch. - Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbTFtc0FjaEJmcnc3ckota1BBMVl4blVHRGpGWEJoWUJ6T0Z1dDg5UEY0MlVnUWxwS2tFWEtRQmpSZmtZakVSYkNBVHZKWnBKbXFFOGlmTGVEeUkyY2FIVzJfZzlnZ0lfQzdSblFtM0JIdm9ZNFhXVTVDTFZsNVdqSEMwSmZtQmJoX3Utc1p4WUhPTkE?oc=5",
-        "published": "2026-06-08T07:00:00+00:00",
+        "title": "Oracle, CoreWeave Stocks Feeling Pain From Familiar Source - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeV9oYXJKMDkwa3o3SXI3ck51Z1BQYW15cjV6WHptM3NRY2o5UHdtTWVlZEEzTUp1SEFQYV96QzhjMVRkU0lIcWpNNE00WkpfOFRzZll0UEZhQzBtU1UwM0xzZ1VRTXlLX3ZYVURjMV9BRC1NLXFoVUxhWkJMbndYNm5sZXFwTmVMUWxwMGtGWkQ?oc=5",
+        "published": "2026-12-04T16:46:00+00:00",
         "source": "Investor's Business Daily",
         "domain": "Investor's Business Daily",
         "origin": "google_news_rss",
-        "snippet": "Oracle Earnings On Deck As Rally For AI Stocks Wobbles. Here's What To Watch. - Investor's Business Daily"
+        "snippet": "Oracle, CoreWeave Stocks Feeling Pain From Familiar Source - Investor's Business Daily"
       },
       {
-        "title": "Oracle and Adobe Earnings: A Closer Look - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG1ZV0duZDloVjFkSV9pWmx3N2Y5OXMtZHFQTFdKellVWDJoT0hTekxaSkY3U0E3M2dyU3ZadlNwUURPdWI4a0FCajZxcU5tdDMwOFRFZWU0UXFqeUVsLW81WVlTWjJfOFdhMXVyTnlSUlBHTHpRbVZPQTZTVWt5SWx2Mzl3U1pPUkhfd1g4VkttZ0JqYmhZcG9Idw?oc=5",
-        "published": "2026-09-08T07:00:00+00:00",
+        "title": "Oracle Sells 4-Year-Old AI Chips At a 20% Premium, Boosts Cloud Outlook - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFhkZFdGMTdwczhjV3JrVkh6UjlDck1jRWduQjYwWGFpNGNxWGM3OV95UU44aXhENkw4U1lVc3MyQlhMU2VqZWt2dHVvQTNIZ0pBenRwbDJmX3FwOVFJTExRMUxtRkkxRnE4bi1fWVdqV1MzdG9qNmNZaVhvOVdJalh2TElJWVJ4aTFLVE0tYUdOQklLMXJYbDFpRUxWRkM1X2Frd0U5c3ZNTDMzYjdyTGRwTzhFN0JVaGQ2d0pCRm8zVzRHUHE0?oc=5",
+        "published": "2026-12-04T13:37:01+00:00",
         "source": "TradingView",
         "domain": "TradingView",
         "origin": "google_news_rss",
-        "snippet": "Oracle and Adobe Earnings: A Closer Look - TradingView"
+        "snippet": "Oracle Sells 4-Year-Old AI Chips At a 20% Premium, Boosts Cloud Outlook - TradingView"
       },
       {
         "title": "Catalyst watch: Fed meeting, earnings blitz, Oracle AI event, and a pure-play hockey stock (SPY:NYSEARCA) - Seeking Alpha",
@@ -1058,10 +1185,10 @@
     ]
   },
   {
-    "ticker": "AMD",
-    "company": "Advanced Micro Devices",
-    "score": 35,
-    "event_name": "AMD AI / Computex / Advancing AI",
+    "ticker": "CRM",
+    "company": "Salesforce",
+    "score": 37,
+    "event_name": "Dreamforce / Salesforce AI updates",
     "event_date": null,
     "date_confidence": "unknown",
     "days_until_event": null,
@@ -1074,127 +1201,136 @@
     "summary": "Sin resumen IA concluyente.",
     "ai_confidence": "low",
     "score_reasons": [
-      "11 artículos recientes",
-      "Rumores/productos: GPU",
-      "Evento mencionado: AMD Advancing AI",
-      "RSI razonable: 45.4"
+      "12 artículos recientes",
+      "Rumores/productos: CRM",
+      "Evento mencionado: Dreamforce, Salesforce earnings",
+      "No descontado 20D: -19.0%"
     ],
     "market": {
-      "ticker": "AMD",
-      "price": 450.05999755859375,
-      "rsi": 45.42977352541508,
-      "sma20": 479.1760025024414,
-      "sma50": 530.8743975830079,
-      "perf_20d": 11.290802262919208,
-      "perf_60d": -10.631455102468102,
+      "ticker": "CRM",
+      "price": 180.22999572753906,
+      "rsi": 29.57185398081856,
+      "sma20": 198.84199981689454,
+      "sma50": 220.2015997314453,
+      "perf_20d": -18.964977851738716,
+      "perf_60d": -25.83127747837899,
       "status": "ok"
     },
     "articles": [
       {
-        "title": "AMD Advancing AI 2026 Opens With Zen 6 Venice, Helios, and Open AI Rack Bet - Tech Times",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUhzNFNuYTFIbXllZmwtMWtoQ1JZeHdGUXZkdDU4ck1nM2UxZEcyajJuSy1CZy1vVHcxZGRKWHdXam9XaUpTN1BCdTBicFVzUFRDRUNqUzhYV2JNZjVpdDdvY0E3eTdUNzJYTU9VNXl3cVplRDQ4N1NEXzJVa0t3bHhwOW1kdjFwRW5iMTMwZFpNWnJRTF94MlJoR01TWWRCQWJkQnhYNW8zbUMtTDZIaTk4S3dHQjRsRmZj?oc=5",
-        "published": "2026-07-22T07:00:00+00:00",
-        "source": "Tech Times",
-        "domain": "Tech Times",
+        "title": "The Top 5 Dreamforce Announcements for IT: AIforce, MCP Security, and More - Salesforce",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uTXdQclRSMEFpbWdQdVg1dlFuNlZ1Ylk3bzhod0NyWmFZVTBUa1BSelVzQVR4Ujl3Yk5OWWktdlJEMi1QbDdLVV9SQl9FbnFhUUFTd3ZrZ2t3Wms4bm5zYTRLV3Nid09fcmNkTDdVZll5cENHTDkyeA?oc=5",
+        "published": "2026-09-22T07:00:00+00:00",
+        "source": "Salesforce",
+        "domain": "Salesforce",
         "origin": "google_news_rss",
-        "snippet": "AMD Advancing AI 2026 Opens With Zen 6 Venice, Helios, and Open AI Rack Bet - Tech Times"
+        "snippet": "The Top 5 Dreamforce Announcements for IT: AIforce, MCP Security, and More - Salesforce"
       },
       {
-        "title": "Can AMD Narrow Hardware Gap With NVDA? This Analyst Sees Advancing AI 2026 Event As Key Catalyst - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdHl5UXVTYjl6WnRkeUt1cUNRbEduZ1RydzRzMDlib2dNdjExSEVXaU51THRBQUZ0dTBQX3dPZkhMcUNMYUxQUkcwTDF4X3RXOXFQcGxZeFAwT2dTVDVYTFR4MUc2aTdpRWdfbnVvWEptVm1yTUtGR0dtT1lFNjhBLXY0eEhiSUloMnhHanNwODhqQTA5bW80?oc=5",
-        "published": "2026-07-21T07:00:00+00:00",
+        "title": "What Is Dreamforce? Everything You Need To Know - Salesforce",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wMHNQNHBKajdqVGwxR0dFTDE1blVnN01vUFpZdWhibHpSX19qaFd2TE4yLTV1Z1JoVkdxRlA1QTI1c241ZWFDNkhyNG1LRkU5aXB2cEs5V19ONU5IakxXcA?oc=5",
+        "published": "2026-08-12T07:00:00+00:00",
+        "source": "Salesforce",
+        "domain": "Salesforce",
+        "origin": "google_news_rss",
+        "snippet": "What Is Dreamforce? Everything You Need To Know - Salesforce"
+      },
+      {
+        "title": "21 Things We Announced at Dreamforce 2026 - Salesforce",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtbVZuN05aZFRscWdLcE1UcDRJb1I2cVY2UFROLVk2WlEwbkpENHY4aS16a09iTVZpSmQwWFJvbmFEcmFxWnBfUkFGYWlHbnlPUGgxUkxrcldLbmFCQlZhRTkwcHd5eWRUeU1Va0o4QQ?oc=5",
+        "published": "2026-09-28T07:00:00+00:00",
+        "source": "Salesforce",
+        "domain": "Salesforce",
+        "origin": "google_news_rss",
+        "snippet": "21 Things We Announced at Dreamforce 2026 - Salesforce"
+      },
+      {
+        "title": "Salesforce Unveils AIforce, Bringing the Full Power of Its Platform to Any Interface - Salesforce",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Qc01GelpWdjE1eUZQeDg1NHB0VVNXUHJHTGJSc244b0NCTEc5V3kzWTJxQVlaSm1LOU9SX3VCYldST0dEYkpVZVRtaFdvT0JFbC1HWU1PTElHTVBxdjVlWnY3T2RhZXpqS2dLZWlB?oc=5",
+        "published": "2026-09-15T07:00:00+00:00",
+        "source": "Salesforce",
+        "domain": "Salesforce",
+        "origin": "google_news_rss",
+        "snippet": "Salesforce Unveils AIforce, Bringing the Full Power of Its Platform to Any Interface - Salesforce"
+      },
+      {
+        "title": "“The New Clippy”: Benioff Uses Salesforce’s Biggest Product Launch in Years to Challenge Microsoft - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFBaaERLNnd3eVJ3ODN5a2w4V0JDb1Q4MmJhbEJqaENlUnVZNmRxbkRpeldiZDZOZDkxdFBzUVJEUE5STG12Y3ozV0lYb3dOdXRfdFQ2NHM3ajZ5OW05bW5SMUw1eTVLZ2JTQ3BuZnh5Q3dGNldmd1E3VHRQZk5TVVM2aDFHdWxPOWdERUtwZnpiRVQ5M0ZJMjhMS1l2ZFRGVzZUTA?oc=5",
+        "published": "2026-09-22T07:00:00+00:00",
         "source": "Yahoo Finance",
         "domain": "Yahoo Finance",
         "origin": "google_news_rss",
-        "snippet": "Can AMD Narrow Hardware Gap With NVDA? This Analyst Sees Advancing AI 2026 Event As Key Catalyst - Yahoo Finance"
+        "snippet": "“The New Clippy”: Benioff Uses Salesforce’s Biggest Product Launch in Years to Challenge Microsoft - Yahoo Finance"
       },
       {
-        "title": "Can AMD Narrow Hardware Gap With NVDA? This Analyst Sees Advancing AI 2026 Event As Key Catalyst - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUThOUlhQd0k2V0Z6dm1hQTJ2bHNzWUV2YTNjdVRWYUpfOXFCTHdQV3FxeFcxVVg4V0h3LXRqalpHXzBMbi00Y1B4cnBKRURzem02ZmVQbG9jTi1OcE94UUtjM2gwbXhGSlQ2R3BBRUU5eTI1MDNtTk5WOS1LZHg2ZnoweXEwT1RZNi1mcFRWbWh3UGdweVQ2bHVWVmtvOFdFSjhBcTJZVHUyZ2IzbGJuUlFHRG5jeVFOZDctX2lqdVZnN0xlMzdjUXFqWjFGOHJRMUtDV1dvMUdHR3lhZmVlZkNyc282TkJDSTBDag?oc=5",
-        "published": "2026-07-21T07:00:00+00:00",
-        "source": "TradingView",
-        "domain": "TradingView",
+        "title": "Salesforce Introduces Agentic IT Service to Compete with ServiceNow in ITSM - CX Today",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnFPRGtmcERUVTQtZkJfeHZVMVZSM1hjanQ4UHcwMEx3dzliZEhUU2xWRG9wOUhSbkRrb19FNFdCTml4bG53QnNjcjVSdUxyVldzWm9wOVpQdVZ0bUVyNHREYl9zekdOcVFOVlRCRjVqR1U0Rmk3QkVkS2p5SDVidXlRY29pRDN1VGVMLUpOdHFSSW96M3NaMkdJYw?oc=5",
+        "published": "2026-09-27T19:47:31+00:00",
+        "source": "CX Today",
+        "domain": "CX Today",
         "origin": "google_news_rss",
-        "snippet": "Can AMD Narrow Hardware Gap With NVDA? This Analyst Sees Advancing AI 2026 Event As Key Catalyst - TradingView"
+        "snippet": "Salesforce Introduces Agentic IT Service to Compete with ServiceNow in ITSM - CX Today"
       },
       {
-        "title": "What to expect at AMD Advancing AI 2026 - IT Pro",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdm1UZXVqTW5Wd1p3d1V2bzZEOU9CNURDYlg2WHExbl9JZFVOOE80ZTFlQTFmUGFGdXY0QW95SWVycUJuc1ZFV0cwUk4xcFoyZGd4N0MxTUhFLXVqQ3piTzNSVFdpOEdEb2Z4czgxZWJveXhibXVLX2VxbGtPV2Vfa1ZB?oc=5",
-        "published": "2026-07-21T07:00:00+00:00",
-        "source": "IT Pro",
-        "domain": "IT Pro",
+        "title": "Salesforce Delivers Record Fourth Quarter Fiscal 2026 Results - Salesforce",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMklQQ05mNG9MTEt2QlB0dUVJZlJYbDB1Vlp2RmE2eWpETWFpTXJWWloycE9Ub0U4UUcwWXI2SnhWMVJEdlFxdDZTdWFDMTRyYlpIYTBOS0FKSzE1ZjloNU5MRXM5STdzZFhRLUFlV2NseHhtelNOQVlYNnkwTVBXZg?oc=5",
+        "published": "2026-02-25T08:00:00+00:00",
+        "source": "Salesforce",
+        "domain": "Salesforce",
         "origin": "google_news_rss",
-        "snippet": "What to expect at AMD Advancing AI 2026 - IT Pro"
+        "snippet": "Salesforce Delivers Record Fourth Quarter Fiscal 2026 Results - Salesforce"
       },
       {
-        "title": "AMD Advancing AI 2026 Keynote Live Coverage - ServeTheHome",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84ZkZfSkZKZ0Z3dHhzekYzcTk5Q19yV0dTWm1uR1JjcGFyZ1BQWWdrdWl6amFHMnk0U3hhNTY1WmFxRU9mUnhwb0FzSXJuMjJjektObmR4LUxDM0tkUjBTUUZBSy01VXI2VTE0ZFN2a1V1d2RYa1VQSlgzVmpQQQ?oc=5",
-        "published": "2026-07-23T07:00:00+00:00",
-        "source": "ServeTheHome",
-        "domain": "ServeTheHome",
+        "title": "Salesforce (NYSE:CRM) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nZ05oVUtQTUZHSUR3MDBhVWdvX21WLXZLUWQwNGMtN3AwNFlfdnJjbG50SVJydWxIMlZsaGl5aC0zMjBKaUhoNHBWMFhFZTFHYV83WHRLTkd4R19xcndDbG0xSkxmQzhkSjcyaF9sUTNyMlZQdVE?oc=5",
+        "published": "2026-11-30T08:00:00+00:00",
+        "source": "Simply Wall St",
+        "domain": "Simply Wall St",
         "origin": "google_news_rss",
-        "snippet": "AMD Advancing AI 2026 Keynote Live Coverage - ServeTheHome"
+        "snippet": "Salesforce (NYSE:CRM) Stock Forecast & Analyst Predictions - Simply Wall St"
       },
       {
-        "title": "AMD Expands AI Leadership Across Client, Graphics, and… - AMD",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWtjeVZtdjZHTUx2YVlJb0JDQW1SbVFjenFaOVYtUUFNaG5hZEQwNGdKb1R6aF9ITEYwczhQQWF2T2RrR2ZfN1otcjBpY1lkUlYyUGVQM2lybHd0SC1BYjJGOERsRG16azhub2x1dTNIaDVOOEJBOVMzYmc4d3FRYnZWWnY0QQ?oc=5",
-        "published": "2026-01-05T08:00:00+00:00",
-        "source": "AMD",
-        "domain": "AMD",
+        "title": "AI Impact on SaaS Stocks: Analysis of Salesforce, ServiceNow, and Snowflake - KuCoin",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUU5yUVpFcXFaYzExWlhhZV9kSkpWektFU0plNmo3bktDRDVHamdnXzlhelpic0Jndjc5VzV5WGNPckVIVlFhbjZOWGIzRk5NblVDRU9wVWUzSUszcGNFRjFHSkF0QVVPalp0TjlTcXpSMjA0elU5RDhvd01PNnlja1NnSWw0aUVtSEp3aU1iSkZPLWU4RmdXLTQ2dFdEOXF5RzdWWjg3WTF1dw?oc=5",
+        "published": "2026-05-25T07:00:00+00:00",
+        "source": "KuCoin",
+        "domain": "KuCoin",
         "origin": "google_news_rss",
-        "snippet": "AMD Expands AI Leadership Across Client, Graphics, and… - AMD"
+        "snippet": "AI Impact on SaaS Stocks: Analysis of Salesforce, ServiceNow, and Snowflake - KuCoin"
       },
       {
-        "title": "AMD Courts Gamers At Computex With New X3D CPUs, GPUs, And EXPO ULL RAM - HotHardware",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCX05HM084ZzVuRFhJdXRpVXF0a1oyUkVfQ00tcEwxbDV2Rm82NGlhVjI3S1VGTEVQTHQ0UGo1SjE4U0R3SzNldDFzQTBkYmNWZ2lIVHlOaWgxU0FYWVFocU1EcDloZw?oc=5",
-        "published": "2026-05-31T07:00:00+00:00",
-        "source": "HotHardware",
-        "domain": "HotHardware",
+        "title": "Salesforce shares slide on weaker-than-expected revenue forecast - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWk1Qi1ybDlaQURqRWYtbTI2NWdyNGRtN09hUGtoTjVjckExR0d4VklGc0hIbEZLMTFVbTdUREptS2NNLWNZUUhJVFZLaEtzOXY5SE9jQUdZU1c0MGg2Ymk4TndpWFR5NjRKS2E0UWZ6M25ZbDJ2RHNlWkdrZ2M2Y19EZW5mbnBSQ0dGTkZrVENCM0FwUkFUdHAxMjUzQXFRUEZaTlQzRkVRUQ?oc=5",
+        "published": "2026-12-02T23:37:26+00:00",
+        "source": "Reuters",
+        "domain": "Reuters",
         "origin": "google_news_rss",
-        "snippet": "AMD Courts Gamers At Computex With New X3D CPUs, GPUs, And EXPO ULL RAM - HotHardware"
+        "snippet": "Salesforce shares slide on weaker-than-expected revenue forecast - Reuters"
       },
       {
-        "title": "AMD Resurrects Gaming Legend Ryzen 7 5800X3D CPU and Rolls Out Radeon RX 9070 GRE Globally - PCMag",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oaG9qbXJvS1czeDZJM3A2Tm81LVljTmE2WEdscGFXdmtZeTJ5SFE1VWNsQzZ0T3BxN0ZoemI2MmJwSWZ1VHE5N1IySExyb0wyR2JyR0k2UnV4SUV1d0R0UC1OUWJQNlhvUnZNeUxpTQ?oc=5",
-        "published": "2026-06-01T07:00:00+00:00",
-        "source": "PCMag",
-        "domain": "PCMag",
+        "title": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results - Salesforce",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOEdiUFo2eHRWaTloclExU1BvV3g4cFl3R285Zm9xbzNhRHJKNDVzMmNudWl2eHlWMkFkU1dKMXlzZjF2T0Y4aERlcGU0TGRVclZGczJ0TjJDMHE1TGFtXzhsdEhqVmN2QmZJalk5a2ZpRWdtSUlTZ0UyVmZmWU8tZg?oc=5",
+        "published": "2026-12-02T21:35:01+00:00",
+        "source": "Salesforce",
+        "domain": "Salesforce",
         "origin": "google_news_rss",
-        "snippet": "AMD Resurrects Gaming Legend Ryzen 7 5800X3D CPU and Rolls Out Radeon RX 9070 GRE Globally - PCMag"
+        "snippet": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results - Salesforce"
       },
       {
-        "title": "AMD Ryzen 9 5900X3D Leak Reveals 128MB Cache Chip [2026] - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sWjRRbjAyNjVyRUFRU2FTVHdCbXZ5ZFU3WEkzSFBMT1kxNUZQdHZ4aU9UdGJiM1lrbkxYbmd6elJ1UGdpdHlTbkRoTjFIWExSX1RyRTdVaXVhYTRwa1NFMEVQOUR2X0Q1UW1vcm10cmw?oc=5",
-        "published": "2026-10-03T11:38:54+00:00",
-        "source": "shattered.io",
-        "domain": "shattered.io",
+        "title": "Salesforce Earnings, Revenue Beat. Software Stock Falls On Guidance. - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTjNsbkxpR1hwWHFNSzZNeG9ycnEzMkdwT2NZUEF4VGdRM2k3QzFSb1RiYlZHYTctTmpvY29PN0xjcUZ5TVR1MnNYbTZOSUpYaEV6cnVGZ2ZlWndpbzBTcGZnQ0U4ZWlLVWFuSkZaU251UFhtcjZrV1pzdTRKZF9xZ1lWOWlEXzAxczJuM3dRU2h3Q2Zs?oc=5",
+        "published": "2026-05-27T07:00:00+00:00",
+        "source": "Investor's Business Daily",
+        "domain": "Investor's Business Daily",
         "origin": "google_news_rss",
-        "snippet": "AMD Ryzen 9 5900X3D Leak Reveals 128MB Cache Chip [2026] - shattered.io"
-      },
-      {
-        "title": "Intel reportedly set to hike CPU prices by 10% ahead of 'major annual product' launch in March 2027 — report says AMD will follow up between June and July - Tom's Hardware",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNb0xQajFkVDlROXlzVFI2ZDdzazloYXdIZW5hSmVVeU9yd1ZQbGdnYkpIUjZPNmxJVDYxcWJqQzVXZDl2LTFfdDdKNUgwUjhhTGF1OUYxX25Ja1hiNkFUWGhNN0ZjUzNpbEN6MGJtcGltNHFRUE1NNkMzalJMX25XdzNjdG5MRk1EOVRKTlhiX0lvNU5LMkxNQWtoMTRHQ28tVktsa2d0Sy1lMm54VlJMOHVsaFJKX1l1NjJQY2pzV2FfbjhSU0pDNl9zdWstQjVhN3J2NUE0eDBDZllBYV9ieFpUczZSQk1xOXh2QUpsdXA2bk9ySk1WbF90eWZmc2ZVVklCaV9BNHFFREVHeVllc0YyRkJkdUdPZzlkU2M2LU5HN3g2QjMyMXlVU1MyQQ?oc=5",
-        "published": "2026-09-08T07:00:00+00:00",
-        "source": "Tom's Hardware",
-        "domain": "Tom's Hardware",
-        "origin": "google_news_rss",
-        "snippet": "Intel reportedly set to hike CPU prices by 10% ahead of 'major annual product' launch in March 2027 — report says AMD will follow up between June and July - Tom's Hardware"
-      },
-      {
-        "title": "AMD Merges New RDNA 3.5 iGPU Firmware Files Ahead Of Next Product Launch - Phoronix",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GN1VEZkVXQlk0Rk51SzE3eGJMdG5tMTVxYzc2T3ozay14LTY5RTRqWXo2WVotTFVLWWVQVTRrbG1KdHlWbDA5Y0xKSVByRkVoUnVuaVhRbVZwd2Y5aWhZRTN0TjBHREU?oc=5",
-        "published": "2025-07-08T07:00:00+00:00",
-        "source": "Phoronix",
-        "domain": "Phoronix",
-        "origin": "google_news_rss",
-        "snippet": "AMD Merges New RDNA 3.5 iGPU Firmware Files Ahead Of Next Product Launch - Phoronix"
+        "snippet": "Salesforce Earnings, Revenue Beat. Software Stock Falls On Guidance. - Investor's Business Daily"
       }
     ]
   },
   {
     "ticker": "ARM",
     "company": "Arm Holdings",
-    "score": 34,
+    "score": 30,
     "event_name": "Arm earnings / product roadmap",
     "event_date": null,
     "date_confidence": "unknown",
@@ -1208,7 +1344,7 @@
     "summary": "Sin resumen IA concluyente.",
     "ai_confidence": "low",
     "score_reasons": [
-      "6 artículos recientes",
+      "4 artículos recientes",
       "Rumores/productos: CPU",
       "Evento mencionado: Arm earnings",
       "RSI razonable: 40.1",
@@ -1216,12 +1352,12 @@
     ],
     "market": {
       "ticker": "ARM",
-      "price": 161.43519592285156,
-      "rsi": 40.12970129513282,
-      "sma20": 177.1812599182129,
-      "sma50": 219.1517041015625,
-      "perf_20d": -3.1698687974789364,
-      "perf_60d": -36.48784303461292,
+      "price": 161.38999938964844,
+      "rsi": 40.136345146640174,
+      "sma20": 177.17900009155272,
+      "sma50": 219.15080017089844,
+      "perf_20d": -3.1969780422439253,
+      "perf_60d": -36.505624344907,
       "status": "ok"
     },
     "articles": [
@@ -1260,96 +1396,6 @@
         "domain": "Arm Newsroom",
         "origin": "google_news_rss",
         "snippet": "Arm delivers record-breaking quarter and full-year results - Arm Newsroom"
-      },
-      {
-        "title": "Arm Holdings plc (ARM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyeER6a21ibHl2VXFmY1cydUhIN0wxd0dvVzd3QkIwS0gxZU9PcHJKN0IxMUY3bWZnaWVPQjJjcjNVQ3F6NzFPQndWWlNtZWUy?oc=5",
-        "published": "2026-12-02T10:14:36+00:00",
-        "source": "Yahoo! Finance Canada",
-        "domain": "Yahoo! Finance Canada",
-        "origin": "google_news_rss",
-        "snippet": "Arm Holdings plc (ARM) Stock Price, News, Quote & History - Yahoo! Finance Canada"
-      },
-      {
-        "title": "Arm delivers fourth consecutive billion-dollar revenue quarter, extending record-breaking momentum - Arm Newsroom",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RSGpwakxDZkFrZUI3TEYweEhRUGI1UERuWTRyRXpMSkJEY3pGRUpFcDB1ZmtOZTRuaFdjU0pFSkc1NEJSaDI3Y1VJcktJQ1pMRmRHa01zLXdqR3BhdEFv?oc=5",
-        "published": "2026-02-04T08:00:00+00:00",
-        "source": "Arm Newsroom",
-        "domain": "Arm Newsroom",
-        "origin": "google_news_rss",
-        "snippet": "Arm delivers fourth consecutive billion-dollar revenue quarter, extending record-breaking momentum - Arm Newsroom"
-      }
-    ]
-  },
-  {
-    "ticker": "TSM",
-    "company": "Taiwan Semiconductor Manufacturing",
-    "score": 30,
-    "event_name": "TSMC earnings / technology symposium",
-    "event_date": null,
-    "date_confidence": "unknown",
-    "days_until_event": null,
-    "trading_window_start": null,
-    "trading_window_end": null,
-    "window_status": "unknown",
-    "opportunity_type": "none",
-    "rumors": [],
-    "market_sentiment": "unknown",
-    "summary": "Sin resumen IA concluyente.",
-    "ai_confidence": "low",
-    "score_reasons": [
-      "4 artículos recientes",
-      "Rumores/productos: Nvidia",
-      "Evento mencionado: TSMC earnings",
-      "RSI razonable: 44.7",
-      "No descontado 20D: +2.1%"
-    ],
-    "market": {
-      "ticker": "TSM",
-      "price": 360.6000061035156,
-      "rsi": 44.69865249638844,
-      "sma20": 370.20500030517576,
-      "sma50": 409.1529998779297,
-      "perf_20d": 2.124044143403747,
-      "perf_60d": -15.753567008874503,
-      "status": "ok"
-    },
-    "articles": [
-      {
-        "title": "Taiwan Semiconductor Manufacturing (NYSE:TSM) - Stock Analysis - Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnBEY1FnUnVLSldXZU12RzB1UW9IUnpwOFlSOVZUc01IVzc4cjZhRTdSVDhQb00ybUlfX1l5QkYxVHF1Z21OOENZU1pjc3BueV9hUVZpbVg5Y2p4Tmd3TUdiX2hscThyNEsyOFVSRXdldTFtLWwwVkpjMnM1N2hEbmM3RmU5OHRaTVRQdWhKU3A2TV8t?oc=5",
-        "published": "2017-12-01T10:06:42+00:00",
-        "source": "Simply Wall St",
-        "domain": "Simply Wall St",
-        "origin": "google_news_rss",
-        "snippet": "Taiwan Semiconductor Manufacturing (NYSE:TSM) - Stock Analysis - Simply Wall St"
-      },
-      {
-        "title": "TSMC Q2 Earnings Preview: Why Should You Buy TSM Stock Before July 16? - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMnpnVGFXaW8tVkNQVGU0WUVwVDU4emtSck5GQ2F6eUpxcWxQVDlYZEtUMVNZR2hNWXF4OVpTQjIwbHhyTUtBQzFrLUVpb043Sm1Cc29Ydk9Eci1tQ0F0dHMtclZ6U0ZaZXl5VmNKZEZVLTZhZ2JQSHZ0MmZSdkp6SUlRal9VbkVBQ3puNDZJZmRHcVN0OEU1RU1IbkcxSkFGNHJwSWNRMHZVTTRUSUhMQlNCc2NvazFlb2d5NEFOcElLdw?oc=5",
-        "published": "2026-07-09T07:00:00+00:00",
-        "source": "TradingView",
-        "domain": "TradingView",
-        "origin": "google_news_rss",
-        "snippet": "TSMC Q2 Earnings Preview: Why Should You Buy TSM Stock Before July 16? - TradingView"
-      },
-      {
-        "title": "TSMC Earnings Preview: Can It Rescue the AI Chip Trade? - Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQekJnT3hBVHlORGdtQk9xMzFkVnBtZk1oZlJGN3hBTEkxOGNNSFlxXzhlX203dTJkeHNnb1JzRzJBRm5xTlZmM2ZuUk12RFowUDgySWFqZGdDTGNYbVhodnpzUXpnb3F4eVo3RF9Kc3VzRkRMR3ZTQmx6WXhQcWRic21EZk9NdVNnS2JIT1BfdXlLWFl2TEJvRkFzdkJnZGY0NjhpcHhSWVk3dw?oc=5",
-        "published": "2026-07-13T07:00:00+00:00",
-        "source": "Moomoo",
-        "domain": "Moomoo",
-        "origin": "google_news_rss",
-        "snippet": "TSMC Earnings Preview: Can It Rescue the AI Chip Trade? - Moomoo"
-      },
-      {
-        "title": "Nvidia: The TSMC Earnings Release Was A Warning Shot (NASDAQ:NVDA) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmszaGJSY3NiV2trd012c0dLM3V1bnJLZVljNjdBc1BTRmVvRktiVWw1T1lMU2Y5SEVOVDc5N3RtLV9KR01MVEI4RC1TeTlHTGRHU1BLT09BU0NSYmItaWFkb1Nyal84Z1JnTFc1dmpCTkk3anFWb1dKREpHeFJYbEhZMFc3bmx0NmRybHdiOF9oNnIzN0Nv?oc=5",
-        "published": "2026-07-16T07:00:00+00:00",
-        "source": "Seeking Alpha",
-        "domain": "Seeking Alpha",
-        "origin": "google_news_rss",
-        "snippet": "Nvidia: The TSMC Earnings Release Was A Warning Shot (NASDAQ:NVDA) - Seeking Alpha"
       }
     ]
   },
@@ -1372,28 +1418,19 @@
     "score_reasons": [
       "7 artículos recientes",
       "Evento mencionado: Broadcom earnings",
-      "RSI razonable: 47.3"
+      "RSI razonable: 45.9"
     ],
     "market": {
       "ticker": "AVGO",
-      "price": 322.4049987792969,
-      "rsi": 47.30619723303176,
-      "sma20": 329.13424530029295,
-      "sma50": 337.50909912109375,
-      "perf_20d": 10.590676818605527,
-      "perf_60d": -10.649056126956102,
+      "price": 317.17999267578125,
+      "rsi": 45.88784367130468,
+      "sma20": 328.8729949951172,
+      "sma50": 337.40459899902345,
+      "perf_20d": 8.798406340303512,
+      "perf_60d": -12.097108200773754,
       "status": "ok"
     },
     "articles": [
-      {
-        "title": "Broadcom Q3 2026 Earnings Call Transcript - Webull",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ic3NfbFVnUFpwSnR1R1E4LS02MWZIYVNwSktSMGJwaWhGWVBXUTVqa01XNlNzTlY5WUhCMkVTcjdNN2lnOU1paHZIT2RmTkduZ1FtSFY4Y24?oc=5",
-        "published": "2026-09-02T07:00:00+00:00",
-        "source": "Webull",
-        "domain": "Webull",
-        "origin": "google_news_rss",
-        "snippet": "Broadcom Q3 2026 Earnings Call Transcript - Webull"
-      },
       {
         "title": "What are the key events for US stocks to watch in September? Keep an eye on the US FOMC meeting, employment data, CPI, Broadcom's earnings, OpenAI DevDay, Tesla's Cybercab, and Apple's new products! Who will be the main driver of the autumn mark - Moomoo",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdUMxalFUTzNOMWF2UmhqSTh0YXBKdjRFeXlyUTdEazR4SkxjdEFlcVNHVWpXY1oyS1g3UE1fZ1pnNC1Md24zV3JLTHJzTURmbWNscWZsMTlCZVowRTVuUmRmRE9pSEl3M3dKRW1sMXdNRHMwNnRwcEI5ZTZZMHF2anpmU2xsZ1NaaXRtajNBM0ZEVmhkUFA2SGkwSW0?oc=5",
@@ -1404,22 +1441,31 @@
         "snippet": "What are the key events for US stocks to watch in September? Keep an eye on the US FOMC meeting, employment data, CPI, Broadcom's earnings, OpenAI DevDay, Tesla's Cybercab, and Apple's new products! Who will be the main driver of the autumn mark - Moomoo"
       },
       {
-        "title": "Broadcom (AVGO) Earnings Date and Reports 2027 - MarketBeat",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WZi1xaEpSNUVoaHFGUE5KVFBpdHVLS044Zlh2Z0NkbExzRVNYa05idGI1d01uN0tKRFlpWlg1MmdyUUYxV1FPZFJzRnJYUE1OWGJkUTJvR1p2dkh2bDZqRnJrcTZIdw?oc=5",
-        "published": "2018-06-22T00:29:12+00:00",
+        "title": "Broadcom Q3 2026 Earnings Results and Report - MarketBeat",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlbmtxOU4tSWJDZnVjN2FjZjc3bWVTWU5LR3J6SjY3QTRtSTNETFAwclJsRkZISzVYNy04T3p1X3VDTjFSUDBZMkpZUUxNLXl3cXlaTVB1Ynd4TWtNTlJCT0ZHYU1rOXpYRWxCV3RaYnRpdlg5dVJScV9Mb1Y?oc=5",
+        "published": "2026-09-02T07:00:00+00:00",
         "source": "MarketBeat",
         "domain": "MarketBeat",
         "origin": "google_news_rss",
-        "snippet": "Broadcom (AVGO) Earnings Date and Reports 2027 - MarketBeat"
+        "snippet": "Broadcom Q3 2026 Earnings Results and Report - MarketBeat"
       },
       {
-        "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1Q2TzM0RWZ0RzFwRWl2SUpWUEgxY0k4RjVTV3JYZHFEeTFKMmdvNkxQb0hzZkZQRnNhbERial9rQXZPdXNqamExUGdHNFl5MHpCRDdEY3IzSW9GU1Z1TXI2TzdUMmE0eG9YUU1lQ1ctTkUzUmY4clNBYkFnd292NU9iWUUtV3FPR0tPc0dCOE03NGp3NVl5MHRB?oc=5",
-        "published": "2026-12-03T22:10:33+00:00",
+        "title": "Broadcom’s earnings loom, but this reveal came first - TheStreet",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2ZjBCZmtfemdCVm5yWlA4cEdOcEpJM3drS1ByU0pMeVdZVjVaNmVWeHdlS1kwRklyaFN0MmlpS2hkQ28xb3laRXJMcThlTFNxS0dvSFRoOVdidDhjQVRHZl9fT04xTHBVX0NvRXBjck56Z3hIQXRN?oc=5",
+        "published": "2026-09-01T07:00:00+00:00",
+        "source": "TheStreet",
+        "domain": "TheStreet",
+        "origin": "google_news_rss",
+        "snippet": "Broadcom’s earnings loom, but this reveal came first - TheStreet"
+      },
+      {
+        "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRE96bExBbkVZZHl2aGo4bTJEeUItLVJHckV6aEV0SmRWMXVHdWw3bDBiMVVjYVNHc29LbUhZN1JROGw5N2E1enh3azJ4ZXVSS1hlN3pUVGVqbTVFSnBhMlJhLTVETUd5R0RHVU9ES2Fvd0MydThIRFV0SDFZbklUa1d0SjVXcVpoYlAteDZPMEQyN08wSjVETw?oc=5",
+        "published": "2026-12-03T21:42:00+00:00",
         "source": "Yahoo Finance",
         "domain": "Yahoo Finance",
         "origin": "google_news_rss",
-        "snippet": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus - Yahoo Finance"
+        "snippet": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings - Yahoo Finance"
       },
       {
         "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares - Morningstar",
@@ -1431,13 +1477,13 @@
         "snippet": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares - Morningstar"
       },
       {
-        "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs - Barron's",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNG91OWZOak5kdWwtZm45eHJoMmNhNzlBQmkteTFBaDZLelBPalc1MGtGQ1pkV1F1MTJtOWZ6d2EyakJQVkhidEFFSkZuM3ZENnZtZmhPeHpuZ2NXQ3I0QlJEQm5PalVDdjV6UHlzc0I4WVhibkhJakJsbHF4bGVaVw?oc=5",
-        "published": "2026-12-02T17:51:00+00:00",
-        "source": "Barron's",
-        "domain": "Barron's",
+        "title": "Broadcom Sinks 9% as Report Says OpenAI’s Revenue Stalled at $50 Billion - TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQnptQlFXMnBlWDlSb3pPMlZUbUlpZy1WaldKY1VQc0FYdlZDcWxHQmhuY3RlbXR2bEhFVHZiSUVPcjMxNzZkcXk3cUgtUW5UbVV0WU9ROGlnT0R0enB4al9vU0VyM1BnZGliRndIMnp1aXF1UnpmMDlGdnRyVTlVaDJIWDBSQXJrb2RrWElMT0U5WDkzdjRjZmdJaS0?oc=5",
+        "published": "2026-12-04T16:07:30+00:00",
+        "source": "TIKR.com",
+        "domain": "TIKR.com",
         "origin": "google_news_rss",
-        "snippet": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs - Barron's"
+        "snippet": "Broadcom Sinks 9% as Report Says OpenAI’s Revenue Stalled at $50 Billion - TIKR.com"
       },
       {
         "title": "Google Broadcom TPU 8i Cut: 1M Fewer 2027 Chips — What Kuo Reported vs Google Silence - explainx.ai",
@@ -1451,10 +1497,10 @@
     ]
   },
   {
-    "ticker": "CRM",
-    "company": "Salesforce",
-    "score": 22,
-    "event_name": "Dreamforce / Salesforce AI updates",
+    "ticker": "TSM",
+    "company": "Taiwan Semiconductor Manufacturing",
+    "score": 23,
+    "event_name": "TSMC earnings / technology symposium",
     "event_date": null,
     "date_confidence": "unknown",
     "days_until_event": null,
@@ -1467,74 +1513,56 @@
     "summary": "Sin resumen IA concluyente.",
     "ai_confidence": "low",
     "score_reasons": [
-      "6 artículos recientes",
-      "Evento mencionado: Dreamforce",
-      "No descontado 20D: -15.4%"
+      "4 artículos recientes",
+      "RSI razonable: 44.2",
+      "No descontado 20D: +1.5%"
     ],
     "market": {
-      "ticker": "CRM",
-      "price": 188.16000366210938,
-      "rsi": 36.55242305861618,
-      "sma20": 199.23850021362304,
-      "sma50": 220.36019989013673,
-      "perf_20d": -15.399487179557546,
-      "perf_60d": -22.567899727527006,
+      "ticker": "TSM",
+      "price": 358.4100036621094,
+      "rsi": 44.19504283058474,
+      "sma20": 370.09550018310546,
+      "sma50": 409.10919982910156,
+      "perf_20d": 1.503822562109236,
+      "perf_60d": -16.265213960642356,
       "status": "ok"
     },
     "articles": [
       {
-        "title": "Build Your Dreamforce 2026 Agenda - Salesforce",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hRU5kaERGdkpQa1dBcVdtRXNESU1TVWhLdWtYNGZjTk83VGptRFBsN09zbFBhLVppYUhRTGpybHBRcWNMX1RkaDRxcUZwMkIyRWwwbWY1cjRvbmZ6eTJZNUZEUDh5cmtIWGNr?oc=5",
-        "published": "2026-08-31T07:00:00+00:00",
-        "source": "Salesforce",
-        "domain": "Salesforce",
+        "title": "Taiwan Semiconductor Manufacturing (NYSE:TSM) - Stock Analysis - Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnBEY1FnUnVLSldXZU12RzB1UW9IUnpwOFlSOVZUc01IVzc4cjZhRTdSVDhQb00ybUlfX1l5QkYxVHF1Z21OOENZU1pjc3BueV9hUVZpbVg5Y2p4Tmd3TUdiX2hscThyNEsyOFVSRXdldTFtLWwwVkpjMnM1N2hEbmM3RmU5OHRaTVRQdWhKU3A2TV8t?oc=5",
+        "published": "2017-12-01T10:06:42+00:00",
+        "source": "Simply Wall St",
+        "domain": "Simply Wall St",
         "origin": "google_news_rss",
-        "snippet": "Build Your Dreamforce 2026 Agenda - Salesforce"
+        "snippet": "Taiwan Semiconductor Manufacturing (NYSE:TSM) - Stock Analysis - Simply Wall St"
       },
       {
-        "title": "Dreamforce 2026 puts the agentic enterprise on trial in San Francisco this September - MarketScale",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3FtRmdUNUgwSG1jVjEzR3Q3OFFrVTBsX1Z0bld3TmdCUGstanZwbGxLN0RmQ2l6LS00XzhXejZlMGt6Z21NWk5zZDNBRlRVcVVIOEtCT3dTWXZSZUdqSTE3RGx1dVBUUlJxU3ZrYnRNWnRaVGtOSDFJSGx3QS10bmlqX0RiRDBrRGxOSFVKVHU5Z0ozMFJnOFdqd0xmYjNkcEVDdEVRa3ZtQ1BxMUNobHdaaGlsRkV6bEhVNlFhNUs2bHdnOTkwSkNPN1JXZjJaa29weTZQbTJpNjdlTTNkeA?oc=5",
-        "published": "2026-08-06T07:00:00+00:00",
-        "source": "MarketScale",
-        "domain": "MarketScale",
+        "title": "TSMC Q2 Earnings Preview: Why Should You Buy TSM Stock Before July 16? - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMnpnVGFXaW8tVkNQVGU0WUVwVDU4emtSck5GQ2F6eUpxcWxQVDlYZEtUMVNZR2hNWXF4OVpTQjIwbHhyTUtBQzFrLUVpb043Sm1Cc29Ydk9Eci1tQ0F0dHMtclZ6U0ZaZXl5VmNKZEZVLTZhZ2JQSHZ0MmZSdkp6SUlRal9VbkVBQ3puNDZJZmRHcVN0OEU1RU1IbkcxSkFGNHJwSWNRMHZVTTRUSUhMQlNCc2NvazFlb2d5NEFOcElLdw?oc=5",
+        "published": "2026-07-09T07:00:00+00:00",
+        "source": "TradingView",
+        "domain": "TradingView",
         "origin": "google_news_rss",
-        "snippet": "Dreamforce 2026 puts the agentic enterprise on trial in San Francisco this September - MarketScale"
+        "snippet": "TSMC Q2 Earnings Preview: Why Should You Buy TSM Stock Before July 16? - TradingView"
       },
       {
-        "title": "Dreamforce 2026 Guide: What Enterprise Leaders Need to Know Before Salesforce’s Biggest Event - UC Today",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85cVhnVzN4TTloYlZfbFBaeGV3NU5oZF9pZHd4NWJYTkFTUWxaajJINlpWVlpXcGwxVG9pSzRnMFlGbXZ6UmRuRnA0SVczcUt6eW1Bdm9lWGNsZE0?oc=5",
-        "published": "2026-08-04T07:00:00+00:00",
-        "source": "UC Today",
-        "domain": "UC Today",
-        "origin": "google_news_rss",
-        "snippet": "Dreamforce 2026 Guide: What Enterprise Leaders Need to Know Before Salesforce’s Biggest Event - UC Today"
-      },
-      {
-        "title": "Salesforce Unveils AIforce, Bringing the Full Power of Its Platform to Any Interface - Salesforce",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Qc01GelpWdjE1eUZQeDg1NHB0VVNXUHJHTGJSc244b0NCTEc5V3kzWTJxQVlaSm1LOU9SX3VCYldST0dEYkpVZVRtaFdvT0JFbC1HWU1PTElHTVBxdjVlWnY3T2RhZXpqS2dLZWlB?oc=5",
-        "published": "2026-09-15T07:00:00+00:00",
-        "source": "Salesforce",
-        "domain": "Salesforce",
-        "origin": "google_news_rss",
-        "snippet": "Salesforce Unveils AIforce, Bringing the Full Power of Its Platform to Any Interface - Salesforce"
-      },
-      {
-        "title": "“The New Clippy”: Benioff Uses Salesforce’s Biggest Product Launch in Years to Challenge Microsoft - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFBaaERLNnd3eVJ3ODN5a2w4V0JDb1Q4MmJhbEJqaENlUnVZNmRxbkRpeldiZDZOZDkxdFBzUVJEUE5STG12Y3ozV0lYb3dOdXRfdFQ2NHM3ajZ5OW05bW5SMUw1eTVLZ2JTQ3BuZnh5Q3dGNldmd1E3VHRQZk5TVVM2aDFHdWxPOWdERUtwZnpiRVQ5M0ZJMjhMS1l2ZFRGVzZUTA?oc=5",
-        "published": "2026-09-22T07:00:00+00:00",
+        "title": "Great Tech Stocks to Buy Before Q2 Earnings and Hold: AI Chip Maker TSMC - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0syMzYzVGN4dk9yZzRlNzJ4UmhUWVZKckNYX0VHRHo5TGhrWG9VTXNrM3Nuc1pyMER3M05KQVZSVUhuMHIzT3JNRmoza2pTMnV0QVZfT1FTNkRnSGJNNHU1N2phQUNfeF9ZMnRCMjlXTDBIckJtYlRXamxDS0xLQW5NMzkwRTlrY2REWjU4ZzdJVHc?oc=5",
+        "published": "2026-07-10T07:00:00+00:00",
         "source": "Yahoo Finance",
         "domain": "Yahoo Finance",
         "origin": "google_news_rss",
-        "snippet": "“The New Clippy”: Benioff Uses Salesforce’s Biggest Product Launch in Years to Challenge Microsoft - Yahoo Finance"
+        "snippet": "Great Tech Stocks to Buy Before Q2 Earnings and Hold: AI Chip Maker TSMC - Yahoo Finance"
       },
       {
-        "title": "Salesforce Introduces Agentic IT Service to Compete with ServiceNow in ITSM - CX Today",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnFPRGtmcERUVTQtZkJfeHZVMVZSM1hjanQ4UHcwMEx3dzliZEhUU2xWRG9wOUhSbkRrb19FNFdCTml4bG53QnNjcjVSdUxyVldzWm9wOVpQdVZ0bUVyNHREYl9zekdOcVFOVlRCRjVqR1U0Rmk3QkVkS2p5SDVidXlRY29pRDN1VGVMLUpOdHFSSW96M3NaMkdJYw?oc=5",
-        "published": "2026-09-27T19:47:31+00:00",
-        "source": "CX Today",
-        "domain": "CX Today",
+        "title": "Taiwan Semiconductor Tops Q2 Targets On Leading-Edge Chip Demand - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNXzNFUDhLVlQ5bUVJZ25Rc09NaldVNEU0S0lmZUhvN1pMZzBoNlR2ME1wNkZoaHVvN1dWeDktNGVTUjJENks5Wkc0T2hjT3puSkNIQjBkNmlNZWJZQ1hIc2lGWGNoWHluc0pzd1YwcHVXbTB2SE9SNl8zZ2loTUY4SWlhNHpqV2t0dHBoZk5LU25LTWhD?oc=5",
+        "published": "2026-07-16T07:00:00+00:00",
+        "source": "Investor's Business Daily",
+        "domain": "Investor's Business Daily",
         "origin": "google_news_rss",
-        "snippet": "Salesforce Introduces Agentic IT Service to Compete with ServiceNow in ITSM - CX Today"
+        "snippet": "Taiwan Semiconductor Tops Q2 Targets On Leading-Edge Chip Demand - Investor's Business Daily"
       }
     ]
   }
