@@ -11,7 +11,7 @@
     "score": 68.0,
     "signals": 1,
     "top_summary": "Conviene revisar el posicionamiento de Bitcoin Futures para extremos y cambios semanales.",
-    "updated_utc": "2026-12-15T10:56:00.260392+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178320+00:00"
   },
   {
     "agents": [
@@ -25,7 +25,7 @@
     "score": 68.0,
     "signals": 1,
     "top_summary": "Conviene revisar el posicionamiento de Dollar Index para extremos y cambios semanales.",
-    "updated_utc": "2026-12-15T10:56:00.260396+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178323+00:00"
   },
   {
     "agents": [
@@ -39,7 +39,7 @@
     "score": 68.0,
     "signals": 1,
     "top_summary": "Conviene revisar el posicionamiento de Crude Oil para extremos y cambios semanales.",
-    "updated_utc": "2026-12-15T10:56:00.260400+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178327+00:00"
   },
   {
     "agents": [
@@ -53,7 +53,7 @@
     "score": 68.0,
     "signals": 1,
     "top_summary": "Conviene revisar el posicionamiento de Gold para extremos y cambios semanales.",
-    "updated_utc": "2026-12-15T10:56:00.260404+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178330+00:00"
   },
   {
     "agents": [
@@ -67,7 +67,7 @@
     "score": 68.0,
     "signals": 1,
     "top_summary": "Conviene revisar el posicionamiento de Nasdaq 100 para extremos y cambios semanales.",
-    "updated_utc": "2026-12-15T10:56:00.260408+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178333+00:00"
   },
   {
     "agents": [
@@ -81,7 +81,7 @@
     "score": 68.0,
     "signals": 1,
     "top_summary": "Conviene revisar el posicionamiento de S&P 500 para extremos y cambios semanales.",
-    "updated_utc": "2026-12-15T10:56:00.260412+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178336+00:00"
   },
   {
     "agents": [
@@ -99,7 +99,7 @@
     "score": 66.83,
     "signals": 30,
     "top_summary": "Microsoft publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260381+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178311+00:00"
   },
   {
     "agents": [
@@ -114,10 +114,24 @@
     "best_score": 70.0,
     "decision": "NO_TRADE_INTRADIA",
     "direction_bias": "LONG",
-    "score": 62.06,
+    "score": 62.22,
     "signals": 18,
     "top_summary": "Nvidia publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260366+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178300+00:00"
+  },
+  {
+    "agents": [
+      "market_signal"
+    ],
+    "asset": "DIA",
+    "best_agent": "market_signal",
+    "best_score": 60.0,
+    "decision": "LOW_PRIORITY",
+    "direction_bias": "MIXED",
+    "score": 60.0,
+    "signals": 1,
+    "top_summary": "Drawdown 52s -10.8%; RSI diario 32.9; Cerca de SMA200 desde abajo",
+    "updated_utc": "2026-12-15T15:08:17.178352+00:00"
   },
   {
     "agents": [
@@ -131,7 +145,7 @@
     "score": 58.0,
     "signals": 1,
     "top_summary": "Tendencia de liquidez de Ethereum segun DefiLlama. Vigilar TVL y confirmacion de actividad en la red.",
-    "updated_utc": "2026-12-15T10:56:00.260443+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178359+00:00"
   },
   {
     "agents": [
@@ -147,7 +161,7 @@
     "score": 56.6,
     "signals": 5,
     "top_summary": "Tesla publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260335+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178265+00:00"
   },
   {
     "agents": [
@@ -161,10 +175,10 @@
     "best_score": 78.0,
     "decision": "NO_TRADE_INTRADIA",
     "direction_bias": "MIXED",
-    "score": 55.5,
+    "score": 56.17,
     "signals": 6,
     "top_summary": "Meta Platforms publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260302+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178238+00:00"
   },
   {
     "agents": [
@@ -178,24 +192,23 @@
     "score": 53.0,
     "signals": 1,
     "top_summary": "Aave muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.",
-    "updated_utc": "2026-12-15T10:56:00.260461+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178382+00:00"
   },
   {
     "agents": [
       "event_rumor",
       "intraday_cashout",
-      "sec_filing",
-      "unusual_volume"
+      "sec_filing"
     ],
-    "asset": "AAPL",
+    "asset": "ORCL",
     "best_agent": "sec_filing",
     "best_score": 70.0,
     "decision": "NO_TRADE_INTRADIA",
-    "direction_bias": "LONG",
-    "score": 52.0,
-    "signals": 5,
-    "top_summary": "Apple publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260387+00:00"
+    "direction_bias": "MIXED",
+    "score": 52.5,
+    "signals": 4,
+    "top_summary": "Oracle publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
+    "updated_utc": "2026-12-15T15:08:17.178255+00:00"
   },
   {
     "agents": [
@@ -211,7 +224,7 @@
     "score": 51.25,
     "signals": 4,
     "top_summary": "Alphabet publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260346+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178284+00:00"
   },
   {
     "agents": [
@@ -226,7 +239,7 @@
     "score": 50.5,
     "signals": 2,
     "top_summary": "Long bonds muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260288+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178226+00:00"
   },
   {
     "agents": [
@@ -240,7 +253,7 @@
     "score": 50.0,
     "signals": 1,
     "top_summary": "Tendencia de liquidez de Optimism segun DefiLlama. Vigilar TVL y confirmacion de actividad en la red.",
-    "updated_utc": "2026-12-15T10:56:00.260489+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178399+00:00"
   },
   {
     "agents": [
@@ -254,7 +267,7 @@
     "score": 50.0,
     "signals": 1,
     "top_summary": "Tendencia de liquidez de Solana segun DefiLlama. Vigilar TVL y confirmacion de actividad en la red.",
-    "updated_utc": "2026-12-15T10:56:00.260493+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178402+00:00"
   },
   {
     "agents": [
@@ -268,7 +281,7 @@
     "score": 50.0,
     "signals": 1,
     "top_summary": "Tendencia de liquidez de BSC segun DefiLlama. Vigilar TVL y confirmacion de actividad en la red.",
-    "updated_utc": "2026-12-15T10:56:00.260496+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178405+00:00"
   },
   {
     "agents": [
@@ -282,7 +295,7 @@
     "score": 50.0,
     "signals": 1,
     "top_summary": "Tendencia de liquidez de Avalanche segun DefiLlama. Vigilar TVL y confirmacion de actividad en la red.",
-    "updated_utc": "2026-12-15T10:56:00.260500+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178408+00:00"
   },
   {
     "agents": [
@@ -296,7 +309,7 @@
     "score": 50.0,
     "signals": 1,
     "top_summary": "Tendencia de liquidez de Base segun DefiLlama. Vigilar TVL y confirmacion de actividad en la red.",
-    "updated_utc": "2026-12-15T10:56:00.260504+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178411+00:00"
   },
   {
     "agents": [
@@ -310,23 +323,7 @@
     "score": 50.0,
     "signals": 1,
     "top_summary": "Tendencia de liquidez de Arbitrum segun DefiLlama. Vigilar TVL y confirmacion de actividad en la red.",
-    "updated_utc": "2026-12-15T10:56:00.260508+00:00"
-  },
-  {
-    "agents": [
-      "event_rumor",
-      "intraday_cashout",
-      "sec_filing"
-    ],
-    "asset": "ORCL",
-    "best_agent": "sec_filing",
-    "best_score": 70.0,
-    "decision": "NO_TRADE_INTRADIA",
-    "direction_bias": "MIXED",
-    "score": 49.75,
-    "signals": 4,
-    "top_summary": "Oracle publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260323+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178414+00:00"
   },
   {
     "agents": [
@@ -342,7 +339,24 @@
     "score": 49.75,
     "signals": 4,
     "top_summary": "Palantir publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260329+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178260+00:00"
+  },
+  {
+    "agents": [
+      "event_rumor",
+      "intraday_cashout",
+      "sec_filing",
+      "unusual_volume"
+    ],
+    "asset": "AAPL",
+    "best_agent": "sec_filing",
+    "best_score": 70.0,
+    "decision": "NO_TRADE_INTRADIA",
+    "direction_bias": "LONG",
+    "score": 49.6,
+    "signals": 5,
+    "top_summary": "Apple publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
+    "updated_utc": "2026-12-15T15:08:17.178316+00:00"
   },
   {
     "agents": [
@@ -358,7 +372,7 @@
     "score": 48.25,
     "signals": 4,
     "top_summary": "Amazon publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260354+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178290+00:00"
   },
   {
     "agents": [
@@ -372,24 +386,7 @@
     "score": 47.0,
     "signals": 1,
     "top_summary": "Utilities muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260527+00:00"
-  },
-  {
-    "agents": [
-      "event_rumor",
-      "intraday_cashout",
-      "sec_filing",
-      "unusual_volume"
-    ],
-    "asset": "AMD",
-    "best_agent": "sec_filing",
-    "best_score": 67.0,
-    "decision": "NO_TRADE_INTRADIA",
-    "direction_bias": "LONG",
-    "score": 46.5,
-    "signals": 4,
-    "top_summary": "Advanced Micro Devices publico el formulario 8-K. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260428+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178428+00:00"
   },
   {
     "agents": [
@@ -404,7 +401,7 @@
     "score": 46.5,
     "signals": 2,
     "top_summary": "Nasdaq 100 ETF presenta volumen anormal o movimiento tecnico a vigilar.",
-    "updated_utc": "2026-12-15T10:56:00.260519+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178421+00:00"
   },
   {
     "agents": [
@@ -420,7 +417,7 @@
     "score": 46.4,
     "signals": 5,
     "top_summary": "Salesforce publico el formulario 4. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260317+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178250+00:00"
   },
   {
     "agents": [
@@ -434,7 +431,7 @@
     "score": 46.0,
     "signals": 1,
     "top_summary": "Uniswap muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.",
-    "updated_utc": "2026-12-15T10:56:00.260531+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178432+00:00"
   },
   {
     "agents": [
@@ -448,7 +445,24 @@
     "score": 46.0,
     "signals": 1,
     "top_summary": "Small caps muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260535+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178435+00:00"
+  },
+  {
+    "agents": [
+      "event_rumor",
+      "intraday_cashout",
+      "sec_filing",
+      "unusual_volume"
+    ],
+    "asset": "AMD",
+    "best_agent": "sec_filing",
+    "best_score": 67.0,
+    "decision": "NO_TRADE_INTRADIA",
+    "direction_bias": "LONG",
+    "score": 43.5,
+    "signals": 4,
+    "top_summary": "Advanced Micro Devices publico el formulario 8-K. Vigilar detalles del documento y reaccion del precio.",
+    "updated_utc": "2026-12-15T15:08:17.178341+00:00"
   },
   {
     "agents": [
@@ -462,10 +476,10 @@
     "best_score": 75.0,
     "decision": "NO_TRADE_INTRADIA",
     "direction_bias": "LONG",
-    "score": 44.75,
+    "score": 43.0,
     "signals": 4,
     "top_summary": "Broadcom publico el formulario 8-K. Vigilar detalles del documento y reaccion del precio.",
-    "updated_utc": "2026-12-15T10:56:00.260310+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178244+00:00"
   },
   {
     "agents": [
@@ -479,7 +493,7 @@
     "score": 43.0,
     "signals": 1,
     "top_summary": "Solana muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.",
-    "updated_utc": "2026-12-15T10:56:00.260539+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178438+00:00"
   },
   {
     "agents": [
@@ -493,7 +507,24 @@
     "score": 43.0,
     "signals": 1,
     "top_summary": "Financials muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260547+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178443+00:00"
+  },
+  {
+    "agents": [
+      "intraday_cashout",
+      "market_signal",
+      "sector_rotation",
+      "unusual_volume"
+    ],
+    "asset": "SPY",
+    "best_agent": "market_signal",
+    "best_score": 60.0,
+    "decision": "NO_TRADE_INTRADIA",
+    "direction_bias": "LONG",
+    "score": 39.75,
+    "signals": 4,
+    "top_summary": "Drawdown 52s -10.4%; RSI diario 34.7; Cerca de SMA200 desde abajo",
+    "updated_utc": "2026-12-15T15:08:17.178349+00:00"
   },
   {
     "agents": [
@@ -508,7 +539,7 @@
     "score": 39.5,
     "signals": 2,
     "top_summary": "MicroStrategy presenta volumen anormal o movimiento tecnico a vigilar.",
-    "updated_utc": "2026-12-15T10:56:00.260438+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178356+00:00"
   },
   {
     "agents": [
@@ -523,7 +554,7 @@
     "score": 39.5,
     "signals": 2,
     "top_summary": "Arm Holdings presenta volumen anormal o movimiento tecnico a vigilar.",
-    "updated_utc": "2026-12-15T10:56:00.260523+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178424+00:00"
   },
   {
     "agents": [
@@ -537,7 +568,7 @@
     "score": 39.0,
     "signals": 1,
     "top_summary": "Avalanche muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.",
-    "updated_utc": "2026-12-15T10:56:00.260551+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178446+00:00"
   },
   {
     "agents": [
@@ -551,7 +582,7 @@
     "score": 39.0,
     "signals": 1,
     "top_summary": "Optimism muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.",
-    "updated_utc": "2026-12-15T10:56:00.260557+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178449+00:00"
   },
   {
     "agents": [
@@ -565,7 +596,7 @@
     "score": 38.0,
     "signals": 1,
     "top_summary": "Arbitrum muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.",
-    "updated_utc": "2026-12-15T10:56:00.260561+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178452+00:00"
   },
   {
     "agents": [
@@ -579,7 +610,7 @@
     "score": 36.0,
     "signals": 1,
     "top_summary": "Ethereum muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.",
-    "updated_utc": "2026-12-15T10:56:00.260565+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178455+00:00"
   },
   {
     "agents": [
@@ -593,7 +624,7 @@
     "score": 35.0,
     "signals": 1,
     "top_summary": "Conviene revisar el posicionamiento de 10Y Treasuries para extremos y cambios semanales.",
-    "updated_utc": "2026-12-15T10:56:00.260571+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178458+00:00"
   },
   {
     "agents": [
@@ -608,23 +639,7 @@
     "score": 33.5,
     "signals": 2,
     "top_summary": "Consumer staples muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260433+00:00"
-  },
-  {
-    "agents": [
-      "intraday_cashout",
-      "sector_rotation",
-      "unusual_volume"
-    ],
-    "asset": "SPY",
-    "best_agent": "unusual_volume",
-    "best_score": 50.0,
-    "decision": "NO_TRADE_INTRADIA",
-    "direction_bias": "LONG",
-    "score": 33.0,
-    "signals": 3,
-    "top_summary": "S&P 500 ETF presenta volumen anormal o movimiento tecnico a vigilar.",
-    "updated_utc": "2026-12-15T10:56:00.260480+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178344+00:00"
   },
   {
     "agents": [
@@ -639,7 +654,7 @@
     "score": 31.5,
     "signals": 2,
     "top_summary": "Gold muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260447+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178371+00:00"
   },
   {
     "agents": [
@@ -654,7 +669,7 @@
     "score": 31.0,
     "signals": 2,
     "top_summary": "Super Micro Computer presenta volumen anormal o movimiento tecnico a vigilar.",
-    "updated_utc": "2026-12-15T10:56:00.260452+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178375+00:00"
   },
   {
     "agents": [
@@ -668,7 +683,7 @@
     "score": 31.0,
     "signals": 1,
     "top_summary": "Chainlink muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.",
-    "updated_utc": "2026-12-15T10:56:00.260575+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178462+00:00"
   },
   {
     "agents": [
@@ -682,7 +697,7 @@
     "score": 31.0,
     "signals": 1,
     "top_summary": "Technology muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260579+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178465+00:00"
   },
   {
     "agents": [
@@ -697,7 +712,7 @@
     "score": 30.0,
     "signals": 2,
     "top_summary": "Industrials muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260457+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178378+00:00"
   },
   {
     "agents": [
@@ -712,7 +727,7 @@
     "score": 30.0,
     "signals": 2,
     "top_summary": "Semiconductor ETF presenta volumen anormal o movimiento tecnico a vigilar.",
-    "updated_utc": "2026-12-15T10:56:00.260514+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178418+00:00"
   },
   {
     "agents": [
@@ -726,7 +741,7 @@
     "score": 30.0,
     "signals": 1,
     "top_summary": "Energy muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260583+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178468+00:00"
   },
   {
     "agents": [
@@ -741,7 +756,7 @@
     "score": 29.0,
     "signals": 2,
     "top_summary": "Health care muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260466+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178385+00:00"
   },
   {
     "agents": [
@@ -756,7 +771,7 @@
     "score": 28.5,
     "signals": 2,
     "top_summary": "Consumer discretionary muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.",
-    "updated_utc": "2026-12-15T10:56:00.260471+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178389+00:00"
   },
   {
     "agents": [
@@ -771,7 +786,7 @@
     "score": 28.0,
     "signals": 2,
     "top_summary": "Coinbase presenta volumen anormal o movimiento tecnico a vigilar.",
-    "updated_utc": "2026-12-15T10:56:00.260475+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178392+00:00"
   },
   {
     "agents": [
@@ -786,7 +801,21 @@
     "score": 27.5,
     "signals": 2,
     "top_summary": "Robinhood presenta volumen anormal o movimiento tecnico a vigilar.",
-    "updated_utc": "2026-12-15T10:56:00.260485+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178395+00:00"
+  },
+  {
+    "agents": [
+      "event_rumor"
+    ],
+    "asset": "TSM",
+    "best_agent": "event_rumor",
+    "best_score": 22.0,
+    "decision": "LOW_PRIORITY",
+    "direction_bias": "MIXED",
+    "score": 22.0,
+    "signals": 1,
+    "top_summary": "Sin resumen IA concluyente.",
+    "updated_utc": "2026-12-15T15:08:17.178472+00:00"
   },
   {
     "agents": [
@@ -800,21 +829,7 @@
     "score": 22.0,
     "signals": 1,
     "top_summary": "NEAR Protocol muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.",
-    "updated_utc": "2026-12-15T10:56:00.260587+00:00"
-  },
-  {
-    "agents": [
-      "event_rumor"
-    ],
-    "asset": "TSM",
-    "best_agent": "event_rumor",
-    "best_score": 18.0,
-    "decision": "LOW_PRIORITY",
-    "direction_bias": "MIXED",
-    "score": 18.0,
-    "signals": 1,
-    "top_summary": "Sin resumen IA concluyente.",
-    "updated_utc": "2026-12-15T10:56:00.260591+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178474+00:00"
   },
   {
     "agents": [
@@ -828,6 +843,6 @@
     "score": 8.0,
     "signals": 1,
     "top_summary": "La cesta de proxies apunta a un regimen risk-off. Vigilar confirmacion en credito, duracion y dolar.",
-    "updated_utc": "2026-12-15T10:56:00.260595+00:00"
+    "updated_utc": "2026-12-15T15:08:17.178478+00:00"
   }
 ]

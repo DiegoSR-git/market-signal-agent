@@ -3054,29 +3054,109 @@
   },
   {
     "agent": "market_signal",
+    "asset": "SPY",
+    "confidence": "baja",
+    "dashboard": "dashboard.html",
+    "direction": "WAIT",
+    "entry_price": 698.3499755859375,
+    "horizon": "swing",
+    "id": "737786c0b60d4a83",
+    "metrics": {
+      "dist200": -5.045037314210732,
+      "drawdown": -10.3633788761757,
+      "price": 698.3499755859375,
+      "reasons": [
+        "Drawdown 52s -10.4%",
+        "RSI diario 34.7",
+        "Cerca de SMA200 desde abajo"
+      ],
+      "rsi": 34.69894987080835,
+      "score": 60,
+      "symbol": "SPY"
+    },
+    "reasons": [
+      "Drawdown 52s -10.4%",
+      "RSI diario 34.7",
+      "Cerca de SMA200 desde abajo"
+    ],
+    "risk_reward": null,
+    "score": 60.0,
+    "signal_type": "SPY oportunidad tecnica",
+    "source": null,
+    "source_label": "Bolsa / ETFs",
+    "status": "WATCH",
+    "stop_loss": null,
+    "summary": "Drawdown 52s -10.4%; RSI diario 34.7; Cerca de SMA200 desde abajo",
+    "take_profit": null,
+    "timestamp": "2026-12-15T14:56:21.424952+00:00",
+    "title": "SPY oportunidad tecnica",
+    "valid_until": "2026-12-25T14:56:21.424952+00:00"
+  },
+  {
+    "agent": "market_signal",
+    "asset": "DIA",
+    "confidence": "baja",
+    "dashboard": "dashboard.html",
+    "direction": "WAIT",
+    "entry_price": 484.05999755859375,
+    "horizon": "swing",
+    "id": "45d1ed5ecabc33ff",
+    "metrics": {
+      "dist200": -4.734118015289878,
+      "drawdown": -10.823308388614972,
+      "price": 484.05999755859375,
+      "reasons": [
+        "Drawdown 52s -10.8%",
+        "RSI diario 32.9",
+        "Cerca de SMA200 desde abajo"
+      ],
+      "rsi": 32.879944821305685,
+      "score": 60,
+      "symbol": "DIA"
+    },
+    "reasons": [
+      "Drawdown 52s -10.8%",
+      "RSI diario 32.9",
+      "Cerca de SMA200 desde abajo"
+    ],
+    "risk_reward": null,
+    "score": 60.0,
+    "signal_type": "DIA oportunidad tecnica",
+    "source": null,
+    "source_label": "Bolsa / ETFs",
+    "status": "WATCH",
+    "stop_loss": null,
+    "summary": "Drawdown 52s -10.8%; RSI diario 32.9; Cerca de SMA200 desde abajo",
+    "take_profit": null,
+    "timestamp": "2026-12-15T14:56:21.424952+00:00",
+    "title": "DIA oportunidad tecnica",
+    "valid_until": "2026-12-25T14:56:21.424952+00:00"
+  },
+  {
+    "agent": "market_signal",
     "asset": "MSFT",
     "confidence": "baja",
     "dashboard": "dashboard.html",
     "direction": "WAIT",
-    "entry_price": 439.9100036621094,
+    "entry_price": 432.6300048828125,
     "horizon": "swing",
-    "id": "87f832d0bb6b8585",
+    "id": "01ef6051419e0e1b",
     "metrics": {
-      "dist200": -1.9432352232930938,
-      "drawdown": -20.851023151520387,
-      "price": 439.9100036621094,
+      "dist200": -3.640631279687312,
+      "drawdown": -22.16084663823996,
+      "price": 432.6300048828125,
       "reasons": [
-        "Drawdown 52s -20.9%",
-        "RSI diario 31.8",
+        "Drawdown 52s -22.2%",
+        "RSI diario 31.5",
         "Cerca de SMA200 desde abajo"
       ],
-      "rsi": 31.807408443723673,
+      "rsi": 31.475579054996018,
       "score": 60,
       "symbol": "MSFT"
     },
     "reasons": [
-      "Drawdown 52s -20.9%",
-      "RSI diario 31.8",
+      "Drawdown 52s -22.2%",
+      "RSI diario 31.5",
       "Cerca de SMA200 desde abajo"
     ],
     "risk_reward": null,
@@ -3086,11 +3166,11 @@
     "source_label": "Bolsa / ETFs",
     "status": "WATCH",
     "stop_loss": null,
-    "summary": "Drawdown 52s -20.9%; RSI diario 31.8; Cerca de SMA200 desde abajo",
+    "summary": "Drawdown 52s -22.2%; RSI diario 31.5; Cerca de SMA200 desde abajo",
     "take_profit": null,
-    "timestamp": "2026-12-15T03:15:34.146801+00:00",
+    "timestamp": "2026-12-15T14:56:21.424952+00:00",
     "title": "MSFT oportunidad tecnica",
-    "valid_until": "2026-12-25T03:15:34.146801+00:00"
+    "valid_until": "2026-12-25T14:56:21.424952+00:00"
   },
   {
     "agent": "unusual_volume",
@@ -3339,36 +3419,6 @@
     "valid_until": "2026-12-25T02:29:30.554425+00:00"
   },
   {
-    "agent": "event_rumor",
-    "asset": "AMD",
-    "confidence": "baja",
-    "dashboard": "event_rumor_dashboard.html",
-    "direction": "WAIT",
-    "entry_price": 420.2799987792969,
-    "horizon": "swing",
-    "id": "0808c51a679de7bb",
-    "metrics": {},
-    "reasons": [
-      "13 artículos recientes",
-      "Rumores/productos: MI400, Instinct, EPYC, GPU",
-      "Evento mencionado: AMD Advancing AI",
-      "RSI razonable: 43.2",
-      "No descontado 20D: -28.2%"
-    ],
-    "risk_reward": null,
-    "score": 54.0,
-    "signal_type": "none",
-    "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUhzNFNuYTFIbXllZmwtMWtoQ1JZeHdGUXZkdDU4ck1nM2UxZEcyajJuSy1CZy1vVHcxZGRKWHdXam9XaUpTN1BCdTBicFVzUFRDRUNqUzhYV2JNZjVpdDdvY0E3eTdUNzJYTU9VNXl3cVplRDQ4N1NEXzJVa0t3bHhwOW1kdjFwRW5iMTMwZFpNWnJRTF94MlJoR01TWWRCQWJkQnhYNW8zbUMtTDZIaTk4S3dHQjRsRmZj?oc=5",
-    "source_label": "Rumores y eventos",
-    "status": "WATCH",
-    "stop_loss": null,
-    "summary": "Sin resumen IA concluyente.",
-    "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257293+00:00",
-    "title": "AMD AI / Computex / Advancing AI",
-    "valid_until": "2026-12-25T10:56:00.257293+00:00"
-  },
-  {
     "agent": "unusual_volume",
     "asset": "AAPL",
     "confidence": "baja",
@@ -3409,36 +3459,6 @@
     "timestamp": "2026-12-15T02:43:22.476537+00:00",
     "title": "AAPL volumen inusual",
     "valid_until": "2026-12-25T02:43:22.476537+00:00"
-  },
-  {
-    "agent": "event_rumor",
-    "asset": "AAPL",
-    "confidence": "baja",
-    "dashboard": "event_rumor_dashboard.html",
-    "direction": "WAIT",
-    "entry_price": 338.6499938964844,
-    "horizon": "swing",
-    "id": "c1a2008d023fc655",
-    "metrics": {},
-    "reasons": [
-      "11 artículos recientes",
-      "Rumores/productos: Apple Intelligence, iPhone, Siri",
-      "Evento mencionado: WWDC, Apple event",
-      "RSI razonable: 40.6",
-      "No descontado 20D: -4.6%"
-    ],
-    "risk_reward": null,
-    "score": 53.0,
-    "signal_type": "none",
-    "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYQmVCTEk2RG15YllmbEQ3RktxLWp1QUxGUEloNE1Gb3pwMldjU2V3eGhGOFBKWnBhUFVma2YtNm95c0h0cDdZaFFkblVrX2J5WmlOanU0b2pUQVJ3VEYzNG81RVJKUktydGM3ajRaVGotWjFxUDNGLW9n?oc=5",
-    "source_label": "Rumores y eventos",
-    "status": "WATCH",
-    "stop_loss": null,
-    "summary": "Sin resumen IA concluyente.",
-    "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257328+00:00",
-    "title": "WWDC / Apple product events",
-    "valid_until": "2026-12-25T10:56:00.257328+00:00"
   },
   {
     "agent": "altcoin_fundamentals",
@@ -3566,15 +3586,15 @@
     "confidence": "baja",
     "dashboard": "event_rumor_dashboard.html",
     "direction": "WAIT",
-    "entry_price": 268.8500061035156,
+    "entry_price": 267.4070129394531,
     "horizon": "swing",
-    "id": "dca1b26c2c36e4d7",
+    "id": "7b5d125efd71dbf3",
     "metrics": {},
     "reasons": [
       "17 artículos recientes",
       "Rumores/productos: Gemini, TPU, Pixel, Google Cloud",
       "Evento mencionado: Google Cloud Next, Made by Google, Google I/O",
-      "No descontado 20D: -10.0%"
+      "No descontado 20D: -5.7%"
     ],
     "risk_reward": null,
     "score": 52.0,
@@ -3585,9 +3605,9 @@
     "stop_loss": null,
     "summary": "Sin resumen IA concluyente.",
     "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257344+00:00",
+    "timestamp": "2026-12-15T15:08:17.175826+00:00",
     "title": "Google Cloud Next / Made by Google",
-    "valid_until": "2026-12-25T10:56:00.257344+00:00"
+    "valid_until": "2026-12-25T15:08:17.175826+00:00"
   },
   {
     "agent": "unusual_volume",
@@ -3765,24 +3785,24 @@
     "confidence": "baja",
     "dashboard": "dashboard.html",
     "direction": "WAIT",
-    "entry_price": 127.52999877929688,
+    "entry_price": 122.41000366210938,
     "horizon": "swing",
-    "id": "f5c618e93652ddad",
+    "id": "be5c7f1df09013d9",
     "metrics": {
-      "dist200": -36.30977303253719,
-      "drawdown": -46.69369844043878,
-      "price": 127.52999877929688,
+      "dist200": -38.692799169934645,
+      "drawdown": -48.8338066997716,
+      "price": 122.41000366210938,
       "reasons": [
-        "Drawdown 52s -46.7%",
-        "RSI diario 32.6"
+        "Drawdown 52s -48.8%",
+        "RSI diario 30.6"
       ],
-      "rsi": 32.59730514760406,
+      "rsi": 30.607694641561608,
       "score": 50,
       "symbol": "NVDA"
     },
     "reasons": [
-      "Drawdown 52s -46.7%",
-      "RSI diario 32.6"
+      "Drawdown 52s -48.8%",
+      "RSI diario 30.6"
     ],
     "risk_reward": null,
     "score": 50.0,
@@ -3791,11 +3811,11 @@
     "source_label": "Bolsa / ETFs",
     "status": "WATCH",
     "stop_loss": null,
-    "summary": "Drawdown 52s -46.7%; RSI diario 32.6",
+    "summary": "Drawdown 52s -48.8%; RSI diario 30.6",
     "take_profit": null,
-    "timestamp": "2026-12-15T03:15:34.146801+00:00",
+    "timestamp": "2026-12-15T14:56:21.424952+00:00",
     "title": "NVDA oportunidad tecnica",
-    "valid_until": "2026-12-25T03:15:34.146801+00:00"
+    "valid_until": "2026-12-25T14:56:21.424952+00:00"
   },
   {
     "agent": "market_signal",
@@ -3803,24 +3823,24 @@
     "confidence": "baja",
     "dashboard": "dashboard.html",
     "direction": "WAIT",
-    "entry_price": 687.3400268554688,
+    "entry_price": 668.094970703125,
     "horizon": "swing",
-    "id": "ba166db1f144474c",
+    "id": "97e8a801b80cab89",
     "metrics": {
-      "dist200": 9.547773062210151,
-      "drawdown": -11.606373137907388,
-      "price": 687.3400268554688,
+      "dist200": 6.458880349033258,
+      "drawdown": -14.081334941387524,
+      "price": 668.094970703125,
       "reasons": [
-        "Drawdown 52s -11.6%",
+        "Drawdown 52s -14.1%",
         "Precio sobre SMA200",
         "Recupera SMA20"
       ],
-      "rsi": 62.52751890868391,
+      "rsi": 56.39264914998594,
       "score": 50,
       "symbol": "META"
     },
     "reasons": [
-      "Drawdown 52s -11.6%",
+      "Drawdown 52s -14.1%",
       "Precio sobre SMA200",
       "Recupera SMA20"
     ],
@@ -3831,11 +3851,11 @@
     "source_label": "Bolsa / ETFs",
     "status": "WATCH",
     "stop_loss": null,
-    "summary": "Drawdown 52s -11.6%; Precio sobre SMA200; Recupera SMA20",
+    "summary": "Drawdown 52s -14.1%; Precio sobre SMA200; Recupera SMA20",
     "take_profit": null,
-    "timestamp": "2026-12-15T03:15:34.146801+00:00",
+    "timestamp": "2026-12-15T14:56:21.424952+00:00",
     "title": "META oportunidad tecnica",
-    "valid_until": "2026-12-25T03:15:34.146801+00:00"
+    "valid_until": "2026-12-25T14:56:21.424952+00:00"
   },
   {
     "agent": "unusual_volume",
@@ -4405,19 +4425,49 @@
   },
   {
     "agent": "event_rumor",
+    "asset": "ORCL",
+    "confidence": "baja",
+    "dashboard": "event_rumor_dashboard.html",
+    "direction": "WAIT",
+    "entry_price": 106.13500213623047,
+    "horizon": "swing",
+    "id": "3fc4a9533fb3ce20",
+    "metrics": {},
+    "reasons": [
+      "11 artículos recientes",
+      "Rumores/productos: cloud",
+      "Evento mencionado: Oracle earnings, Oracle AI event",
+      "RSI razonable: 47.5",
+      "No descontado 20D: -10.9%"
+    ],
+    "risk_reward": null,
+    "score": 45.0,
+    "signal_type": "none",
+    "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3c3aDc3aW1CbVN4Q2MydlhuNVhPZm4wZmZrVFdoQXdiTHdBOUl4d1ZsNXpvY19iWXgxXzNjMmY0MXIzN3VhOVJxQXNNVXN0aHFyekotcHJKalFTbG5INDZkbUFLMEQ3OHZRZ0NETlhxSjlhUko0QWU1ZlhUS0NJSy1JVlI?oc=5",
+    "source_label": "Rumores y eventos",
+    "status": "WATCH",
+    "stop_loss": null,
+    "summary": "Sin resumen IA concluyente.",
+    "take_profit": null,
+    "timestamp": "2026-12-15T15:08:17.175882+00:00",
+    "title": "Oracle CloudWorld / earnings",
+    "valid_until": "2026-12-25T15:08:17.175882+00:00"
+  },
+  {
+    "agent": "event_rumor",
     "asset": "MSFT",
     "confidence": "baja",
     "dashboard": "event_rumor_dashboard.html",
     "direction": "WAIT",
-    "entry_price": 439.9100036621094,
+    "entry_price": 431.95001220703125,
     "horizon": "swing",
-    "id": "ad394211700327f1",
+    "id": "275ce0ac3ad42d63",
     "metrics": {},
     "reasons": [
       "14 artículos recientes",
       "Rumores/productos: Copilot, OpenAI, Surface",
       "Evento mencionado: Microsoft Ignite, Microsoft Build",
-      "No descontado 20D: -15.9%"
+      "No descontado 20D: -16.6%"
     ],
     "risk_reward": null,
     "score": 45.0,
@@ -4428,9 +4478,9 @@
     "stop_loss": null,
     "summary": "Sin resumen IA concluyente.",
     "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257357+00:00",
+    "timestamp": "2026-12-15T15:08:17.175865+00:00",
     "title": "Microsoft Ignite",
-    "valid_until": "2026-12-25T10:56:00.257357+00:00"
+    "valid_until": "2026-12-25T15:08:17.175865+00:00"
   },
   {
     "agent": "sector_rotation",
@@ -4616,16 +4666,16 @@
     "confidence": "baja",
     "dashboard": "event_rumor_dashboard.html",
     "direction": "WAIT",
-    "entry_price": 252.38999938964844,
+    "entry_price": 255.67999267578125,
     "horizon": "swing",
-    "id": "14f539bcd0dab31b",
+    "id": "35f9a8d44206712a",
     "metrics": {},
     "reasons": [
       "9 artículos recientes",
       "Rumores/productos: AWS",
       "Evento mencionado: AWS re:Invent, Amazon devices event",
-      "RSI razonable: 46.7",
-      "No descontado 20D: -5.6%"
+      "RSI razonable: 49.6",
+      "No descontado 20D: -0.8%"
     ],
     "risk_reward": null,
     "score": 43.0,
@@ -4636,9 +4686,38 @@
     "stop_loss": null,
     "summary": "Sin resumen IA concluyente.",
     "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257373+00:00",
+    "timestamp": "2026-12-15T15:08:17.175913+00:00",
     "title": "AWS re:Invent",
-    "valid_until": "2026-12-25T10:56:00.257373+00:00"
+    "valid_until": "2026-12-25T15:08:17.175913+00:00"
+  },
+  {
+    "agent": "event_rumor",
+    "asset": "META",
+    "confidence": "baja",
+    "dashboard": "event_rumor_dashboard.html",
+    "direction": "WAIT",
+    "entry_price": 666.9600219726562,
+    "horizon": "swing",
+    "id": "22a3238fbfa39b54",
+    "metrics": {},
+    "reasons": [
+      "15 artículos recientes",
+      "Rumores/productos: Ray-Ban, Llama, smart glasses",
+      "Evento mencionado: Meta Connect",
+      "RSI razonable: 56.2"
+    ],
+    "risk_reward": null,
+    "score": 43.0,
+    "signal_type": "none",
+    "source": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DMVRNSlg3aVlvVUR2SndYWS0yMDlweFdoQy1TUnVzZ21ZOVJ5Zi0yUEhQWTlWM3ZzaG1VN0VUZlhzYUFZa01v?oc=5",
+    "source_label": "Rumores y eventos",
+    "status": "WATCH",
+    "stop_loss": null,
+    "summary": "Sin resumen IA concluyente.",
+    "take_profit": null,
+    "timestamp": "2026-12-15T15:08:17.175900+00:00",
+    "title": "Meta Connect",
+    "valid_until": "2026-12-25T15:08:17.175900+00:00"
   },
   {
     "agent": "altcoin_fundamentals",
@@ -4720,32 +4799,62 @@
   },
   {
     "agent": "event_rumor",
-    "asset": "META",
+    "asset": "AMD",
     "confidence": "baja",
     "dashboard": "event_rumor_dashboard.html",
     "direction": "WAIT",
-    "entry_price": 687.3400268554688,
+    "entry_price": 408.79998779296875,
     "horizon": "swing",
-    "id": "e7d8e6668ed1ea49",
+    "id": "9c965565d0a36f9c",
     "metrics": {},
     "reasons": [
-      "15 artículos recientes",
-      "Rumores/productos: Llama, smart glasses",
-      "Evento mencionado: Meta Connect",
-      "RSI razonable: 62.5"
+      "12 artículos recientes",
+      "Rumores/productos: GPU",
+      "Evento mencionado: AMD Advancing AI",
+      "RSI razonable: 41.8",
+      "No descontado 20D: -18.9%"
     ],
     "risk_reward": null,
-    "score": 39.0,
+    "score": 42.0,
     "signal_type": "none",
-    "source": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DMVRNSlg3aVlvVUR2SndYWS0yMDlweFdoQy1TUnVzZ21ZOVJ5Zi0yUEhQWTlWM3ZzaG1VN0VUZlhzYUFZa01v?oc=5",
+    "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUhzNFNuYTFIbXllZmwtMWtoQ1JZeHdGUXZkdDU4ck1nM2UxZEcyajJuSy1CZy1vVHcxZGRKWHdXam9XaUpTN1BCdTBicFVzUFRDRUNqUzhYV2JNZjVpdDdvY0E3eTdUNzJYTU9VNXl3cVplRDQ4N1NEXzJVa0t3bHhwOW1kdjFwRW5iMTMwZFpNWnJRTF94MlJoR01TWWRCQWJkQnhYNW8zbUMtTDZIaTk4S3dHQjRsRmZj?oc=5",
     "source_label": "Rumores y eventos",
     "status": "WATCH",
     "stop_loss": null,
     "summary": "Sin resumen IA concluyente.",
     "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257394+00:00",
-    "title": "Meta Connect",
-    "valid_until": "2026-12-25T10:56:00.257394+00:00"
+    "timestamp": "2026-12-15T15:08:17.175922+00:00",
+    "title": "AMD AI / Computex / Advancing AI",
+    "valid_until": "2026-12-25T15:08:17.175922+00:00"
+  },
+  {
+    "agent": "event_rumor",
+    "asset": "AAPL",
+    "confidence": "baja",
+    "dashboard": "event_rumor_dashboard.html",
+    "direction": "WAIT",
+    "entry_price": 330.69000244140625,
+    "horizon": "swing",
+    "id": "d533bf2ed944ae94",
+    "metrics": {},
+    "reasons": [
+      "13 artículos recientes",
+      "Rumores/productos: iPhone, Siri",
+      "Evento mencionado: WWDC, Apple event",
+      "No descontado 20D: -6.3%"
+    ],
+    "risk_reward": null,
+    "score": 41.0,
+    "signal_type": "none",
+    "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYQmVCTEk2RG15YllmbEQ3RktxLWp1QUxGUEloNE1Gb3pwMldjU2V3eGhGOFBKWnBhUFVma2YtNm95c0h0cDdZaFFkblVrX2J5WmlOanU0b2pUQVJ3VEYzNG81RVJKUktydGM3ajRaVGotWjFxUDNGLW9n?oc=5",
+    "source_label": "Rumores y eventos",
+    "status": "WATCH",
+    "stop_loss": null,
+    "summary": "Sin resumen IA concluyente.",
+    "take_profit": null,
+    "timestamp": "2026-12-15T15:08:17.175931+00:00",
+    "title": "WWDC / Apple product events",
+    "valid_until": "2026-12-25T15:08:17.175931+00:00"
   },
   {
     "agent": "altcoin_fundamentals",
@@ -4855,15 +4964,15 @@
     "confidence": "baja",
     "dashboard": "event_rumor_dashboard.html",
     "direction": "WAIT",
-    "entry_price": 164.5500030517578,
+    "entry_price": 162.05499267578125,
     "horizon": "swing",
-    "id": "01f135a8fdb205ed",
+    "id": "01e8aff8f04d4682",
     "metrics": {},
     "reasons": [
       "10 artículos recientes",
       "Rumores/productos: CRM",
       "Evento mencionado: Dreamforce, Salesforce earnings",
-      "No descontado 20D: -24.4%"
+      "No descontado 20D: -24.6%"
     ],
     "risk_reward": null,
     "score": 37.0,
@@ -4874,9 +4983,38 @@
     "stop_loss": null,
     "summary": "Sin resumen IA concluyente.",
     "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257407+00:00",
+    "timestamp": "2026-12-15T15:08:17.175949+00:00",
     "title": "Dreamforce / Salesforce AI updates",
-    "valid_until": "2026-12-25T10:56:00.257407+00:00"
+    "valid_until": "2026-12-25T15:08:17.175949+00:00"
+  },
+  {
+    "agent": "event_rumor",
+    "asset": "NVDA",
+    "confidence": "baja",
+    "dashboard": "event_rumor_dashboard.html",
+    "direction": "WAIT",
+    "entry_price": 122.3301010131836,
+    "horizon": "swing",
+    "id": "1b7e012be968b96a",
+    "metrics": {},
+    "reasons": [
+      "8 artículos recientes",
+      "Rumores/productos: Rubin, data center",
+      "Evento mencionado: Nvidia GTC, Nvidia AI event",
+      "No descontado 20D: -21.7%"
+    ],
+    "risk_reward": null,
+    "score": 37.0,
+    "signal_type": "none",
+    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLXdfbjhhZzFiOFNiVUZ6TFczaDM5UGtzY0V6dnhlNVhGTHA3WWdqQ0tMbmVzbWVjbEhmTDVzbVZhVWJTUk9UTE16cDJaQnJVbWJYUEZKVndILV8zdGVfSF9VSDF2NzM1dXlnSkRWdkd5QThOaU0wNFVhQTZic2QydndSdG8wNWJVZEF0aXBwTGE3azJZZGQxb1EtRzNZUGxiNlpNaWI4WQ?oc=5",
+    "source_label": "Rumores y eventos",
+    "status": "WATCH",
+    "stop_loss": null,
+    "summary": "Sin resumen IA concluyente.",
+    "take_profit": null,
+    "timestamp": "2026-12-15T15:08:17.175940+00:00",
+    "title": "Nvidia GTC / SIGGRAPH",
+    "valid_until": "2026-12-25T15:08:17.175940+00:00"
   },
   {
     "agent": "altcoin_fundamentals",
@@ -4944,78 +5082,20 @@
   },
   {
     "agent": "event_rumor",
-    "asset": "ORCL",
-    "confidence": "baja",
-    "dashboard": "event_rumor_dashboard.html",
-    "direction": "WAIT",
-    "entry_price": 97.18000030517578,
-    "horizon": "swing",
-    "id": "7b67e08bfd933342",
-    "metrics": {},
-    "reasons": [
-      "11 artículos recientes",
-      "Rumores/productos: cloud",
-      "Evento mencionado: Oracle AI event",
-      "No descontado 20D: -23.5%"
-    ],
-    "risk_reward": null,
-    "score": 34.0,
-    "signal_type": "none",
-    "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3c3aDc3aW1CbVN4Q2MydlhuNVhPZm4wZmZrVFdoQXdiTHdBOUl4d1ZsNXpvY19iWXgxXzNjMmY0MXIzN3VhOVJxQXNNVXN0aHFyekotcHJKalFTbG5INDZkbUFLMEQ3OHZRZ0NETlhxSjlhUko0QWU1ZlhUS0NJSy1JVlI?oc=5",
-    "source_label": "Rumores y eventos",
-    "status": "WATCH",
-    "stop_loss": null,
-    "summary": "Sin resumen IA concluyente.",
-    "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257433+00:00",
-    "title": "Oracle CloudWorld / earnings",
-    "valid_until": "2026-12-25T10:56:00.257433+00:00"
-  },
-  {
-    "agent": "event_rumor",
-    "asset": "NVDA",
-    "confidence": "baja",
-    "dashboard": "event_rumor_dashboard.html",
-    "direction": "WAIT",
-    "entry_price": 127.52999877929688,
-    "horizon": "swing",
-    "id": "6e01f2f8755f88c4",
-    "metrics": {},
-    "reasons": [
-      "8 artículos recientes",
-      "Rumores/productos: Rubin, data center",
-      "Evento mencionado: Nvidia AI event",
-      "No descontado 20D: -23.3%"
-    ],
-    "risk_reward": null,
-    "score": 34.0,
-    "signal_type": "none",
-    "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVFlnZ21WWjE5R2xDUE9HeW1lVnFGeDNhTTNsdVlSSkEtZFA4MnpqUXdCbktDZzJhSGl1OU1Ia2NLUWxTSXoxSlMzSURHZ3ZGTEhMLUdlWUFEMV8wUEV0YUxZZ1k1UVNLd2ZBaEhKSE5BcE9BdnBld29HbGpRaGdvMWRmODl2ajAxS3NXUm84SllHeXlHa2ZxazBQeEo3dXZGcUtlRW1tb2ZyRC14c1dfWFpxVHExaXRwSTc0?oc=5",
-    "source_label": "Rumores y eventos",
-    "status": "WATCH",
-    "stop_loss": null,
-    "summary": "Sin resumen IA concluyente.",
-    "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257422+00:00",
-    "title": "Nvidia GTC / SIGGRAPH",
-    "valid_until": "2026-12-25T10:56:00.257422+00:00"
-  },
-  {
-    "agent": "event_rumor",
     "asset": "ARM",
     "confidence": "baja",
     "dashboard": "event_rumor_dashboard.html",
     "direction": "WAIT",
-    "entry_price": 156.9499969482422,
+    "entry_price": 158.35000610351562,
     "horizon": "swing",
-    "id": "7fe488da6fd1ad31",
+    "id": "8f3f1fda62d779f6",
     "metrics": {},
     "reasons": [
       "5 artículos recientes",
       "Rumores/productos: CPU",
       "Evento mencionado: Arm earnings",
-      "RSI razonable: 41.0",
-      "No descontado 20D: -21.4%"
+      "RSI razonable: 42.6",
+      "No descontado 20D: -9.5%"
     ],
     "risk_reward": null,
     "score": 32.0,
@@ -5026,9 +5106,9 @@
     "stop_loss": null,
     "summary": "Sin resumen IA concluyente.",
     "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257444+00:00",
+    "timestamp": "2026-12-15T15:08:17.175958+00:00",
     "title": "Arm earnings / product roadmap",
-    "valid_until": "2026-12-25T10:56:00.257444+00:00"
+    "valid_until": "2026-12-25T15:08:17.175958+00:00"
   },
   {
     "agent": "altcoin_fundamentals",
@@ -5151,34 +5231,6 @@
     "timestamp": "2026-12-15T02:29:30.286532+00:00",
     "title": "XLE rotacion sectorial",
     "valid_until": "2026-12-25T02:29:30.286532+00:00"
-  },
-  {
-    "agent": "event_rumor",
-    "asset": "AVGO",
-    "confidence": "baja",
-    "dashboard": "event_rumor_dashboard.html",
-    "direction": "WAIT",
-    "entry_price": 350.79998779296875,
-    "horizon": "swing",
-    "id": "9a572d4ac7169284",
-    "metrics": {},
-    "reasons": [
-      "7 artículos recientes",
-      "RSI razonable: 57.4",
-      "No descontado 20D: -3.7%"
-    ],
-    "risk_reward": null,
-    "score": 29.0,
-    "signal_type": "none",
-    "source": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOVTJyek53ZkphV3RKNllHR05fdVFTR0lSRS1CNkR1bUxOY0ZaYUF1N2Y0dmxfeWZDZl90dkVXcnl0WEJYVzdPT1lfMzI1dzRMWGhXMzUzNGxsZnY5SGIwX2NLWG9STUktSURSRmxURlFFOGV6WTFHUFE3bHE2N1lVdng3eFpPTTZicEIxZU1fbzJRTTZ5Yy1lMVdBYXBzYV9lNmJnbWdFT0t1YWlPVEp6d2puem0xU0NYMXplTmZlZFpBdXZhMm5DM0cxaWFmNEdHdzBDRWp3VUdVRU15NE9VMmJGUFI2alcyRDlxbm13MmY5dWdoMng1ckpQT2NHUHBSajQ5SXVQVjhnWC05QTFpNkdCMzdrSFB5eVlPSzI5V0tlbG9GNzEyck8xbTdwWEpQRC1VQkVKdFNKWG1PeUNjeVVfaXBBQWJjMXJGY3lHYWs3OFY0UXJUU2t3TndqMlh4TEdfSHRQQjdka2c0ck8zbXkzb2R6VTNEczNMT1p5YncwT1RCWEtPMGN0c0t4MGNDMGxKb05RbThTVEFyTjBqTWo3NmtOMTdnZmhvbEJNN1VkYUYxQU03QW54Y3JLWFpPcWNRWVFTWjlLelg4ZW5JWHNqVEJ6UGJXb0ZPUUFkUTZma3l6RkE?oc=5",
-    "source_label": "Rumores y eventos",
-    "status": "WATCH",
-    "stop_loss": null,
-    "summary": "Sin resumen IA concluyente.",
-    "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257454+00:00",
-    "title": "Broadcom earnings / AI infrastructure updates",
-    "valid_until": "2026-12-25T10:56:00.257454+00:00"
   },
   {
     "agent": "intraday_cashout",
@@ -5831,6 +5883,62 @@
     "valid_until": "2026-12-15T22:00:00+00:00"
   },
   {
+    "agent": "event_rumor",
+    "asset": "TSM",
+    "confidence": "baja",
+    "dashboard": "event_rumor_dashboard.html",
+    "direction": "WAIT",
+    "entry_price": 321.55999755859375,
+    "horizon": "swing",
+    "id": "bdbaf7ef95b75e03",
+    "metrics": {},
+    "reasons": [
+      "4 artículos recientes",
+      "Rumores/productos: Nvidia",
+      "Evento mencionado: TSMC earnings",
+      "No descontado 20D: -13.9%"
+    ],
+    "risk_reward": null,
+    "score": 22.0,
+    "signal_type": "none",
+    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnBEY1FnUnVLSldXZU12RzB1UW9IUnpwOFlSOVZUc01IVzc4cjZhRTdSVDhQb00ybUlfX1l5QkYxVHF1Z21OOENZU1pjc3BueV9hUVZpbVg5Y2p4Tmd3TUdiX2hscThyNEsyOFVSRXdldTFtLWwwVkpjMnM1N2hEbmM3RmU5OHRaTVRQdWhKU3A2TV8t?oc=5",
+    "source_label": "Rumores y eventos",
+    "status": "WATCH",
+    "stop_loss": null,
+    "summary": "Sin resumen IA concluyente.",
+    "take_profit": null,
+    "timestamp": "2026-12-15T15:08:17.175973+00:00",
+    "title": "TSMC earnings / technology symposium",
+    "valid_until": "2026-12-25T15:08:17.175973+00:00"
+  },
+  {
+    "agent": "event_rumor",
+    "asset": "AVGO",
+    "confidence": "baja",
+    "dashboard": "event_rumor_dashboard.html",
+    "direction": "WAIT",
+    "entry_price": 352.5934143066406,
+    "horizon": "swing",
+    "id": "ae46ef01a0ef4ae3",
+    "metrics": {},
+    "reasons": [
+      "7 artículos recientes",
+      "RSI razonable: 57.7"
+    ],
+    "risk_reward": null,
+    "score": 22.0,
+    "signal_type": "none",
+    "source": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxOVTJyek53ZkphV3RKNllHR05fdVFTR0lSRS1CNkR1bUxOY0ZaYUF1N2Y0dmxfeWZDZl90dkVXcnl0WEJYVzdPT1lfMzI1dzRMWGhXMzUzNGxsZnY5SGIwX2NLWG9STUktSURSRmxURlFFOGV6WTFHUFE3bHE2N1lVdng3eFpPTTZicEIxZU1fbzJRTTZ5Yy1lMVdBYXBzYV9lNmJnbWdFT0t1YWlPVEp6d2puem0xU0NYMXplTmZlZFpBdXZhMm5DM0cxaWFmNEdHdzBDRWp3VUdVRU15NE9VMmJGUFI2alcyRDlxbm13MmY5dWdoMng1ckpQT2NHUHBSajQ5SXVQVjhnWC05QTFpNkdCMzdrSFB5eVlPSzI5V0tlbG9GNzEyck8xbTdwWEpQRC1VQkVKdFNKWG1PeUNjeVVfaXBBQWJjMXJGY3lHYWs3OFY0UXJUU2t3TndqMlh4TEdfSHRQQjdka2c0ck8zbXkzb2R6VTNEczNMT1p5YncwT1RCWEtPMGN0c0t4MGNDMGxKb05RbThTVEFyTjBqTWo3NmtOMTdnZmhvbEJNN1VkYUYxQU03QW54Y3JLWFpPcWNRWVFTWjlLelg4ZW5JWHNqVEJ6UGJXb0ZPUUFkUTZma3l6RkE?oc=5",
+    "source_label": "Rumores y eventos",
+    "status": "WATCH",
+    "stop_loss": null,
+    "summary": "Sin resumen IA concluyente.",
+    "take_profit": null,
+    "timestamp": "2026-12-15T15:08:17.175966+00:00",
+    "title": "Broadcom earnings / AI infrastructure updates",
+    "valid_until": "2026-12-25T15:08:17.175966+00:00"
+  },
+  {
     "agent": "altcoin_fundamentals",
     "asset": "NEAR",
     "confidence": "baja",
@@ -6003,34 +6111,6 @@
     "timestamp": "2026-12-15T10:44:11.805892+00:00",
     "title": "MSTR NO_TRADE NO_TRADE",
     "valid_until": "2026-12-15T22:00:00+00:00"
-  },
-  {
-    "agent": "event_rumor",
-    "asset": "TSM",
-    "confidence": "baja",
-    "dashboard": "event_rumor_dashboard.html",
-    "direction": "WAIT",
-    "entry_price": 330.9700012207031,
-    "horizon": "swing",
-    "id": "f70fefe6b82b6803",
-    "metrics": {},
-    "reasons": [
-      "4 artículos recientes",
-      "Evento mencionado: TSMC earnings",
-      "No descontado 20D: -18.4%"
-    ],
-    "risk_reward": null,
-    "score": 18.0,
-    "signal_type": "none",
-    "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnBEY1FnUnVLSldXZU12RzB1UW9IUnpwOFlSOVZUc01IVzc4cjZhRTdSVDhQb00ybUlfX1l5QkYxVHF1Z21OOENZU1pjc3BueV9hUVZpbVg5Y2p4Tmd3TUdiX2hscThyNEsyOFVSRXdldTFtLWwwVkpjMnM1N2hEbmM3RmU5OHRaTVRQdWhKU3A2TV8t?oc=5",
-    "source_label": "Rumores y eventos",
-    "status": "WATCH",
-    "stop_loss": null,
-    "summary": "Sin resumen IA concluyente.",
-    "take_profit": null,
-    "timestamp": "2026-12-15T10:56:00.257464+00:00",
-    "title": "TSMC earnings / technology symposium",
-    "valid_until": "2026-12-25T10:56:00.257464+00:00"
   },
   {
     "agent": "intraday_cashout",
