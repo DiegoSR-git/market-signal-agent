@@ -97,9 +97,9 @@
     </nav>
   </div>
   <section class="grid">
-    <div class="card span-3"><h3>Señales</h3><div class="metric">161</div><div class="submetric">normalizadas</div></div>
+    <div class="card span-3"><h3>Señales</h3><div class="metric">160</div><div class="submetric">normalizadas</div></div>
     <div class="card span-3"><h3>Activos</h3><div class="metric">57</div><div class="submetric">con decisión agregada</div></div>
-    <div class="card span-3"><h3>Win Rate</h3><div class="metric">29.8%</div><div class="submetric">sobre señales con precio</div></div>
+    <div class="card span-3"><h3>Win Rate</h3><div class="metric">30.1%</div><div class="submetric">sobre señales con precio</div></div>
     <div class="card span-3"><h3>Retorno Medio</h3><div class="metric">-0.0%</div><div class="submetric">estimado</div></div>
     <div class="card span-12">
       <h2>Decisión Agregada</h2>
@@ -143,15 +143,21 @@
         </tr><tr>
           <td><div class="company">MSFT</div><div class="muted">event_rumor, intraday_cashout, market_signal, sec_filing, unusual_volume</div></td>
           <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
-          <td>66.33</td>
+          <td>65.6</td>
           <td>LONG</td>
           <td>Microsoft publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
         </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">event_rumor, intraday_cashout, market_signal, sec_filing, unusual_volume</div></td>
+          <td><div class="company">NVDA</div><div class="muted">event_rumor, intraday_cashout, sec_filing, unusual_volume</div></td>
           <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
-          <td>61.17</td>
+          <td>61.59</td>
           <td>LONG</td>
           <td>Nvidia publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
+        </tr><tr>
+          <td><div class="company">TSLA</div><div class="muted">intraday_cashout, sec_filing, unusual_volume</div></td>
+          <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
+          <td>58.67</td>
+          <td>LONG</td>
+          <td>Tesla publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
         </tr><tr>
           <td><div class="company">ETHEREUM</div><div class="muted">defi_liquidity</div></td>
           <td><span class="pill watch">LOW_PRIORITY</span></td>
@@ -159,41 +165,23 @@
           <td>MIXED</td>
           <td>Tendencia de liquidez de Ethereum segun DefiLlama. Vigilar TVL y confirmacion de actividad en la red.</td>
         </tr><tr>
-          <td><div class="company">TSLA</div><div class="muted">intraday_cashout, sec_filing, unusual_volume</div></td>
-          <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
-          <td>56.33</td>
-          <td>LONG</td>
-          <td>Tesla publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
-        </tr><tr>
-          <td><div class="company">TLT</div><div class="muted">intraday_cashout, sector_rotation</div></td>
+          <td><div class="company">PLTR</div><div class="muted">intraday_cashout, sec_filing, unusual_volume</div></td>
           <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
           <td>55.0</td>
           <td>LONG</td>
+          <td>Palantir publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
+        </tr><tr>
+          <td><div class="company">TLT</div><div class="muted">intraday_cashout, sector_rotation</div></td>
+          <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
+          <td>53.5</td>
+          <td>LONG</td>
           <td>Long bonds muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.</td>
         </tr><tr>
-          <td><div class="company">META</div><div class="muted">event_rumor, intraday_cashout, market_signal, sec_filing</div></td>
+          <td><div class="company">META</div><div class="muted">event_rumor, intraday_cashout, sec_filing</div></td>
           <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
-          <td>53.33</td>
+          <td>52.8</td>
           <td>MIXED</td>
           <td>Meta Platforms publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
-        </tr><tr>
-          <td><div class="company">AMD</div><div class="muted">event_rumor, intraday_cashout, sec_filing, unusual_volume</div></td>
-          <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
-          <td>52.33</td>
-          <td>LONG</td>
-          <td>Advanced Micro Devices publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
-        </tr><tr>
-          <td><div class="company">AAPL</div><div class="muted">event_rumor, intraday_cashout, sec_filing, unusual_volume</div></td>
-          <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
-          <td>52.0</td>
-          <td>LONG</td>
-          <td>Apple publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
-        </tr><tr>
-          <td><div class="company">GOOGL</div><div class="muted">event_rumor, intraday_cashout, sec_filing</div></td>
-          <td><span class="pill watch">NO_TRADE_INTRADIA</span></td>
-          <td>51.25</td>
-          <td>MIXED</td>
-          <td>Alphabet publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
         </tr><tr>
           <td><div class="company">OPTIMISM</div><div class="muted">defi_liquidity</div></td>
           <td><span class="pill watch">LOW_PRIORITY</span></td>
@@ -231,119 +219,131 @@
           <td>MIXED</td>
           <td>Tendencia de liquidez de Arbitrum segun DefiLlama. Vigilar TVL y confirmacion de actividad en la red.</td>
         </tr><tr>
-          <td><div class="company">PLTR</div><div class="muted">intraday_cashout, sec_filing, unusual_volume</div></td>
-          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
-          <td>49.75</td>
-          <td>LONG</td>
-          <td>Palantir publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
-        </tr><tr>
-          <td><div class="company">CRM</div><div class="muted">event_rumor, intraday_cashout, sec_filing</div></td>
-          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
-          <td>48.5</td>
-          <td>MIXED</td>
-          <td>Salesforce publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
-        </tr><tr>
-          <td><div class="company">AMZN</div><div class="muted">event_rumor, intraday_cashout, sec_filing</div></td>
-          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
-          <td>48.25</td>
-          <td>MIXED</td>
-          <td>Amazon publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
-        </tr><tr>
-          <td><div class="company">QQQ</div><div class="muted">sector_rotation, unusual_volume</div></td>
-          <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>48.0</td>
-          <td>LONG</td>
-          <td>Nasdaq 100 ETF presenta volumen anormal o movimiento tecnico a vigilar.</td>
-        </tr><tr>
-          <td><div class="company">IWM</div><div class="muted">sector_rotation</div></td>
-          <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>48.0</td>
-          <td>LONG</td>
-          <td>Small caps muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.</td>
-        </tr><tr>
-          <td><div class="company">UNI</div><div class="muted">altcoin_fundamentals</div></td>
-          <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>47.0</td>
-          <td>MIXED</td>
-          <td>Uniswap muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
-        </tr><tr>
           <td><div class="company">ORCL</div><div class="muted">event_rumor, intraday_cashout, sec_filing</div></td>
           <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
-          <td>46.4</td>
+          <td>49.8</td>
           <td>MIXED</td>
           <td>Oracle publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
         </tr><tr>
-          <td><div class="company">AAVE</div><div class="muted">altcoin_fundamentals</div></td>
-          <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>46.0</td>
-          <td>MIXED</td>
-          <td>Aave muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
-        </tr><tr>
-          <td><div class="company">ETH</div><div class="muted">altcoin_fundamentals</div></td>
-          <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>46.0</td>
-          <td>MIXED</td>
-          <td>Ethereum muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
-        </tr><tr>
-          <td><div class="company">AVGO</div><div class="muted">event_rumor, intraday_cashout, sec_filing, unusual_volume</div></td>
+          <td><div class="company">AMD</div><div class="muted">event_rumor, intraday_cashout, sec_filing, unusual_volume</div></td>
           <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
-          <td>45.75</td>
+          <td>49.17</td>
           <td>LONG</td>
-          <td>Broadcom publico el formulario 8-K. Vigilar detalles del documento y reaccion del precio.</td>
+          <td>Advanced Micro Devices publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
         </tr><tr>
           <td><div class="company">OP</div><div class="muted">altcoin_fundamentals</div></td>
           <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>43.0</td>
+          <td>48.0</td>
           <td>MIXED</td>
           <td>Optimism muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
         </tr><tr>
-          <td><div class="company">ARB</div><div class="muted">altcoin_fundamentals</div></td>
+          <td><div class="company">XLI</div><div class="muted">sector_rotation</div></td>
           <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>41.0</td>
-          <td>MIXED</td>
-          <td>Arbitrum muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
+          <td>48.0</td>
+          <td>LONG</td>
+          <td>Industrials muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.</td>
         </tr><tr>
-          <td><div class="company">SOL</div><div class="muted">altcoin_fundamentals</div></td>
-          <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>40.0</td>
+          <td><div class="company">CRM</div><div class="muted">event_rumor, intraday_cashout, sec_filing</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>47.83</td>
           <td>MIXED</td>
-          <td>Solana muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
+          <td>Salesforce publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
+        </tr><tr>
+          <td><div class="company">XLV</div><div class="muted">sector_rotation</div></td>
+          <td><span class="pill quiet">LOW_PRIORITY</span></td>
+          <td>47.0</td>
+          <td>LONG</td>
+          <td>Health care muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.</td>
+        </tr><tr>
+          <td><div class="company">AAPL</div><div class="muted">event_rumor, intraday_cashout, sec_filing, unusual_volume</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>46.4</td>
+          <td>LONG</td>
+          <td>Apple publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
+        </tr><tr>
+          <td><div class="company">GOOGL</div><div class="muted">event_rumor, intraday_cashout, market_signal, sec_filing</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>45.0</td>
+          <td>MIXED</td>
+          <td>Alphabet publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
+        </tr><tr>
+          <td><div class="company">AMZN</div><div class="muted">event_rumor, intraday_cashout, sec_filing</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>45.0</td>
+          <td>MIXED</td>
+          <td>Amazon publico el formulario 4. Vigilar detalles del documento y reaccion del precio.</td>
+        </tr><tr>
+          <td><div class="company">AVGO</div><div class="muted">event_rumor, intraday_cashout, sec_filing, unusual_volume</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>43.25</td>
+          <td>LONG</td>
+          <td>Broadcom publico el formulario 8-K. Vigilar detalles del documento y reaccion del precio.</td>
         </tr><tr>
           <td><div class="company">SPY</div><div class="muted">intraday_cashout, market_signal, sector_rotation, unusual_volume</div></td>
           <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
-          <td>39.5</td>
+          <td>43.25</td>
           <td>LONG</td>
-          <td>Drawdown 52s -10.5%; RSI diario 34.1; Cerca de SMA200 desde abajo</td>
+          <td>Drawdown 52s -11.1%; RSI diario 33.8; Cerca de SMA200 desde abajo</td>
         </tr><tr>
-          <td><div class="company">AVAX</div><div class="muted">altcoin_fundamentals</div></td>
+          <td><div class="company">ARB</div><div class="muted">altcoin_fundamentals</div></td>
           <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>37.0</td>
+          <td>43.0</td>
           <td>MIXED</td>
-          <td>Avalanche muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
+          <td>Arbitrum muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
         </tr><tr>
-          <td><div class="company">XLF</div><div class="muted">sector_rotation</div></td>
+          <td><div class="company">SMH</div><div class="muted">sector_rotation, unusual_volume</div></td>
           <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>37.0</td>
+          <td>41.5</td>
           <td>LONG</td>
-          <td>Financials muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.</td>
+          <td>Semiconductor ETF presenta volumen anormal o movimiento tecnico a vigilar.</td>
         </tr><tr>
-          <td><div class="company">ARM</div><div class="muted">event_rumor, unusual_volume</div></td>
-          <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>35.5</td>
+          <td><div class="company">HOOD</div><div class="muted">intraday_cashout, unusual_volume</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>41.0</td>
           <td>LONG</td>
-          <td>Arm Holdings presenta volumen anormal o movimiento tecnico a vigilar.</td>
+          <td>Robinhood presenta volumen anormal o movimiento tecnico a vigilar.</td>
         </tr><tr>
-          <td><div class="company">ZN</div><div class="muted">cftc_positioning</div></td>
-          <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>35.0</td>
-          <td>MIXED</td>
-          <td>Conviene revisar el posicionamiento de 10Y Treasuries para extremos y cambios semanales.</td>
+          <td><div class="company">MSTR</div><div class="muted">intraday_cashout, unusual_volume</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>41.0</td>
+          <td>LONG</td>
+          <td>MicroStrategy presenta volumen anormal o movimiento tecnico a vigilar.</td>
+        </tr><tr>
+          <td><div class="company">COIN</div><div class="muted">intraday_cashout, unusual_volume</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>41.0</td>
+          <td>LONG</td>
+          <td>Coinbase presenta volumen anormal o movimiento tecnico a vigilar.</td>
         </tr><tr>
           <td><div class="company">XLK</div><div class="muted">sector_rotation</div></td>
           <td><span class="pill quiet">LOW_PRIORITY</span></td>
-          <td>35.0</td>
+          <td>41.0</td>
           <td>LONG</td>
           <td>Technology muestra fuerza o debilidad relativa frente a SPY. Vigilar si la rotacion persiste.</td>
+        </tr><tr>
+          <td><div class="company">DIA</div><div class="muted">intraday_cashout, market_signal</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>40.0</td>
+          <td>MIXED</td>
+          <td>Drawdown 52s -11.9%; RSI diario 30.7; Cerca de SMA200 desde abajo</td>
+        </tr><tr>
+          <td><div class="company">QQQ</div><div class="muted">intraday_cashout, sector_rotation, unusual_volume</div></td>
+          <td><span class="pill quiet">NO_TRADE_INTRADIA</span></td>
+          <td>40.0</td>
+          <td>LONG</td>
+          <td>Nasdaq 100 ETF presenta volumen anormal o movimiento tecnico a vigilar.</td>
+        </tr><tr>
+          <td><div class="company">UNI</div><div class="muted">altcoin_fundamentals</div></td>
+          <td><span class="pill quiet">LOW_PRIORITY</span></td>
+          <td>40.0</td>
+          <td>MIXED</td>
+          <td>Uniswap muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
+        </tr><tr>
+          <td><div class="company">AAVE</div><div class="muted">altcoin_fundamentals</div></td>
+          <td><span class="pill quiet">LOW_PRIORITY</span></td>
+          <td>39.0</td>
+          <td>MIXED</td>
+          <td>Aave muestra metricas publicas de mercado y fundamentales a vigilar. Se excluyen senales tipo memecoin.</td>
         </tr></tbody></table></div>
     </div>
     <div class="card span-12">
@@ -353,356 +353,356 @@
           <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>123.62</td>
-          <td>123.62</td>
-          <td>+0.0%</td>
+          <td>120.05</td>
+          <td>123.28</td>
+          <td>+2.7%</td>
         </tr><tr>
           <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>123.62</td>
-          <td>123.62</td>
-          <td>+0.0%</td>
+          <td>120.05</td>
+          <td>123.28</td>
+          <td>+2.7%</td>
         </tr><tr>
           <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>123.62</td>
-          <td>123.62</td>
-          <td>+0.0%</td>
+          <td>120.05</td>
+          <td>123.28</td>
+          <td>+2.7%</td>
         </tr><tr>
           <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>123.62</td>
-          <td>123.62</td>
-          <td>+0.0%</td>
+          <td>120.05</td>
+          <td>123.28</td>
+          <td>+2.7%</td>
         </tr><tr>
           <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>123.62</td>
-          <td>123.62</td>
-          <td>+0.0%</td>
+          <td>120.05</td>
+          <td>123.28</td>
+          <td>+2.7%</td>
         </tr><tr>
           <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>123.62</td>
-          <td>123.62</td>
-          <td>+0.0%</td>
+          <td>120.05</td>
+          <td>123.28</td>
+          <td>+2.7%</td>
         </tr><tr>
           <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>123.62</td>
-          <td>123.62</td>
-          <td>+0.0%</td>
+          <td>120.05</td>
+          <td>123.28</td>
+          <td>+2.7%</td>
         </tr><tr>
           <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>123.62</td>
-          <td>123.62</td>
-          <td>+0.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>123.62</td>
-          <td>123.62</td>
-          <td>+0.0%</td>
+          <td>120.05</td>
+          <td>123.28</td>
+          <td>+2.7%</td>
         </tr><tr>
           <td><div class="company">AMZN</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>253.28</td>
-          <td>253.28</td>
-          <td>+0.0%</td>
+          <td>247.65</td>
+          <td>250.29</td>
+          <td>+1.1%</td>
         </tr><tr>
           <td><div class="company">GOOGL</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>266.59</td>
-          <td>266.59</td>
-          <td>+0.0%</td>
+          <td>262.99</td>
+          <td>266.00</td>
+          <td>+1.1%</td>
         </tr><tr>
           <td><div class="company">GOOGL</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>266.59</td>
-          <td>266.59</td>
-          <td>+0.0%</td>
+          <td>262.99</td>
+          <td>266.00</td>
+          <td>+1.1%</td>
         </tr><tr>
           <td><div class="company">META</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>659.14</td>
-          <td>659.14</td>
-          <td>+0.0%</td>
+          <td>666.03</td>
+          <td>677.91</td>
+          <td>+1.8%</td>
         </tr><tr>
           <td><div class="company">META</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>659.14</td>
-          <td>659.14</td>
-          <td>+0.0%</td>
+          <td>666.03</td>
+          <td>677.91</td>
+          <td>+1.8%</td>
         </tr><tr>
           <td><div class="company">TSLA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>362.57</td>
-          <td>362.57</td>
-          <td>+0.0%</td>
+          <td>362.10</td>
+          <td>363.56</td>
+          <td>+0.4%</td>
         </tr><tr>
           <td><div class="company">TSLA</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>362.57</td>
-          <td>362.57</td>
-          <td>+0.0%</td>
+          <td>362.10</td>
+          <td>363.56</td>
+          <td>+0.4%</td>
         </tr><tr>
           <td><div class="company">PLTR</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>175.89</td>
-          <td>175.89</td>
-          <td>+0.0%</td>
+          <td>180.20</td>
+          <td>182.96</td>
+          <td>+1.5%</td>
         </tr><tr>
           <td><div class="company">PLTR</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>175.89</td>
-          <td>175.89</td>
-          <td>+0.0%</td>
+          <td>180.20</td>
+          <td>182.96</td>
+          <td>+1.5%</td>
         </tr><tr>
           <td><div class="company">AMD</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>408.50</td>
-          <td>408.50</td>
-          <td>+0.0%</td>
+          <td>437.11</td>
+          <td>454.45</td>
+          <td>+4.0%</td>
         </tr><tr>
           <td><div class="company">AMD</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>408.50</td>
-          <td>408.50</td>
-          <td>+0.0%</td>
-        </tr><tr>
-          <td><div class="company">ORCL</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>98.60</td>
-          <td>98.60</td>
-          <td>+0.0%</td>
+          <td>437.11</td>
+          <td>454.45</td>
+          <td>+4.0%</td>
         </tr><tr>
           <td><div class="company">CRM</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>164.50</td>
-          <td>164.50</td>
-          <td>+0.0%</td>
+          <td>155.09</td>
+          <td>156.77</td>
+          <td>+1.1%</td>
         </tr><tr>
           <td><div class="company">CRM</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>164.50</td>
-          <td>164.50</td>
-          <td>+0.0%</td>
+          <td>155.09</td>
+          <td>156.77</td>
+          <td>+1.1%</td>
         </tr><tr>
           <td><div class="company">AVGO</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>348.12</td>
-          <td>348.12</td>
-          <td>+0.0%</td>
-        </tr><tr>
-          <td><div class="company">TLT</div><div class="muted">sector_rotation</div></td>
-          <td>OPEN</td>
-          <td>LONG</td>
-          <td>82.34</td>
-          <td>82.34</td>
-          <td>+0.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>127.53</td>
-          <td>122.43</td>
-          <td>-4.0%</td>
-        </tr><tr>
-          <td><div class="company">AMZN</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>252.39</td>
-          <td>255.03</td>
+          <td>357.08</td>
+          <td>360.68</td>
           <td>+1.0%</td>
         </tr><tr>
-          <td><div class="company">GOOGL</div><div class="muted">sec_filing</div></td>
+          <td><div class="company">ORCL</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>268.85</td>
-          <td>267.35</td>
-          <td>-0.6%</td>
-        </tr><tr>
-          <td><div class="company">GOOGL</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>268.85</td>
-          <td>267.35</td>
-          <td>-0.6%</td>
-        </tr><tr>
-          <td><div class="company">TSLA</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>349.17</td>
-          <td>375.00</td>
-          <td>+7.4%</td>
-        </tr><tr>
-          <td><div class="company">PLTR</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>179.83</td>
-          <td>178.37</td>
-          <td>-0.8%</td>
-        </tr><tr>
-          <td><div class="company">PLTR</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>179.83</td>
-          <td>178.37</td>
-          <td>-0.8%</td>
+          <td>107.84</td>
+          <td>112.42</td>
+          <td>+4.2%</td>
         </tr><tr>
           <td><div class="company">ORCL</div><div class="muted">sec_filing</div></td>
           <td>OPEN</td>
           <td>WAIT</td>
-          <td>97.18</td>
-          <td>107.52</td>
-          <td>+10.6%</td>
-        </tr><tr>
-          <td><div class="company">CRM</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>164.55</td>
-          <td>162.55</td>
-          <td>-1.2%</td>
-        </tr><tr>
-          <td><div class="company">META</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>687.34</td>
-          <td>668.26</td>
-          <td>-2.8%</td>
-        </tr><tr>
-          <td><div class="company">AVGO</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>350.80</td>
-          <td>352.99</td>
-          <td>+0.6%</td>
-        </tr><tr>
-          <td><div class="company">META</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>687.34</td>
-          <td>668.26</td>
-          <td>-2.8%</td>
-        </tr><tr>
-          <td><div class="company">META</div><div class="muted">sec_filing</div></td>
-          <td>OPEN</td>
-          <td>WAIT</td>
-          <td>687.34</td>
-          <td>668.26</td>
-          <td>-2.8%</td>
+          <td>107.84</td>
+          <td>112.42</td>
+          <td>+4.2%</td>
         </tr><tr>
           <td><div class="company">TLT</div><div class="muted">sector_rotation</div></td>
           <td>OPEN</td>
           <td>LONG</td>
-          <td>81.78</td>
-          <td>82.14</td>
-          <td>+0.4%</td>
+          <td>81.47</td>
+          <td>81.64</td>
+          <td>+0.2%</td>
+        </tr><tr>
+          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>123.62</td>
+          <td>123.62</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>123.62</td>
+          <td>123.62</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>123.62</td>
+          <td>123.62</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>123.62</td>
+          <td>123.62</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>123.62</td>
+          <td>123.62</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>123.62</td>
+          <td>123.62</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>123.62</td>
+          <td>123.62</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>123.62</td>
+          <td>123.62</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">NVDA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>123.62</td>
+          <td>123.62</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">AMZN</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>253.28</td>
+          <td>253.28</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">GOOGL</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>266.59</td>
+          <td>266.59</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">GOOGL</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>266.59</td>
+          <td>266.59</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">META</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>659.14</td>
+          <td>659.14</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">META</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>659.14</td>
+          <td>659.14</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">TSLA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>362.57</td>
+          <td>362.57</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">TSLA</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>362.57</td>
+          <td>362.57</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">PLTR</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>175.89</td>
+          <td>175.89</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">PLTR</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>175.89</td>
+          <td>175.89</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">AMD</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>408.50</td>
+          <td>408.50</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">AMD</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>408.50</td>
+          <td>408.50</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">ORCL</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>98.60</td>
+          <td>98.60</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">CRM</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>164.50</td>
+          <td>164.50</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">CRM</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>164.50</td>
+          <td>164.50</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">AVGO</div><div class="muted">sec_filing</div></td>
+          <td>OPEN</td>
+          <td>WAIT</td>
+          <td>348.12</td>
+          <td>348.12</td>
+          <td>+0.0%</td>
+        </tr><tr>
+          <td><div class="company">TLT</div><div class="muted">sector_rotation</div></td>
+          <td>OPEN</td>
+          <td>LONG</td>
+          <td>82.34</td>
+          <td>82.34</td>
+          <td>+0.0%</td>
         </tr></tbody></table></div>
     </div>
   </section>
-  <footer>Generado: 2026-12-16 09:21 UTC. No es asesoramiento financiero personalizado.</footer>
+  <footer>Generado: 2026-12-16 21:52 UTC. No es asesoramiento financiero personalizado.</footer>
 </div>
 </body>
 </html>
