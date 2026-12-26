@@ -6,7 +6,7 @@
     "metrics": {
       "action_state": "NO_TRADE",
       "ask": null,
-      "avg_source_score": 73.1875,
+      "avg_source_score": 65.0,
       "bid": null,
       "breakout_20d": false,
       "breakout_50d": false,
@@ -26,7 +26,7 @@
       },
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -71,41 +71,29 @@
       "rsi": 49.71925342538874,
       "score": 50,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 456.6315032958984,
       "sma50": 495.6547998046875,
-      "source_count": 4,
+      "source_count": 3,
       "source_times": [
-        "2026-12-25T13:30:36.800966+00:00",
-        "2026-12-25T13:56:22.215351+00:00",
-        "2026-12-25T13:56:22.277168+00:00",
-        "2026-12-25T13:56:22.277249+00:00",
-        "2026-12-25T13:56:22.277286+00:00",
-        "2026-12-25T13:56:22.277311+00:00",
-        "2026-12-25T13:56:22.277336+00:00",
-        "2026-12-25T13:56:22.277356+00:00",
-        "2026-12-25T13:56:22.277375+00:00",
-        "2026-12-25T13:56:22.277394+00:00",
-        "2026-12-25T13:56:22.277412+00:00",
-        "2026-12-25T13:56:22.277429+00:00",
-        "2026-12-25T13:56:22.277447+00:00",
-        "2026-12-25T13:56:22.277465+00:00",
-        "2026-12-25T00:45:49.208691+00:00"
+        "2026-12-26T12:49:39.302415+00:00",
+        "2026-12-26T13:15:48.115020+00:00",
+        "2026-12-26T13:15:48.184892+00:00",
+        "2026-12-26T13:43:54.864234+00:00"
       ],
       "sources": [
         "Market Signal Agent",
-        "Rumores y eventos",
         "SEC e insiders",
         "Volumen inusual"
       ],
@@ -114,7 +102,6 @@
       "stop_loss": null,
       "symbol": "MSFT",
       "take_profit": null,
-      "ticker": "MSFT",
       "validation_status": "INVALID",
       "volume": 7264200.0,
       "volume_20d_avg": 27101280.0,
@@ -132,11 +119,11 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
-      "Confluencia: 4 fuentes",
+      "Confluencia: 3 fuentes",
       "Score maximo previo: 78/100",
-      "Score medio previo: 73/100",
+      "Score medio previo: 65/100",
       "Spread N/A",
       "Gap N/A",
       "VWAP pre-market N/A",
@@ -147,12 +134,12 @@
       "Drawdown 52s -16.0%",
       "Precio sobre SMA200",
       "Recupera SMA20",
-      "14 artículos recientes"
+      "formulario SEC 4"
     ],
     "score": 13,
     "source": "https://finance.yahoo.com/quote/MSFT",
     "summary": "MSFT queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:06.667036+00:00",
+    "time_utc": "2026-12-26T17:59:35.972485+00:00",
     "title": "MSFT NO_TRADE NO_TRADE"
   },
   {
@@ -162,7 +149,7 @@
     "metrics": {
       "action_state": "NO_TRADE",
       "ask": null,
-      "avg_source_score": 68.0,
+      "avg_source_score": 71.75,
       "bid": null,
       "breakout_20d": false,
       "breakout_50d": false,
@@ -180,7 +167,7 @@
       },
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -219,29 +206,28 @@
       "risk_reward": null,
       "rsi": 53.06102634962378,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 343.41600189208987,
       "sma50": 345.68860107421875,
-      "source_count": 3,
+      "source_count": 2,
       "source_times": [
-        "2026-12-25T13:56:21.721155+00:00",
-        "2026-12-25T13:56:21.783432+00:00",
-        "2026-12-25T13:56:21.831345+00:00",
-        "2026-12-25T00:45:49.099866+00:00"
+        "2026-12-26T13:15:47.572658+00:00",
+        "2026-12-26T13:15:47.669755+00:00",
+        "2026-12-26T13:15:47.725145+00:00",
+        "2026-12-26T13:43:54.781936+00:00"
       ],
       "sources": [
-        "Rumores y eventos",
         "SEC e insiders",
         "Volumen inusual"
       ],
@@ -250,7 +236,6 @@
       "stop_loss": null,
       "symbol": "AAPL",
       "take_profit": null,
-      "ticker": "AAPL",
       "validation_status": "INVALID",
       "volume": 12929900.0,
       "volume_20d_avg": 43168245.0,
@@ -268,11 +253,11 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
-      "Confluencia: 3 fuentes",
+      "Confluencia: 2 fuentes",
       "Score maximo previo: 78/100",
-      "Score medio previo: 68/100",
+      "Score medio previo: 72/100",
       "Spread N/A",
       "Gap N/A",
       "VWAP pre-market N/A",
@@ -280,15 +265,15 @@
       "RS vs QQQ +0.00%",
       "RS vs SPY +0.00%",
       "Horizonte: salida el mismo dia, maximo 8h",
-      "13 artículos recientes",
-      "Rumores/productos: Apple Intelligence, iPhone, Siri",
-      "Evento mencionado: WWDC, Apple event",
-      "RSI razonable: 53.1"
+      "formulario SEC 4",
+      "presentado 2026-12-23",
+      "operacion declarada por insider",
+      "precio reaccionando recientemente"
     ],
     "score": 13,
-    "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYQmVCTEk2RG15YllmbEQ3RktxLWp1QUxGUEloNE1Gb3pwMldjU2V3eGhGOFBKWnBhUFVma2YtNm95c0h0cDdZaFFkblVrX2J5WmlOanU0b2pUQVJ3VEYzNG81RVJKUktydGM3ajRaVGotWjFxUDNGLW9n?oc=5",
+    "source": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/xslF345X06/form4.xml",
     "summary": "AAPL queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:06.728103+00:00",
+    "time_utc": "2026-12-26T17:59:36.012399+00:00",
     "title": "AAPL NO_TRADE NO_TRADE"
   },
   {
@@ -311,7 +296,7 @@
       "form4_details": {},
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -350,25 +335,25 @@
       "risk_reward": null,
       "rsi": 68.74256277381456,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 187.0190002441406,
       "sma50": 180.57899963378907,
       "source_count": 2,
       "source_times": [
-        "2026-12-25T13:56:24.221162+00:00",
-        "2026-12-25T13:56:24.221191+00:00",
-        "2026-12-25T00:45:49.786060+00:00"
+        "2026-12-26T13:15:50.214659+00:00",
+        "2026-12-26T13:15:50.214686+00:00",
+        "2026-12-26T13:43:55.232161+00:00"
       ],
       "sources": [
         "SEC e insiders",
@@ -396,7 +381,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 2 fuentes",
       "Score maximo previo: 78/100",
@@ -416,7 +401,7 @@
     "score": 13,
     "source": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/xslF345X06/wk-form4_1797901421.xml",
     "summary": "PLTR queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:06.795633+00:00",
+    "time_utc": "2026-12-26T17:59:36.056763+00:00",
     "title": "PLTR NO_TRADE NO_TRADE"
   },
   {
@@ -439,7 +424,7 @@
       "form4_details": {},
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -478,35 +463,35 @@
       "risk_reward": null,
       "rsi": 55.95712680987992,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 282.72400360107423,
       "sma50": 292.6236016845703,
       "source_count": 2,
       "source_times": [
-        "2026-12-25T13:56:23.249446+00:00",
-        "2026-12-25T13:56:23.249476+00:00",
-        "2026-12-25T13:56:23.249493+00:00",
-        "2026-12-25T13:56:23.249508+00:00",
-        "2026-12-25T13:56:23.249521+00:00",
-        "2026-12-25T13:56:23.249554+00:00",
-        "2026-12-25T13:56:23.249570+00:00",
-        "2026-12-25T13:56:23.249583+00:00",
-        "2026-12-25T13:56:23.249596+00:00",
-        "2026-12-25T13:56:23.249608+00:00",
-        "2026-12-25T13:56:23.249619+00:00",
-        "2026-12-25T13:56:23.249632+00:00",
-        "2026-12-25T13:56:23.249644+00:00"
+        "2026-12-26T13:15:49.228317+00:00",
+        "2026-12-26T13:15:49.228353+00:00",
+        "2026-12-26T13:15:49.228371+00:00",
+        "2026-12-26T13:15:49.228386+00:00",
+        "2026-12-26T13:15:49.228399+00:00",
+        "2026-12-26T13:15:49.228412+00:00",
+        "2026-12-26T13:15:49.228424+00:00",
+        "2026-12-26T13:15:49.228436+00:00",
+        "2026-12-26T13:15:49.228448+00:00",
+        "2026-12-26T13:15:49.228460+00:00",
+        "2026-12-26T13:15:49.228472+00:00",
+        "2026-12-26T13:15:49.228483+00:00",
+        "2026-12-26T13:15:49.228495+00:00"
       ],
       "sources": [
         "Rumores y eventos",
@@ -535,7 +520,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 2 fuentes",
       "Score maximo previo: 70/100",
@@ -555,7 +540,7 @@
     "score": 13,
     "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFZzcHc0ckFXSnFSMkVKZ3JyZmdlWmZpOGpOOFJWZUszN1dsaFl5MndRVWloX0Y3ZjRRanhhYTlqTGlLVjQwazVvQ2dyMlAwQU1SR3ZHSmxXYUlCSTZjblV0THNEaVlTM21XMGdwc0xYcnRyWUdZcFBmZHdIWXdfLWxRWUpnVm95WW9WLVZWcVFKMzU0RHdXR3ZKRQ?oc=5",
     "summary": "GOOGL queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:07.984463+00:00",
+    "time_utc": "2026-12-26T17:59:37.168664+00:00",
     "title": "GOOGL NO_TRADE NO_TRADE"
   },
   {
@@ -578,7 +563,7 @@
       "form4_details": {},
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -617,28 +602,23 @@
       "risk_reward": null,
       "rsi": 47.38877333711283,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 137.5790008544922,
       "sma50": 167.21020141601562,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T13:56:22.606956+00:00",
-        "2026-12-25T13:56:22.606993+00:00",
-        "2026-12-25T13:56:22.607010+00:00",
-        "2026-12-25T13:56:22.607024+00:00",
-        "2026-12-25T13:56:22.607037+00:00",
-        "2026-12-25T13:56:22.607049+00:00"
+        "2026-12-26T13:15:48.514830+00:00"
       ],
       "sources": [
         "SEC e insiders"
@@ -665,7 +645,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 70/100",
@@ -679,13 +659,12 @@
       "Horizonte: salida el mismo dia, maximo 8h",
       "formulario SEC 4",
       "presentado 2026-12-16",
-      "operacion declarada por insider",
-      "presentado 2026-12-11"
+      "operacion declarada por insider"
     ],
     "score": 13,
     "source": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml",
     "summary": "NVDA queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.041932+00:00",
+    "time_utc": "2026-12-26T17:59:37.238771+00:00",
     "title": "NVDA NO_TRADE NO_TRADE"
   },
   {
@@ -708,7 +687,7 @@
       "form4_details": {},
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -747,24 +726,24 @@
       "risk_reward": null,
       "rsi": 68.64059694295364,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 672.0824951171875,
       "sma50": 648.8995983886718,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T13:56:23.585148+00:00",
-        "2026-12-25T13:56:23.585184+00:00"
+        "2026-12-26T13:15:49.558738+00:00",
+        "2026-12-26T13:15:49.558771+00:00"
       ],
       "sources": [
         "SEC e insiders"
@@ -791,7 +770,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 70/100",
@@ -811,7 +790,7 @@
     "score": 13,
     "source": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/xslF345X06/ownership.xml",
     "summary": "META queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.113602+00:00",
+    "time_utc": "2026-12-26T17:59:37.280279+00:00",
     "title": "META NO_TRADE NO_TRADE"
   },
   {
@@ -834,7 +813,7 @@
       "form4_details": {},
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -873,26 +852,26 @@
       "risk_reward": null,
       "rsi": 55.277142708079275,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 385.4989990234375,
       "sma50": 382.9685986328125,
       "source_count": 2,
       "source_times": [
-        "2026-12-25T13:56:23.905891+00:00",
-        "2026-12-25T13:56:23.905920+00:00",
-        "2026-12-25T13:56:23.905936+00:00",
-        "2026-12-25T00:45:49.873967+00:00"
+        "2026-12-26T13:15:49.891350+00:00",
+        "2026-12-26T13:15:49.891387+00:00",
+        "2026-12-26T13:15:49.891409+00:00",
+        "2026-12-26T13:43:55.292217+00:00"
       ],
       "sources": [
         "SEC e insiders",
@@ -920,7 +899,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 2 fuentes",
       "Score maximo previo: 70/100",
@@ -940,7 +919,7 @@
     "score": 13,
     "source": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/xslF345X06/tm2632077-2_4seq1.xml",
     "summary": "TSLA queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.176877+00:00",
+    "time_utc": "2026-12-26T17:59:37.333270+00:00",
     "title": "TSLA NO_TRADE NO_TRADE"
   },
   {
@@ -963,7 +942,7 @@
       "form4_details": {},
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -1002,27 +981,27 @@
       "risk_reward": null,
       "rsi": 51.967892204416316,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 453.83150482177734,
       "sma50": 485.4444006347656,
       "source_count": 2,
       "source_times": [
-        "2026-12-25T13:56:24.536846+00:00",
-        "2026-12-25T13:56:24.536881+00:00",
-        "2026-12-25T13:56:24.536911+00:00",
-        "2026-12-25T13:56:24.536927+00:00",
-        "2026-12-25T00:45:49.406544+00:00"
+        "2026-12-26T13:15:50.540032+00:00",
+        "2026-12-26T13:15:50.540061+00:00",
+        "2026-12-26T13:15:50.540085+00:00",
+        "2026-12-26T13:15:50.540097+00:00",
+        "2026-12-26T13:43:54.992267+00:00"
       ],
       "sources": [
         "SEC e insiders",
@@ -1050,7 +1029,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 2 fuentes",
       "Score maximo previo: 70/100",
@@ -1070,7 +1049,7 @@
     "score": 13,
     "source": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/xslF345X06/wk-form4_1797542491.xml",
     "summary": "AMD queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.238517+00:00",
+    "time_utc": "2026-12-26T17:59:37.375242+00:00",
     "title": "AMD NO_TRADE NO_TRADE"
   },
   {
@@ -1093,7 +1072,7 @@
       "form4_details": {},
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -1132,30 +1111,30 @@
       "risk_reward": null,
       "rsi": 66.30272122347117,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 350.89099578857423,
       "sma50": 338.1135968017578,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T13:56:24.875687+00:00",
-        "2026-12-25T13:56:24.875715+00:00",
-        "2026-12-25T13:56:24.875731+00:00",
-        "2026-12-25T13:56:24.875745+00:00",
-        "2026-12-25T13:56:24.875784+00:00",
-        "2026-12-25T13:56:24.875798+00:00",
-        "2026-12-25T13:56:24.875825+00:00",
-        "2026-12-25T13:56:24.875837+00:00"
+        "2026-12-26T13:15:50.910558+00:00",
+        "2026-12-26T13:15:50.910589+00:00",
+        "2026-12-26T13:15:50.910605+00:00",
+        "2026-12-26T13:15:50.910619+00:00",
+        "2026-12-26T13:15:50.910659+00:00",
+        "2026-12-26T13:15:50.910672+00:00",
+        "2026-12-26T13:15:50.910698+00:00",
+        "2026-12-26T13:15:50.910710+00:00"
       ],
       "sources": [
         "SEC e insiders"
@@ -1182,7 +1161,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 70/100",
@@ -1202,7 +1181,7 @@
     "score": 13,
     "source": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000104/xslF345X06/wk-form4_1798070586.xml",
     "summary": "AVGO queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.295607+00:00",
+    "time_utc": "2026-12-26T17:59:37.422135+00:00",
     "title": "AVGO NO_TRADE NO_TRADE"
   },
   {
@@ -1225,7 +1204,7 @@
       "form4_details": {},
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -1264,27 +1243,27 @@
       "risk_reward": null,
       "rsi": 26.93752412843881,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 171.69250259399413,
       "sma50": 201.40980041503906,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T13:56:25.539060+00:00",
-        "2026-12-25T13:56:25.539089+00:00",
-        "2026-12-25T13:56:25.539104+00:00",
-        "2026-12-25T13:56:25.539118+00:00",
-        "2026-12-25T13:56:25.539135+00:00"
+        "2026-12-26T13:15:51.577097+00:00",
+        "2026-12-26T13:15:51.577124+00:00",
+        "2026-12-26T13:15:51.577138+00:00",
+        "2026-12-26T13:15:51.577149+00:00",
+        "2026-12-26T13:15:51.577166+00:00"
       ],
       "sources": [
         "SEC e insiders"
@@ -1311,7 +1290,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 70/100",
@@ -1331,7 +1310,7 @@
     "score": 13,
     "source": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000274/xslF345X06/form4.xml",
     "summary": "CRM queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.344207+00:00",
+    "time_utc": "2026-12-26T17:59:37.461933+00:00",
     "title": "CRM NO_TRADE NO_TRADE"
   },
   {
@@ -1354,7 +1333,7 @@
       "form4_details": {},
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -1393,23 +1372,23 @@
       "risk_reward": null,
       "rsi": 58.14823099460642,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 108.05900039672852,
       "sma50": 116.85220016479492,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T13:56:25.222002+00:00"
+        "2026-12-26T13:15:51.248389+00:00"
       ],
       "sources": [
         "SEC e insiders"
@@ -1436,7 +1415,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 67/100",
@@ -1455,7 +1434,7 @@
     "score": 13,
     "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
     "summary": "ORCL queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.485839+00:00",
+    "time_utc": "2026-12-26T17:59:37.543465+00:00",
     "title": "ORCL NO_TRADE NO_TRADE"
   },
   {
@@ -1477,7 +1456,7 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -1523,25 +1502,25 @@
       "rsi": 56.593872745971176,
       "score": 50,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 657.0285003662109,
       "sma50": 672.8420007324219,
       "source_count": 3,
       "source_times": [
-        "2026-12-25T13:30:36.800966+00:00",
-        "2026-12-25T14:12:21.130208+00:00",
-        "2026-12-25T00:45:50.456657+00:00"
+        "2026-12-26T12:49:39.302415+00:00",
+        "2026-12-26T13:37:19.906961+00:00",
+        "2026-12-26T13:43:55.633874+00:00"
       ],
       "sources": [
         "Market Signal Agent",
@@ -1570,7 +1549,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 3 fuentes",
       "Score maximo previo: 80/100",
@@ -1590,7 +1569,7 @@
     "score": 8,
     "source": "https://finance.yahoo.com/quote/QQQ",
     "summary": "QQQ queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:06.615359+00:00",
+    "time_utc": "2026-12-26T17:59:35.923040+00:00",
     "title": "QQQ NO_TRADE NO_TRADE"
   },
   {
@@ -1608,7 +1587,7 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -1773,21 +1752,21 @@
       },
       "risk_reward": null,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "source_count": 1,
       "source_times": [
-        "2026-12-25T14:07:46.390054+00:00"
+        "2026-12-26T13:31:07.847604+00:00"
       ],
       "sources": [
         "Regimen macro"
@@ -1810,7 +1789,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 72/100",
@@ -1830,7 +1809,7 @@
     "score": 6,
     "source": "https://finance.yahoo.com",
     "summary": "MARKET queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:07.895970+00:00",
+    "time_utc": "2026-12-26T17:59:37.124762+00:00",
     "title": "MARKET NO_TRADE NO_TRADE"
   },
   {
@@ -1850,7 +1829,7 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -1890,23 +1869,23 @@
       "risk_reward": null,
       "rsi": 53.93672400321266,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 161.53049926757814,
       "sma50": 169.06359985351563,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T14:12:21.496127+00:00"
+        "2026-12-26T13:37:20.123704+00:00"
       ],
       "sources": [
         "Rotacion sectorial"
@@ -1933,7 +1912,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 70/100",
@@ -1952,7 +1931,7 @@
     "score": 6,
     "source": "https://finance.yahoo.com/quote/XLK",
     "summary": "XLK queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.398587+00:00",
+    "time_utc": "2026-12-26T17:59:37.501968+00:00",
     "title": "XLK NO_TRADE NO_TRADE"
   },
   {
@@ -1972,7 +1951,7 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -2012,24 +1991,24 @@
       "risk_reward": null,
       "rsi": 56.77839632944511,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 722.4489990234375,
       "sma50": 738.6097961425781,
       "source_count": 2,
       "source_times": [
-        "2026-12-25T14:12:20.995988+00:00",
-        "2026-12-25T00:45:50.350830+00:00"
+        "2026-12-26T13:37:19.833681+00:00",
+        "2026-12-26T13:43:55.562258+00:00"
       ],
       "sources": [
         "Rotacion sectorial",
@@ -2057,7 +2036,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 2 fuentes",
       "Score maximo previo: 66/100",
@@ -2077,7 +2056,7 @@
     "score": 5,
     "source": "https://finance.yahoo.com/quote/SPY",
     "summary": "SPY queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.494359+00:00",
+    "time_utc": "2026-12-26T17:59:37.559503+00:00",
     "title": "SPY NO_TRADE NO_TRADE"
   },
   {
@@ -2097,10 +2076,9 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
-        "senal de sesion anterior",
         "volumen pre-market bajo 0",
         "ningun setup minimo confirma",
         "riesgo/beneficio insuficiente N/A"
@@ -2137,23 +2115,23 @@
       "risk_reward": null,
       "rsi": 40.73404197215916,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 66.20700035095214,
       "sma50": 99.85379974365235,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T00:45:50.141789+00:00"
+        "2026-12-26T13:43:55.410213+00:00"
       ],
       "sources": [
         "Volumen inusual"
@@ -2164,9 +2142,9 @@
       "symbol": "MSTR",
       "take_profit": null,
       "validation_status": "INVALID",
-      "volume": 34265664.0,
-      "volume_20d_avg": 38518483.2,
-      "volume_ratio": 0.8895901695319092,
+      "volume": 34265700.0,
+      "volume_20d_avg": 38518485.0,
+      "volume_ratio": 0.8895910625768381,
       "warnings": [
         "fase NO_TRADE: no abrir posicion automaticamente"
       ]
@@ -2180,7 +2158,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 62/100",
@@ -2198,7 +2176,7 @@
     "score": 5,
     "source": "https://finance.yahoo.com/quote/MSTR",
     "summary": "MSTR queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.502133+00:00",
+    "time_utc": "2026-12-26T17:59:37.602357+00:00",
     "title": "MSTR NO_TRADE NO_TRADE"
   },
   {
@@ -2218,7 +2196,7 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -2258,23 +2236,23 @@
       "risk_reward": null,
       "rsi": 57.27661800065117,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 166.35550079345703,
       "sma50": 166.38140045166017,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T14:12:21.996973+00:00"
+        "2026-12-26T13:37:20.417490+00:00"
       ],
       "sources": [
         "Rotacion sectorial"
@@ -2301,7 +2279,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 61/100",
@@ -2320,7 +2298,7 @@
     "score": 5,
     "source": "https://finance.yahoo.com/quote/XLI",
     "summary": "XLI queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.556916+00:00",
+    "time_utc": "2026-12-26T17:59:37.641174+00:00",
     "title": "XLI NO_TRADE NO_TRADE"
   },
   {
@@ -2340,10 +2318,9 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
-        "senal de sesion anterior",
         "volumen pre-market bajo 0",
         "ningun setup minimo confirma",
         "riesgo/beneficio insuficiente N/A"
@@ -2380,23 +2357,23 @@
       "risk_reward": null,
       "rsi": 46.365449712841155,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 98.60150032043457,
       "sma50": 124.12600036621093,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T00:45:50.041223+00:00"
+        "2026-12-26T13:43:55.353948+00:00"
       ],
       "sources": [
         "Volumen inusual"
@@ -2407,9 +2384,9 @@
       "symbol": "COIN",
       "take_profit": null,
       "validation_status": "INVALID",
-      "volume": 5863513.0,
-      "volume_20d_avg": 10188935.65,
-      "volume_ratio": 0.5754784603041437,
+      "volume": 5863500.0,
+      "volume_20d_avg": 10188935.0,
+      "volume_ratio": 0.5754772211227179,
       "warnings": [
         "fase NO_TRADE: no abrir posicion automaticamente"
       ]
@@ -2423,7 +2400,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 59/100",
@@ -2441,7 +2418,7 @@
     "score": 5,
     "source": "https://finance.yahoo.com/quote/COIN",
     "summary": "COIN queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.617326+00:00",
+    "time_utc": "2026-12-26T17:59:37.688881+00:00",
     "title": "COIN NO_TRADE NO_TRADE"
   },
   {
@@ -2461,10 +2438,9 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
-        "senal de sesion anterior",
         "volumen pre-market bajo 0",
         "ningun setup minimo confirma",
         "riesgo/beneficio insuficiente N/A"
@@ -2501,23 +2477,23 @@
       "risk_reward": null,
       "rsi": 57.862681703252655,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 24.33950023651123,
       "sma50": 27.374400177001952,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T00:45:49.701124+00:00"
+        "2026-12-26T13:43:55.174092+00:00"
       ],
       "sources": [
         "Volumen inusual"
@@ -2528,9 +2504,9 @@
       "symbol": "SMCI",
       "take_profit": null,
       "validation_status": "INVALID",
-      "volume": 14677703.0,
-      "volume_20d_avg": 30414830.15,
-      "volume_ratio": 0.48258375692425165,
+      "volume": 14677700.0,
+      "volume_20d_avg": 30414830.0,
+      "volume_ratio": 0.4825836606681675,
       "warnings": [
         "fase NO_TRADE: no abrir posicion automaticamente"
       ]
@@ -2544,7 +2520,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 58/100",
@@ -2562,7 +2538,7 @@
     "score": 5,
     "source": "https://finance.yahoo.com/quote/SMCI",
     "summary": "SMCI queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.672993+00:00",
+    "time_utc": "2026-12-26T17:59:37.728414+00:00",
     "title": "SMCI NO_TRADE NO_TRADE"
   },
   {
@@ -2582,7 +2558,7 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -2622,23 +2598,23 @@
       "risk_reward": null,
       "rsi": 53.54962167411656,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 61.086499977111814,
       "sma50": 63.41719985961914,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T14:12:21.753757+00:00"
+        "2026-12-26T13:37:20.276874+00:00"
       ],
       "sources": [
         "Rotacion sectorial"
@@ -2665,7 +2641,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 56/100",
@@ -2684,7 +2660,7 @@
     "score": 5,
     "source": "https://finance.yahoo.com/quote/XLE",
     "summary": "XLE queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.725054+00:00",
+    "time_utc": "2026-12-26T17:59:37.767604+00:00",
     "title": "XLE NO_TRADE NO_TRADE"
   },
   {
@@ -2704,10 +2680,9 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
-        "senal de sesion anterior",
         "volumen pre-market bajo 0",
         "ningun setup minimo confirma",
         "riesgo/beneficio insuficiente N/A"
@@ -2744,23 +2719,23 @@
       "risk_reward": null,
       "rsi": 55.11269471635686,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 71.08499870300292,
       "sma50": 78.65979934692383,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T00:45:50.234732+00:00"
+        "2026-12-26T13:43:55.483056+00:00"
       ],
       "sources": [
         "Volumen inusual"
@@ -2771,9 +2746,9 @@
       "symbol": "HOOD",
       "take_profit": null,
       "validation_status": "INVALID",
-      "volume": 15538269.0,
-      "volume_20d_avg": 18590608.45,
-      "volume_ratio": 0.8358128267716811,
+      "volume": 15538300.0,
+      "volume_20d_avg": 18590610.0,
+      "volume_ratio": 0.8358144245939213,
       "warnings": [
         "fase NO_TRADE: no abrir posicion automaticamente"
       ]
@@ -2787,7 +2762,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 54/100",
@@ -2805,7 +2780,7 @@
     "score": 5,
     "source": "https://finance.yahoo.com/quote/HOOD",
     "summary": "HOOD queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.782754+00:00",
+    "time_utc": "2026-12-26T17:59:37.808385+00:00",
     "title": "HOOD NO_TRADE NO_TRADE"
   },
   {
@@ -2825,7 +2800,7 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
         "volumen pre-market bajo 0",
@@ -2865,24 +2840,24 @@
       "risk_reward": null,
       "rsi": 48.68607849289699,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 442.5025009155273,
       "sma50": 476.99839965820314,
       "source_count": 2,
       "source_times": [
-        "2026-12-25T14:12:21.371306+00:00",
-        "2026-12-25T00:45:50.561345+00:00"
+        "2026-12-26T13:37:20.048425+00:00",
+        "2026-12-26T13:43:55.699125+00:00"
       ],
       "sources": [
         "Rotacion sectorial",
@@ -2910,7 +2885,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 2 fuentes",
       "Score maximo previo: 53/100",
@@ -2930,7 +2905,7 @@
     "score": 5,
     "source": "https://finance.yahoo.com/quote/SMH",
     "summary": "SMH queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.837306+00:00",
+    "time_utc": "2026-12-26T17:59:37.855182+00:00",
     "title": "SMH NO_TRADE NO_TRADE"
   },
   {
@@ -2950,10 +2925,9 @@
       "entry_zone": "N/A",
       "gap_pct": null,
       "invalid_reasons": [
-        "mercado festivo",
+        "mercado cerrado",
         "faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close",
         "sin timestamp de precio",
-        "senal de sesion anterior",
         "volumen pre-market bajo 0",
         "ningun setup minimo confirma",
         "riesgo/beneficio insuficiente N/A"
@@ -2990,23 +2964,23 @@
       "risk_reward": null,
       "rsi": 52.4294019042431,
       "session": {
-        "is_holiday": true,
-        "is_weekend": false,
+        "is_holiday": false,
+        "is_weekend": true,
         "minutes_to_regular_open": 0,
-        "now_madrid": "2026-12-25T20:16:04.263934+01:00",
-        "now_ny": "2026-12-25T14:16:04.263934-05:00",
-        "now_utc": "2026-12-25T19:16:04.263934+00:00",
+        "now_madrid": "2026-12-26T18:59:33.507515+01:00",
+        "now_ny": "2026-12-26T12:59:33.507515-05:00",
+        "now_utc": "2026-12-26T17:59:33.507515+00:00",
         "phase": "NO_TRADE",
         "seconds_to_regular_open": 0,
-        "state": "festivo",
-        "trade_date": "2026-12-25"
+        "state": "cerrado",
+        "trade_date": "2026-12-26"
       },
       "setup": "NO_TRADE",
       "sma20": 171.91900024414062,
       "sma50": 187.83760009765626,
       "source_count": 1,
       "source_times": [
-        "2026-12-25T00:45:49.600782+00:00"
+        "2026-12-26T13:43:55.118007+00:00"
       ],
       "sources": [
         "Volumen inusual"
@@ -3017,9 +2991,9 @@
       "symbol": "ARM",
       "take_profit": null,
       "validation_status": "INVALID",
-      "volume": 2016601.0,
-      "volume_20d_avg": 5530040.05,
-      "volume_ratio": 0.3646630009487906,
+      "volume": 2016600.0,
+      "volume_20d_avg": 5530040.0,
+      "volume_ratio": 0.36466282341538214,
       "warnings": [
         "fase NO_TRADE: no abrir posicion automaticamente"
       ]
@@ -3033,7 +3007,7 @@
       "R/R bruto N/A / neto N/A",
       "Tamano teorico 0.0000 acciones",
       "Margen aprox. $0.00",
-      "Invalidacion: mercado festivo; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
+      "Invalidacion: mercado cerrado; faltan datos: current_price, bid, ask, premarket_volume, premarket_vwap, previous_close; sin timestamp de precio",
       "Avisos: fase NO_TRADE: no abrir posicion automaticamente",
       "Confluencia: 1 fuentes",
       "Score maximo previo: 51/100",
@@ -3051,7 +3025,7 @@
     "score": 5,
     "source": "https://finance.yahoo.com/quote/ARM",
     "summary": "ARM queda como NO_TRADE. Setup NO_TRADE con direccion WAIT. Entrada N/A, SL N/A, TP N/A. NO_TRADE: spread N/A, volumen pre-market 0, VWAP N/A, RS vs QQQ +0.00%, RS vs SPY +0.00%. Cerrar antes del fin de sesion y no usar si pasa a STALE/INVALID.",
-    "time_utc": "2026-12-25T19:16:08.891631+00:00",
+    "time_utc": "2026-12-26T17:59:37.896860+00:00",
     "title": "ARM NO_TRADE NO_TRADE"
   }
 ]
