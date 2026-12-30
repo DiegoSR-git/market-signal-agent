@@ -6,30 +6,61 @@
     "metrics": {
       "breakout_20d": true,
       "breakout_50d": true,
-      "perf_20d": 24.773367215405926,
-      "perf_5d": 1.2131383976222265,
-      "perf_60d": 13.938164655706675,
-      "price": 404.6400146484375,
-      "rsi": 67.84908897256119,
-      "sma20": 359.4969970703125,
-      "sma50": 340.827197265625,
+      "perf_20d": 29.384644891910973,
+      "perf_5d": 3.3422855727432754,
+      "perf_60d": 17.599807324715755,
+      "price": 404.1199951171875,
+      "rsi": 67.71102708108748,
+      "sma20": 355.47999572753906,
+      "sma50": 339.30939697265626,
       "status": "ok",
       "symbol": "AVGO",
-      "volume": 3083885.0,
-      "volume_20d_avg": 32091689.25,
-      "volume_ratio": 0.09609606325101755
+      "volume": 15926100.0,
+      "volume_20d_avg": 33724795.0,
+      "volume_ratio": 0.4722371181203622
     },
     "reasons": [
-      "volume 0.1x avg",
-      "5D +1.2%",
+      "volume 0.5x avg",
+      "5D +3.3%",
       "cerca de ruptura 20D",
       "cerca de ruptura 50D"
     ],
-    "score": 69,
+    "score": 72,
     "source": "https://finance.yahoo.com/quote/AVGO",
     "summary": "Broadcom presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:11.617486+00:00",
+    "time_utc": "2026-12-30T01:36:51.332125+00:00",
     "title": "AVGO volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "SPY",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": true,
+      "breakout_50d": false,
+      "perf_20d": 1.4087227678008407,
+      "perf_5d": 1.5383772413777974,
+      "perf_60d": -3.3259562912252294,
+      "price": 738.5800170898438,
+      "rsi": 55.86407182032046,
+      "sma20": 722.9619995117188,
+      "sma50": 737.9455969238281,
+      "status": "ok",
+      "symbol": "SPY",
+      "volume": 38207500.0,
+      "volume_20d_avg": 52121385.0,
+      "volume_ratio": 0.7330484406736314
+    },
+    "reasons": [
+      "volume 0.7x avg",
+      "5D +1.5%",
+      "cerca de ruptura 20D"
+    ],
+    "score": 59,
+    "source": "https://finance.yahoo.com/quote/SPY",
+    "summary": "S&P 500 ETF presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.702315+00:00",
+    "title": "SPY volumen inusual"
   },
   {
     "agent": "unusual_volume",
@@ -38,58 +69,28 @@
     "metrics": {
       "breakout_20d": false,
       "breakout_50d": false,
-      "perf_20d": -21.332496002120692,
-      "perf_5d": 7.933774275847361,
-      "perf_60d": -60.88994189148531,
-      "price": 62.58000183105469,
-      "rsi": 38.01468009854479,
-      "sma20": 64.45750007629394,
-      "sma50": 96.61499984741211,
+      "perf_20d": -22.07792656955718,
+      "perf_5d": 7.523240631355277,
+      "perf_60d": -60.37383272640431,
+      "price": 63.599998474121094,
+      "rsi": 38.86825918757897,
+      "sma20": 65.30600013732911,
+      "sma50": 98.0999998474121,
       "status": "ok",
       "symbol": "MSTR",
-      "volume": 7485684.0,
-      "volume_20d_avg": 36806879.2,
-      "volume_ratio": 0.20337730779413646
+      "volume": 26300800.0,
+      "volume_20d_avg": 39008085.0,
+      "volume_ratio": 0.6742397121007094
     },
     "reasons": [
-      "volume 0.2x avg",
-      "5D +7.9%"
+      "volume 0.7x avg",
+      "5D +7.5%"
     ],
-    "score": 57,
+    "score": 56,
     "source": "https://finance.yahoo.com/quote/MSTR",
     "summary": "MicroStrategy presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:12.169620+00:00",
+    "time_utc": "2026-12-30T01:36:51.594988+00:00",
     "title": "MSTR volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "ARM",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": 7.879990323868946,
-      "perf_5d": -6.2778853020331145,
-      "perf_60d": -39.893976001187795,
-      "price": 184.82000732421875,
-      "rsi": 52.26269500999531,
-      "sma20": 173.37249984741212,
-      "sma50": 185.82460021972656,
-      "status": "ok",
-      "symbol": "ARM",
-      "volume": 473838.0,
-      "volume_20d_avg": 5260091.9,
-      "volume_ratio": 0.09008169610116507
-    },
-    "reasons": [
-      "volume 0.1x avg",
-      "5D -6.3%"
-    ],
-    "score": 54,
-    "source": "https://finance.yahoo.com/quote/ARM",
-    "summary": "Arm Holdings presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:11.694131+00:00",
-    "title": "ARM volumen inusual"
   },
   {
     "agent": "unusual_volume",
@@ -98,298 +99,28 @@
     "metrics": {
       "breakout_20d": false,
       "breakout_50d": false,
-      "perf_20d": 12.523963803803738,
-      "perf_5d": -4.670850267565196,
-      "perf_60d": -24.065714158344786,
-      "price": 481.3550109863281,
-      "rsi": 51.94455337020204,
-      "sma20": 459.48975524902346,
-      "sma50": 482.93450134277344,
+      "perf_20d": 14.036367630492762,
+      "perf_5d": -5.598241258330539,
+      "perf_60d": -21.373001114181832,
+      "price": 484.1300048828125,
+      "rsi": 52.46911934264737,
+      "sma20": 456.8110046386719,
+      "sma50": 483.88240112304686,
       "status": "ok",
       "symbol": "AMD",
-      "volume": 2804658.0,
-      "volume_20d_avg": 23175347.9,
-      "volume_ratio": 0.12101902470253749
+      "volume": 14774800.0,
+      "volume_20d_avg": 24472020.0,
+      "volume_ratio": 0.6037425598704153
     },
     "reasons": [
-      "volume 0.1x avg",
-      "5D -4.7%"
+      "volume 0.6x avg",
+      "5D -5.6%"
     ],
-    "score": 52,
+    "score": 53,
     "source": "https://finance.yahoo.com/quote/AMD",
     "summary": "Advanced Micro Devices presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:11.499652+00:00",
+    "time_utc": "2026-12-30T01:36:51.277568+00:00",
     "title": "AMD volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "SMH",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": -0.2359640166763155,
-      "perf_5d": -3.8138753231190203,
-      "perf_60d": -28.931173324944947,
-      "price": 448.1600036621094,
-      "rsi": 48.552250807397044,
-      "sma20": 443.0405014038086,
-      "sma50": 473.0265997314453,
-      "status": "ok",
-      "symbol": "SMH",
-      "volume": 892610.0,
-      "volume_20d_avg": 8721275.5,
-      "volume_ratio": 0.10234856128555966
-    },
-    "reasons": [
-      "volume 0.1x avg",
-      "5D -3.8%"
-    ],
-    "score": 51,
-    "source": "https://finance.yahoo.com/quote/SMH",
-    "summary": "Semiconductor ETF presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:12.572934+00:00",
-    "title": "SMH volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "HOOD",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": 5.756753186711583,
-      "perf_5d": -2.3317787193068096,
-      "perf_60d": -34.98314312518386,
-      "price": 73.30000305175781,
-      "rsi": 49.356463309243004,
-      "sma20": 71.5799991607666,
-      "sma50": 77.54519943237305,
-      "status": "ok",
-      "symbol": "HOOD",
-      "volume": 2464649.0,
-      "volume_20d_avg": 17851432.45,
-      "volume_ratio": 0.13806449465068
-    },
-    "reasons": [
-      "volume 0.1x avg",
-      "5D -2.3%"
-    ],
-    "score": 48,
-    "source": "https://finance.yahoo.com/quote/HOOD",
-    "summary": "Robinhood presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:12.238246+00:00",
-    "title": "HOOD volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "SMCI",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": 12.531111718732024,
-      "perf_5d": 1.1716384405517921,
-      "perf_60d": -38.750515036534736,
-      "price": 26.759899139404297,
-      "rsi": 54.17822155337405,
-      "sma20": 24.636995124816895,
-      "sma50": 27.109798164367675,
-      "status": "ok",
-      "symbol": "SMCI",
-      "volume": 3986987.0,
-      "volume_20d_avg": 28723324.35,
-      "volume_ratio": 0.1388066002186129
-    },
-    "reasons": [
-      "volume 0.1x avg",
-      "5D +1.2%"
-    ],
-    "score": 47,
-    "source": "https://finance.yahoo.com/quote/SMCI",
-    "summary": "Super Micro Computer presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:11.800752+00:00",
-    "title": "SMCI volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "TSLA",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": -6.593671731538553,
-      "perf_5d": -1.2999939282850148,
-      "perf_60d": 4.279666484758549,
-      "price": 386.45001220703125,
-      "rsi": 51.825039386105416,
-      "sma20": 383.42649841308594,
-      "sma50": 384.07099853515626,
-      "status": "ok",
-      "symbol": "TSLA",
-      "volume": 5015406.0,
-      "volume_20d_avg": 31453780.3,
-      "volume_ratio": 0.15945320251378495
-    },
-    "reasons": [
-      "volume 0.2x avg",
-      "5D -1.3%"
-    ],
-    "score": 47,
-    "source": "https://finance.yahoo.com/quote/TSLA",
-    "summary": "Tesla presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:12.001916+00:00",
-    "title": "TSLA volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "AAPL",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": -2.983050157794842,
-      "perf_5d": 0.4181142758836742,
-      "perf_60d": 2.921873573875522,
-      "price": 343.44000244140625,
-      "rsi": 50.635474135694835,
-      "sma20": 342.1490020751953,
-      "sma50": 345.7234014892578,
-      "status": "ok",
-      "symbol": "AAPL",
-      "volume": 3305526.0,
-      "volume_20d_avg": 40237531.3,
-      "volume_ratio": 0.08215031820304543
-    },
-    "reasons": [
-      "volume 0.1x avg",
-      "5D +0.4%"
-    ],
-    "score": 46,
-    "source": "https://finance.yahoo.com/quote/AAPL",
-    "summary": "Apple presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:11.184305+00:00",
-    "title": "AAPL volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "MSFT",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": -5.075927506973255,
-      "perf_5d": 0.8087197944101288,
-      "perf_60d": -10.638983905579902,
-      "price": 462.4700927734375,
-      "rsi": 47.78514638562336,
-      "sma20": 453.9390075683594,
-      "sma50": 492.80900207519534,
-      "status": "ok",
-      "symbol": "MSFT",
-      "volume": 2109812.0,
-      "volume_20d_avg": 25119410.6,
-      "volume_ratio": 0.08399130192967186
-    },
-    "reasons": [
-      "volume 0.1x avg",
-      "5D +0.8%"
-    ],
-    "score": 46,
-    "source": "https://finance.yahoo.com/quote/MSFT",
-    "summary": "Microsoft presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:11.296128+00:00",
-    "title": "MSFT volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "NVDA",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": -6.928880441013508,
-      "perf_5d": 0.38178257693153306,
-      "perf_60d": -39.31181979927534,
-      "price": 141.97999572753906,
-      "rsi": 47.51387214078529,
-      "sma20": 136.61850051879884,
-      "sma50": 164.2596014404297,
-      "status": "ok",
-      "symbol": "NVDA",
-      "volume": 39385515.0,
-      "volume_20d_avg": 248774690.75,
-      "volume_ratio": 0.15831801410851518
-    },
-    "reasons": [
-      "volume 0.2x avg",
-      "5D +0.4%"
-    ],
-    "score": 46,
-    "source": "https://finance.yahoo.com/quote/NVDA",
-    "summary": "Nvidia presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:11.405618+00:00",
-    "title": "NVDA volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "PLTR",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": 24.176024028401887,
-      "perf_5d": 0.9949830391154713,
-      "perf_60d": 10.781460187293046,
-      "price": 209.10000610351562,
-      "rsi": 68.48828647278518,
-      "sma20": 190.78700103759766,
-      "sma50": 181.16679992675782,
-      "status": "ok",
-      "symbol": "PLTR",
-      "volume": 2336746.0,
-      "volume_20d_avg": 17591382.3,
-      "volume_ratio": 0.13283470054539148
-    },
-    "reasons": [
-      "volume 0.1x avg",
-      "5D +1.0%"
-    ],
-    "score": 46,
-    "source": "https://finance.yahoo.com/quote/PLTR",
-    "summary": "Palantir presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:11.906872+00:00",
-    "title": "PLTR volumen inusual"
-  },
-  {
-    "agent": "unusual_volume",
-    "asset": "SPY",
-    "level": "vigilancia",
-    "metrics": {
-      "breakout_20d": false,
-      "breakout_50d": false,
-      "perf_20d": 0.5798723051764654,
-      "perf_5d": 0.7778753476971323,
-      "perf_60d": -4.2188596123232,
-      "price": 737.1699829101562,
-      "rsi": 55.05055291255088,
-      "sma20": 723.1744995117188,
-      "sma50": 737.4239965820312,
-      "status": "ok",
-      "symbol": "SPY",
-      "volume": 4227693.0,
-      "volume_20d_avg": 49333234.65,
-      "volume_ratio": 0.0856966511519836
-    },
-    "reasons": [
-      "volume 0.1x avg",
-      "5D +0.8%"
-    ],
-    "score": 46,
-    "source": "https://finance.yahoo.com/quote/SPY",
-    "summary": "S&P 500 ETF presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:12.382728+00:00",
-    "title": "SPY volumen inusual"
   },
   {
     "agent": "unusual_volume",
@@ -398,28 +129,298 @@
     "metrics": {
       "breakout_20d": false,
       "breakout_50d": false,
-      "perf_20d": -6.731789529454845,
-      "perf_5d": 0.08778176480979116,
-      "perf_60d": -47.04098310626921,
-      "price": 96.91500091552734,
-      "rsi": 42.38590082376975,
-      "sma20": 97.80375022888184,
-      "sma50": 120.88650039672852,
+      "perf_20d": -8.370701614197118,
+      "perf_5d": 4.70802150989198,
+      "perf_60d": -48.18532130074309,
+      "price": 98.08000183105469,
+      "rsi": 43.35943259060221,
+      "sma20": 98.15350036621093,
+      "sma50": 122.41140045166016,
       "status": "ok",
       "symbol": "COIN",
-      "volume": 1188693.0,
-      "volume_20d_avg": 9807999.65,
-      "volume_ratio": 0.12119627267727319
+      "volume": 6737500.0,
+      "volume_20d_avg": 10267685.0,
+      "volume_ratio": 0.6561849141262125
     },
     "reasons": [
-      "volume 0.1x avg",
-      "5D +0.1%"
+      "volume 0.7x avg",
+      "5D +4.7%"
     ],
-    "score": 45,
+    "score": 52,
     "source": "https://finance.yahoo.com/quote/COIN",
     "summary": "Coinbase presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:12.091617+00:00",
+    "time_utc": "2026-12-30T01:36:51.556098+00:00",
     "title": "COIN volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "ARM",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": false,
+      "breakout_50d": false,
+      "perf_20d": 9.07606632961242,
+      "perf_5d": -4.16389494638284,
+      "perf_60d": -35.99233855742694,
+      "price": 187.1199951171875,
+      "rsi": 53.49912926951838,
+      "sma20": 172.6974998474121,
+      "sma50": 186.68420013427735,
+      "status": "ok",
+      "symbol": "ARM",
+      "volume": 2420600.0,
+      "volume_20d_avg": 5504145.0,
+      "volume_ratio": 0.4397776584737502
+    },
+    "reasons": [
+      "volume 0.4x avg",
+      "5D -4.2%"
+    ],
+    "score": 51,
+    "source": "https://finance.yahoo.com/quote/ARM",
+    "summary": "Arm Holdings presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.376169+00:00",
+    "title": "ARM volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "SMH",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": false,
+      "breakout_50d": false,
+      "perf_20d": 2.6859990432656744,
+      "perf_5d": -3.979936901414882,
+      "perf_60d": -26.857770727487186,
+      "price": 451.8800048828125,
+      "rsi": 49.53565910774871,
+      "sma20": 443.09350128173827,
+      "sma50": 474.85919921875,
+      "status": "ok",
+      "symbol": "SMH",
+      "volume": 6529300.0,
+      "volume_20d_avg": 9234475.0,
+      "volume_ratio": 0.707056979416805
+    },
+    "reasons": [
+      "volume 0.7x avg",
+      "5D -4.0%"
+    ],
+    "score": 51,
+    "source": "https://finance.yahoo.com/quote/SMH",
+    "summary": "Semiconductor ETF presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.817999+00:00",
+    "title": "SMH volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "MSFT",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": false,
+      "breakout_50d": false,
+      "perf_20d": -5.908490363510577,
+      "perf_5d": 2.5611007953468823,
+      "perf_60d": -9.56902846621196,
+      "price": 463.7300109863281,
+      "rsi": 48.39052846544564,
+      "sma20": 455.1755035400391,
+      "sma50": 494.1405999755859,
+      "status": "ok",
+      "symbol": "MSFT",
+      "volume": 11063300.0,
+      "volume_20d_avg": 27029975.0,
+      "volume_ratio": 0.4092974558799999
+    },
+    "reasons": [
+      "volume 0.4x avg",
+      "5D +2.6%"
+    ],
+    "score": 49,
+    "source": "https://finance.yahoo.com/quote/MSFT",
+    "summary": "Microsoft presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.179755+00:00",
+    "title": "MSFT volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "SMCI",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": false,
+      "breakout_50d": false,
+      "perf_20d": 12.499996989664442,
+      "perf_5d": 2.5709903684747237,
+      "perf_60d": -36.23568532968559,
+      "price": 26.729999542236328,
+      "rsi": 54.06302929734142,
+      "sma20": 24.488000202178956,
+      "sma50": 27.207200164794923,
+      "status": "ok",
+      "symbol": "SMCI",
+      "volume": 19481100.0,
+      "volume_20d_avg": 30303310.0,
+      "volume_ratio": 0.642870366306519
+    },
+    "reasons": [
+      "volume 0.6x avg",
+      "5D +2.6%"
+    ],
+    "score": 49,
+    "source": "https://finance.yahoo.com/quote/SMCI",
+    "summary": "Super Micro Computer presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.418072+00:00",
+    "title": "SMCI volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "AAPL",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": false,
+      "breakout_50d": false,
+      "perf_20d": -4.122273226711625,
+      "perf_5d": 1.7764092333380388,
+      "perf_60d": 4.0687824362435565,
+      "price": 343.760009765625,
+      "rsi": 50.988271920245126,
+      "sma20": 342.677001953125,
+      "sma50": 345.72380126953124,
+      "status": "ok",
+      "symbol": "AAPL",
+      "volume": 22996200.0,
+      "volume_20d_avg": 43183860.0,
+      "volume_ratio": 0.5325183992352699
+    },
+    "reasons": [
+      "volume 0.5x avg",
+      "5D +1.8%"
+    ],
+    "score": 48,
+    "source": "https://finance.yahoo.com/quote/AAPL",
+    "summary": "Apple presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.121716+00:00",
+    "title": "AAPL volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "TSLA",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": false,
+      "breakout_50d": false,
+      "perf_20d": -3.5425033569335906,
+      "perf_5d": -1.906795885398893,
+      "perf_60d": 8.957669236356413,
+      "price": 385.8299865722656,
+      "rsi": 51.540037096891695,
+      "sma20": 384.7904983520508,
+      "sma50": 383.4363983154297,
+      "status": "ok",
+      "symbol": "TSLA",
+      "volume": 21959000.0,
+      "volume_20d_avg": 33534205.0,
+      "volume_ratio": 0.6548239327576127
+    },
+    "reasons": [
+      "volume 0.7x avg",
+      "5D -1.9%"
+    ],
+    "score": 48,
+    "source": "https://finance.yahoo.com/quote/TSLA",
+    "summary": "Tesla presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.512084+00:00",
+    "title": "TSLA volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "PLTR",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": false,
+      "breakout_50d": false,
+      "perf_20d": 20.125462928374095,
+      "perf_5d": 1.2533109205077997,
+      "perf_60d": 8.829727757788962,
+      "price": 206.82000732421875,
+      "rsi": 67.175137906922,
+      "sma20": 188.7515007019043,
+      "sma50": 180.70539978027344,
+      "status": "ok",
+      "symbol": "PLTR",
+      "volume": 13038200.0,
+      "volume_20d_avg": 18978170.0,
+      "volume_ratio": 0.6870103914128707
+    },
+    "reasons": [
+      "volume 0.7x avg",
+      "5D +1.3%"
+    ],
+    "score": 47,
+    "source": "https://finance.yahoo.com/quote/PLTR",
+    "summary": "Palantir presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.463202+00:00",
+    "title": "PLTR volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "NVDA",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": false,
+      "breakout_50d": false,
+      "perf_20d": -5.741244650323907,
+      "perf_5d": 0.4461159023982031,
+      "perf_60d": -38.55583222364628,
+      "price": 141.85000610351562,
+      "rsi": 47.40328588688159,
+      "sma20": 137.14700088500976,
+      "sma50": 165.70260162353514,
+      "status": "ok",
+      "symbol": "NVDA",
+      "volume": 141822800.0,
+      "volume_20d_avg": 261012005.0,
+      "volume_ratio": 0.5433573831211327
+    },
+    "reasons": [
+      "volume 0.5x avg",
+      "5D +0.4%"
+    ],
+    "score": 46,
+    "source": "https://finance.yahoo.com/quote/NVDA",
+    "summary": "Nvidia presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.232642+00:00",
+    "title": "NVDA volumen inusual"
+  },
+  {
+    "agent": "unusual_volume",
+    "asset": "HOOD",
+    "level": "vigilancia",
+    "metrics": {
+      "breakout_20d": false,
+      "breakout_50d": false,
+      "perf_20d": 8.701419053941573,
+      "perf_5d": 0.9433995722782473,
+      "perf_60d": -33.576247577590046,
+      "price": 73.83000183105469,
+      "rsi": 50.261123003167945,
+      "sma20": 71.3804988861084,
+      "sma50": 78.05659942626953,
+      "status": "ok",
+      "symbol": "HOOD",
+      "volume": 11450200.0,
+      "volume_20d_avg": 18641540.0,
+      "volume_ratio": 0.6142303693793538
+    },
+    "reasons": [
+      "volume 0.6x avg",
+      "5D +0.9%"
+    ],
+    "score": 46,
+    "source": "https://finance.yahoo.com/quote/HOOD",
+    "summary": "Robinhood presenta volumen anormal o movimiento tecnico a vigilar.",
+    "time_utc": "2026-12-30T01:36:51.634263+00:00",
+    "title": "HOOD volumen inusual"
   },
   {
     "agent": "unusual_volume",
@@ -428,27 +429,27 @@
     "metrics": {
       "breakout_20d": false,
       "breakout_50d": false,
-      "perf_20d": 3.043374233640872,
-      "perf_5d": 0.028024372651946905,
-      "perf_60d": -9.525337227006759,
-      "price": 678.1799926757812,
-      "rsi": 55.49511969534236,
-      "sma20": 659.4139984130859,
-      "sma50": 671.2230004882813,
+      "perf_20d": 4.251984376259865,
+      "perf_5d": 0.11357994812866146,
+      "perf_60d": -8.538744240143059,
+      "price": 678.6699829101562,
+      "rsi": 55.69637475947094,
+      "sma20": 658.4125,
+      "sma50": 671.855400390625,
       "status": "ok",
       "symbol": "QQQ",
-      "volume": 4056766.0,
-      "volume_20d_avg": 41545473.3,
-      "volume_ratio": 0.0976464023097313
+      "volume": 28278700.0,
+      "volume_20d_avg": 43870555.0,
+      "volume_ratio": 0.6445940791038545
     },
     "reasons": [
-      "volume 0.1x avg",
-      "5D +0.0%"
+      "volume 0.6x avg",
+      "5D +0.1%"
     ],
     "score": 45,
     "source": "https://finance.yahoo.com/quote/QQQ",
     "summary": "Nasdaq 100 ETF presenta volumen anormal o movimiento tecnico a vigilar.",
-    "time_utc": "2026-12-29T15:27:12.464037+00:00",
+    "time_utc": "2026-12-30T01:36:51.765122+00:00",
     "title": "QQQ volumen inusual"
   }
 ]
